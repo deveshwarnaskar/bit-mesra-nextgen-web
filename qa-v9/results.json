@@ -1,0 +1,268 @@
+{
+  "states": [
+    {
+      "progress": "0.250",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 4.112408,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture.webm"
+        },
+        {
+          "time": 1,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic.webm"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.480",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 9.020287,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture.webm"
+        },
+        {
+          "time": 1,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic.webm"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.700",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 9.7,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture.webm"
+        },
+        {
+          "time": 4.922369,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic.webm"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.991",
+      "reveal": "true",
+      "videos": [
+        {
+          "time": 9.7,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture.webm"
+        },
+        {
+          "time": 8,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic.webm"
+        }
+      ],
+      "dock": "visible"
+    },
+    {
+      "progress": "0.250",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 4.149628,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture.webm"
+        },
+        {
+          "time": 1,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic.webm"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.991",
+      "reveal": "true",
+      "videos": [
+        {
+          "time": 9.7,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture.webm"
+        },
+        {
+          "time": 8,
+          "ready": 4,
+          "error": null,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic.webm"
+        }
+      ],
+      "dock": "visible"
+    }
+  ],
+  "checks": {
+    "counts": {
+      "notices": 6,
+      "programmes": 4,
+      "research": 3,
+      "campuses": 6,
+      "events": 4,
+      "blogs": 4
+    },
+    "gallery": true,
+    "vlog": true,
+    "tabKeyboard": true,
+    "research": true,
+    "dialog": true,
+    "emailDraft": true,
+    "dialogClosed": true,
+    "links": {
+      "count": 33,
+      "bad": []
+    },
+    "palette": {
+      "red": "rgb(193, 18, 31)",
+      "blue": "rgb(0, 48, 73)"
+    },
+    "images": [],
+    "anchors": [],
+    "widths": [
+      {
+        "viewport": 1920,
+        "page": 1920
+      },
+      {
+        "viewport": 1280,
+        "page": 1280
+      },
+      {
+        "viewport": 1024,
+        "page": 1024
+      },
+      {
+        "viewport": 768,
+        "page": 768
+      },
+      {
+        "viewport": 390,
+        "page": 390
+      }
+    ],
+    "reducedMotion": {
+      "height": 918,
+      "dock": "visible"
+    }
+  },
+  "dimensions": {
+    "height": 6291,
+    "width": 1440
+  },
+  "errors": [],
+  "originalMp4Check": [
+    {
+      "progress": "0.250",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        },
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.480",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        },
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.700",
+      "reveal": "false",
+      "videos": [
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        },
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        }
+      ],
+      "dock": "hidden"
+    },
+    {
+      "progress": "0.991",
+      "reveal": "true",
+      "videos": [
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        },
+        {
+          "time": 0,
+          "ready": 0,
+          "error": "DEMUXER_ERROR_NO_SUPPORTED_STREAMS: FFmpegDemuxer: no supported streams"
+        }
+      ],
+      "dock": "visible"
+    }
+  ],
+  "filmFix": {
+    "webmDecoded": true,
+    "architectureAdvanced": true,
+    "holographicAdvanced": true,
+    "reverseSeek": true,
+    "pillars": [
+      {
+        "label": "Our Vision",
+        "href": "/content/node-14"
+      },
+      {
+        "label": "Our Mission",
+        "href": "/content/node-36"
+      },
+      {
+        "label": "Our History",
+        "href": "/content/node-35"
+      }
+    ],
+    "scrollTravel": 640
+  },
+  "openingPoster": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75"
+}

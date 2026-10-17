@@ -1,0 +1,226 @@
+{
+  "welcome": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+  "stats": [
+    {
+      "value": "71+",
+      "label": "Years of Legacy"
+    },
+    {
+      "value": "50000+",
+      "label": "Alumni"
+    },
+    {
+      "value": "780",
+      "label": "Acres of Campus"
+    },
+    {
+      "value": "79",
+      "label": "Programs Offered"
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Our Vision",
+      "copy": "To become a globally recognized academic institution in consonance with the social, economic and ecological environment, striving continuously for exc...",
+      "href": "/content/node-14",
+      "icon": "vision.svg"
+    },
+    {
+      "title": "Our Mission",
+      "copy": "To educate students at Undergraduate, Post Graduate, Doctoral and Post Doctoral levels to perform challenging engineering and managerial jobs in indus...",
+      "href": "/content/node-36",
+      "icon": "mission.svg"
+    },
+    {
+      "title": "Our History",
+      "copy": "A legacy of leadershipEstablished in 1955 by the visionary industrialist Mr. BM Birla, BIT Mesra was founded with a clear vision to offer its young mi...",
+      "href": "/content/node-35",
+      "icon": "history.svg"
+    }
+  ],
+  "admissionIntro": "One of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...",
+  "programOptions": [
+    "- None -",
+    "MBA",
+    "IMBA",
+    "Ph.D.",
+    "Diploma in Engineering",
+    "Diploma in Engineering (Lateral Entry)",
+    "M.Tech",
+    "M.Sc",
+    "Master of Planning",
+    "M.Pharm",
+    "MCA",
+    "MA Liberal Arts",
+    "M.Sc. Animation Design",
+    "BBA",
+    "BCA",
+    "B.Sc AI and Data Science",
+    "B.Sc. Visual Communication",
+    "B.Com. (Hons./Hons. with Research)",
+    "B.Sc. in Animation & Multimedia",
+    "Integrated Bachelor of Science - Master of Science",
+    "Bachelor of Architecture",
+    "Bachelor of Hotel Management",
+    "BMLT",
+    "B.Sc. Business Analytics",
+    "B.Tech. Lateral Entry",
+    "B.Tech. Integrated MSc",
+    "B.Tech. Jaipur Off Campus"
+  ],
+  "researchIntro": "Research at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...",
+  "research": [
+    {
+      "title": "AI, Cybersecurity & Data Science",
+      "copy": "Research in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…",
+      "image": "/media/research-3.png",
+      "href": "/content/node-44"
+    },
+    {
+      "title": "Sustainable Energy & Electric Mobility",
+      "copy": "Research in Sustainable Energy & Electric Mobility focuses on renewable energy technologies, electric…",
+      "image": "/media/research-2.png",
+      "href": "/content/node-43"
+    },
+    {
+      "title": "Space Engineering & Rocketry",
+      "copy": "Research in Space Engineering & Rocketry focuses on advanced propulsion systems, aerospace technologies,…",
+      "image": "/media/research-1.png",
+      "href": "/content/node-42"
+    }
+  ],
+  "blogs": [
+    {
+      "copy": "Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.",
+      "date": "24-Sep-2026",
+      "title": "Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.",
+      "image": "/media/prototype/news1.png",
+      "href": "/content/node-45"
+    },
+    {
+      "copy": "One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).",
+      "date": "5-Sep-2026",
+      "title": "One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).",
+      "image": "/media/prototype/news2.png",
+      "href": "/content/node-46"
+    },
+    {
+      "copy": "The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.",
+      "date": "24-Sep-2026",
+      "title": "The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.",
+      "image": "/media/prototype/news3.png",
+      "href": "/content/node-47"
+    },
+    {
+      "copy": "Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.",
+      "date": "5-Sep-2026",
+      "title": "Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.",
+      "image": "/media/prototype/news4.png",
+      "href": "/content/node-48"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "World Earth Day 2026",
+      "image": "/media/prototype/gallery4.png",
+      "href": "/content/node-56"
+    },
+    {
+      "title": "RACEE 2026",
+      "image": "/media/prototype/gallery3.png",
+      "href": "/content/node-55"
+    },
+    {
+      "title": "XXXIV Convocation",
+      "image": "/media/prototype/gallery2.png",
+      "href": "/content/node-54"
+    },
+    {
+      "title": "Platinum Jubilee Celebration",
+      "image": "/media/prototype/gallery1.png",
+      "href": "/content/node-53"
+    }
+  ],
+  "vlogs": [
+    {
+      "title": "Platinum Jubilee Celebration Year | Highlights of Major Events at BIT Mesra | 2024–25",
+      "href": "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+      "id": "QB0wMxEfRBw"
+    },
+    {
+      "title": "Life at BIT Mesra: Breath-taking moments at BIT Mesra",
+      "href": "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+      "id": "zGZXWshmHoQ"
+    },
+    {
+      "title": "Cutting-Edge Research at BIT Mesra.",
+      "href": "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+      "id": "lx_T3eCQ9Lw"
+    },
+    {
+      "title": "Watch Live! XXXIV Convocation of BIT Mesra  | November 16, 2024",
+      "href": "https://www.youtube.com/watch?v=LQp6tesJfrc",
+      "id": "LQp6tesJfrc"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Students Induction Programme MO-2026",
+      "date": "15.09.2026"
+    },
+    {
+      "title": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "date": "15.10.2026"
+    },
+    {
+      "title": "Admission Closure Notice AY MO-2024",
+      "date": "14.07.2023"
+    },
+    {
+      "title": "List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates",
+      "date": "30.07.2026"
+    },
+    {
+      "title": "Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF",
+      "date": "13.08.2026"
+    },
+    {
+      "title": "Admission Closure Notice AY MO-2022",
+      "date": "12.12.2022"
+    }
+  ],
+  "events": [
+    {
+      "title": "Workshop on Computational Oncology (WoCon-2026)",
+      "copy": "Workshop on Computational Oncology (WoCon-2026) 11-Dec-2026 → 12-Dec-2026 Birla Institute of Technology, Mesra, Ranchi",
+      "image": "/media/prototype/event1.png",
+      "date": "11-Dec-2026 → 12-Dec-2026",
+      "day": "11",
+      "month": "DEC"
+    },
+    {
+      "title": "22nd IASSH Annual International Conference on the th",
+      "copy": "22nd IASSH Annual International Conference on the th 07-Jan-2027 → 09-Jan-2027 Birla Institute of Technology, Mesra, Ranchi",
+      "image": "/media/prototype/event2.png",
+      "date": "07-Jan-2027 → 09-Jan-2027",
+      "day": "07",
+      "month": "JAN"
+    },
+    {
+      "title": "Call For Papers International Conference on Communic",
+      "copy": "Call For Papers International Conference on Communic 17-Dec-2026 → 18-Dec-2026 Birla Institute of Technology, Mesra, Ranchi",
+      "image": "/media/prototype/event3.png",
+      "date": "17-Dec-2026 → 18-Dec-2026",
+      "day": "17",
+      "month": "DEC"
+    },
+    {
+      "title": "Workshop on Computational Oncology (WoCon-2026)",
+      "copy": "Workshop on Computational Oncology (WoCon-2026) 17-Dec-2026 → 18-Dec-2026 Birla Institute of Technology, Mesra, Ranchi",
+      "image": "/media/prototype/event4.png",
+      "date": "17-Dec-2026 → 18-Dec-2026",
+      "day": "17",
+      "month": "DEC"
+    }
+  ]
+}

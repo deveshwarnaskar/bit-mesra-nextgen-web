@@ -8,3 +8,5 @@ out
 make_data.py
 
 *.tsbuildinfo
+
+public/media/cinematic/*-source.mp4

@@ -1,3 +1,2 @@
-import { HomeV8 } from "@/components/HomeV8";
-
-export default function Home(){return <HomeV8/>;}
+import { HomeV9 } from "@/components/HomeV9";
+export default function Home(){return <HomeV9/>;}
