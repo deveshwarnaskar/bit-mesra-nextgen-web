@@ -1,0 +1,108 @@
+/* Curated homepage: reference section scope, more imagery, less reading. */
+.v8-site{--v7-paper:#f9faf7}
+.v8-site .v7-hero{height:190vh}
+.v8-site .v7-hero-stage{max-height:1050px}
+.v8-site .v7-intro h1{font-size:clamp(82px,7.8vw,136px);line-height:.85}
+.v8-site .v7-intro .v7-kicker{margin-bottom:28px}
+.v8-site .v7-intro-bottom{margin-top:32px}
+.v8-site .v7-campus-portal{clip-path:ellipse(28% 44% at 73% 47%)}
+.v8-site .v7-newswire{min-height:58px;padding-top:12px;padding-bottom:12px}
+.v8-site .v7-ocean{min-height:760px}
+.v8-site .v7-ocean-copy{padding-top:88px}
+.v8-site .v7-ocean-copy h2{max-width:800px;font-size:clamp(54px,5.8vw,86px)}
+.v8-site .v7-ocean-aside{top:200px;max-width:240px}
+.v8-site .v7-ocean-stats{padding:64px 0 46px;margin-top:70px}
+.v8-site .v7-ocean-stats strong{font-size:68px}
+.v8-site .v7-ocean-stats span{font-size:11px}
+.v8-admissions{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(60px,8vw,130px);align-items:center;padding-block:110px 100px}
+.v8-admissions-art{position:relative;min-height:575px}
+.v8-admissions-photo{position:absolute;inset:0 0 40px;overflow:hidden;border-radius:48% 48% 0 0;transform:rotate(-4deg)}
+.v8-admissions-photo img{object-fit:cover;object-position:63% center}
+.v8-admissions-note{position:absolute;bottom:12px;right:-24px;font-size:18px;line-height:1.08;padding:22px 30px;background:var(--v7-red);color:#fff;transform:rotate(5deg)}
+.v8-admissions-note em{font-size:40px;display:block;margin-top:7px}
+.v8-admissions-copy>.v7-kicker{color:var(--v7-red);margin-bottom:24px}
+.v8-admissions-copy h2{font-size:clamp(58px,6.2vw,96px)}
+.v8-admissions-copy>p:not(.v7-kicker){margin-top:26px;font-size:15px;line-height:1.8;color:#536c79}
+.v8-admissions-copy>.v7-button{margin-top:30px}
+.v8-site .v8-button-red{background:var(--v7-red);color:#fff}
+.v8-site .v8-button-red:hover{background:#a50e30;transform:translateY(-3px)}
+.v8-admission-notice{position:relative;display:block;margin-top:38px;padding:19px 30px 0 0;border-top:1px solid var(--v7-rule)}
+.v8-admission-notice>span{font-size:9px;letter-spacing:.06em;color:var(--v7-red)}
+.v8-admission-notice>p{font-size:12px;line-height:1.6;margin-top:9px;max-width:380px}
+.v8-admission-notice>svg{position:absolute;right:0;top:35px;width:18px}
+.v8-academics{padding:80px 0 100px;background:#edf2f4}
+.v8-section-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:54px}
+.v8-section-heading .v7-kicker{color:var(--v7-red);margin-bottom:22px}
+.v8-section-heading h2{font-size:clamp(45px,4.7vw,74px)}
+.v8-section-heading>.v7-text-link{white-space:nowrap;align-self:end}
+.v8-course-index{display:grid;grid-template-columns:repeat(4,1fr)}
+.v8-course-index>a{position:relative;display:flex;flex-direction:column;align-items:start;padding:28px 26px 20px;border-top:1px solid #b8c9d3;border-left:1px solid #b8c9d3;min-height:285px;transition:color .3s}
+.v8-course-index>a:first-child{padding-left:0;border-left:0}
+.v8-course-no{font-size:10px;color:#577382}
+.v8-course-abbr{display:block;font-size:clamp(48px,6vw,90px);font-weight:500;line-height:1.2;letter-spacing:-.08em;margin:20px 0;color:var(--v7-blue);transition:transform .4s,color .4s}
+.v8-course-index>a:nth-child(3) .v8-course-abbr{font-family:var(--v7-serif)}
+.v8-course-index>a:last-child .v8-course-abbr{font-family:var(--v7-serif);font-style:italic;font-size:clamp(48px,5.8vw,86px)}
+.v8-course-index h3{font-size:16px;font-weight:500;letter-spacing:-.02em}
+.v8-course-index p{margin-top:9px;font-size:11px;color:#536f7f;line-height:1.5}
+.v8-course-index>a>svg{position:absolute;top:24px;right:22px;width:20px}
+.v8-course-index>a:hover .v8-course-abbr{transform:translateY(-6px);color:var(--v7-red)}
+.v8-site .v7-research{min-height:690px}
+.v8-site .v7-research-content{padding-top:160px;padding-bottom:48px}
+.v8-site .v7-research-statement>p{max-width:400px}
+.v8-site .v7-campuses{padding:90px 0}
+.v8-site .v7-campus-heading h2{font-size:clamp(52px,5.1vw,80px)}
+.v8-site .v7-campus-explorer{margin-top:48px}
+.v8-site .v7-campus-view{min-height:470px}
+.v8-events{background:#edf2f4;padding:82px 0}
+.v8-events .v8-section-heading{margin-bottom:40px}
+.v8-event-index>a{display:grid;grid-template-columns:90px 1fr 32px;gap:40px;align-items:center;padding:23px 0;border-top:1px solid #bfced6}
+.v8-event-index>a:last-child{border-bottom:1px solid #bfced6}
+.v8-event-date{display:flex;align-items:end;gap:12px;color:var(--v7-red)}
+.v8-event-date strong{font-family:var(--v7-serif);font-size:56px;font-weight:400;line-height:1}
+.v8-event-date>span{font-size:10px;letter-spacing:.1em;padding-bottom:7px}
+.v8-event-index h3{font-size:20px;font-weight:500;letter-spacing:-.025em}
+.v8-event-index p{font-size:11px;color:#526e7e;margin-top:10px}
+.v8-event-index>a>svg{transition:transform .3s}
+.v8-event-index>a:hover>svg{transform:translate(4px,-4px)}
+.v8-event-index>a:hover h3{color:var(--v7-red)}
+.v8-happenings{padding-block:95px 60px}
+.v8-stories{display:grid;grid-template-columns:1.15fr .85fr;gap:80px;align-items:start}
+.v8-story{display:block;position:relative}
+.v8-story-image{position:relative;height:340px;overflow:hidden}
+.v8-story-image img{object-fit:cover;transition:transform .8s}
+.v8-story-secondary{margin-top:70px}
+.v8-story-secondary .v8-story-image{height:280px}
+.v8-story:hover img{transform:scale(1.04)}
+.v8-story-caption{position:relative;padding-top:24px}
+.v8-story-caption>span{font-size:9px;font-weight:600;letter-spacing:.1em;color:var(--v7-red)}
+.v8-story-caption h3{font-size:clamp(30px,3.1vw,47px);line-height:1.02;letter-spacing:-.04em;font-weight:500;margin-top:14px}
+.v8-story-caption p{font-size:11px;color:#587181;margin-top:16px}
+.v8-story-caption svg{position:absolute;right:0;top:30px;width:25px;height:25px}
+.v8-end-link{margin-top:95px;padding-top:35px;border-top:1px solid var(--v7-rule);display:flex;justify-content:space-between;align-items:center;gap:30px}
+.v8-end-link>span{font-size:10px;font-weight:600;letter-spacing:.08em;color:var(--v7-red)}
+.v8-end-link>a{font-family:var(--v7-serif);font-style:italic;font-size:clamp(36px,4vw,62px);display:inline-flex;gap:45px;align-items:center}
+.v8-end-link svg{width:40px;height:40px}
+.v8-body .nx-footer{margin-top:0;padding-top:62px!important;padding-bottom:25px}
+.v8-body .footer-top{grid-template-columns:1.15fr repeat(4,1fr);align-items:start;gap:35px}
+.v8-body .footer-group{border-top:1px solid #597082;padding-top:15px}
+.v8-body .footer-group>summary{cursor:pointer;display:flex;list-style:none;align-items:center;justify-content:space-between;gap:12px;font-size:11px;font-weight:500;line-height:1.5}
+.v8-body .footer-group>summary::-webkit-details-marker{display:none}
+.v8-body .footer-group>summary span{font-size:20px;font-weight:400;transition:transform .2s}
+.v8-body .footer-group[open]>summary span{transform:rotate(45deg)}
+.v8-body .footer-group>div{padding-top:15px;display:flex;flex-direction:column;gap:7px}
+.v8-body .footer-group>summary:focus-visible{outline:2px solid #8ed7ff;outline-offset:6px}
+.v8-body .footer-bottom{margin-top:38px}
+@media(min-width:1600px){.v8-site .v7-ocean-copy h2{max-width:940px}.v8-site .v7-ocean-aside{top:210px}}
+@media(max-width:1250px){.v8-site .v7-ocean-aside{top:auto;margin-top:24px;max-width:340px;padding:0;background:transparent}.v8-site .v7-ocean{min-height:850px}.v8-site .v7-ocean-stats{margin-top:30px}.v8-admissions{gap:70px}.v8-admissions-art{min-height:520px}.v8-stories{gap:45px}.v8-body .footer-top{gap:24px}}
+@media(max-width:1000px){.v8-site .v7-hero{height:auto}.v8-site .v7-intro h1{font-size:100px}.v8-admissions{gap:50px;padding-block:85px}.v8-admissions-art{min-height:480px}.v8-admissions-copy h2{font-size:60px}.v8-admissions-note{right:-12px;padding:17px}.v8-admissions-note em{font-size:32px}.v8-course-index{grid-template-columns:repeat(2,1fr);gap:25px 0}.v8-course-index>a:nth-child(3){border-left:0;padding-left:0}.v8-course-abbr{font-size:74px}.v8-course-index>a:last-child .v8-course-abbr{font-size:74px}.v8-site .v7-research{min-height:820px}.v8-site .v7-research-content{padding-top:100px}.v8-section-heading{align-items:start}.v8-section-heading h2{font-size:52px}.v8-stories{gap:35px}.v8-story-image{height:300px}.v8-story-secondary .v8-story-image{height:250px}.v8-body .footer-top{grid-template-columns:repeat(2,1fr)}.v8-body .footer-brand{grid-column:1/-1}}
+@media(max-width:700px){.v8-site .v7-intro h1{font-size:80px}.v8-site .v7-campus-portal{clip-path:ellipse(51% 29% at 63% 63%)}.v8-site .v7-hero-stage{min-height:790px}.v8-site .v7-ocean{min-height:920px}.v8-site .v7-ocean-copy{padding-top:65px}.v8-site .v7-ocean-copy h2{font-size:47px}.v8-site .v7-ocean-aside{margin-top:25px;background:var(--v7-pale);padding:14px}.v8-site .v7-ocean-stats{padding-top:45px;margin-top:28px}.v8-site .v7-ocean-stats strong{font-size:52px}.v8-site .v7-ocean-stats span{font-size:10px}.v8-admissions{grid-template-columns:1fr;gap:35px;padding-block:65px}.v8-admissions-art{min-height:430px;width:calc(100% - 15px)}.v8-admissions-note{bottom:0}.v8-admissions-copy h2{font-size:64px}.v8-admissions-copy>p:not(.v7-kicker){font-size:13px;margin-top:20px}.v8-academics{padding:60px 0}.v8-section-heading{display:block;margin-bottom:34px}.v8-section-heading h2{font-size:48px}.v8-section-heading>.v7-text-link{margin-top:24px;font-size:11px}.v8-course-index>a{padding:23px 13px;min-height:240px}.v8-course-index h3{font-size:14px}.v8-course-index p{font-size:10px}.v8-course-abbr,.v8-course-index>a:last-child .v8-course-abbr{font-size:58px}.v8-course-index>a>svg{right:12px;width:17px}.v8-site .v7-research{min-height:840px}.v8-site .v7-research-content{padding-top:75px}.v8-site .v7-campuses{padding:65px 0}.v8-site .v7-campus-heading h2{font-size:48px}.v8-site .v7-campus-view{min-height:400px}.v8-events{padding:60px 0}.v8-event-index>a{grid-template-columns:66px 1fr 18px;gap:15px;padding:22px 0}.v8-event-date{display:block}.v8-event-date strong{font-size:46px}.v8-event-date>span{display:block;font-size:9px;margin-top:5px}.v8-event-index h3{font-size:15px;line-height:1.4}.v8-event-index p{font-size:10px;line-height:1.6}.v8-happenings{padding:65px 0 40px}.v8-stories{grid-template-columns:1fr;gap:42px}.v8-story-secondary{margin-top:0}.v8-story-image{height:280px}.v8-story-secondary .v8-story-image{height:260px}.v8-story-caption h3{font-size:38px}.v8-end-link{margin-top:55px;display:block;padding-top:25px}.v8-end-link>a{margin-top:18px;gap:22px;font-size:40px}.v8-end-link svg{width:28px;height:28px}.v8-body .nx-footer{padding-top:45px!important}.v8-body .footer-top{grid-template-columns:1fr;gap:25px}.v8-body .footer-brand{grid-column:auto}.v8-body .footer-bottom{margin-top:30px}}
+@media(prefers-reduced-motion:reduce){.v8-site .v7-hero{height:auto}.v8-site .v8-course-abbr,.v8-site .v8-story-image img{transition:none}.v8-site .v8-course-index>a:hover .v8-course-abbr{transform:none}}
+
+/* Keep the mobile headline and campus photograph in separate reading zones. */
+@media(max-width:700px){
+ .v8-site .v7-hero-stage{min-height:890px}
+ .v8-site .v7-intro h1{font-size:70px}
+ .v8-site .v7-campus-portal{clip-path:ellipse(62% 25% at 64% 73%)}
+ .v8-site .v7-intro-bottom{margin-top:22px}
+ .v8-site .v7-portal-note{bottom:13%}
+}
