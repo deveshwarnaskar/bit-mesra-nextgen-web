@@ -1,5 +1,5 @@
-import { HomeV4 } from "@/components/HomeV4";
+import { HomeV5 } from "@/components/HomeV5";
 
 export default function Home(){
-  return <HomeV4/>;
+  return <HomeV5/>;
 }
