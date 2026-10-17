@@ -3,8 +3,8 @@
 import { useMemo, useState } from "react";
 import type { FacultyMember } from "@/lib/data";
 
-export function FacultyDirectory({members}:{members:FacultyMember[]}){
-  const [q,setQ]=useState("");
+export function FacultyDirectory({members,initialQuery=""}:{members:FacultyMember[];initialQuery?:string}){
+  const [q,setQ]=useState(initialQuery);
   const [dept,setDept]=useState("All departments");
   const [page,setPage]=useState(1);
   const per=24;
