@@ -19,12 +19,28 @@ export const NAV_SECTIONS: Section[] = [
         { label: "Overview", href: "/content/node-57" }, { label: "Vision & Mission", href: "/content/node-58" }, { label: "History & Legacy", href: "/content/node-35" },
         { label: "Institutional Development Plan", href: search("Institutional Development Plan") }, { label: "Legal & Statutory Information", href: search("Legal & Statutory Information") },
       ]},
-      { title: "Leadership & governance", items: [
-        { label: "Chancellor", href: search("Chancellor") }, { label: "Vice Chancellor", href: search("Vice Chancellor") }, { label: "Key Officers", href: search("Key Officers") },
-        { label: "Deans", href: search("Deans") }, { label: "Executive Council", href: search("Executive Council") }, { label: "Academic Council", href: search("Academic Council") },
+      { title: "Accreditation & recognition", items: [
+        { label: "NAAC", href: search("NAAC") }, { label: "NBA", href: search("NBA") }, { label: "AICTE", href: search("AICTE") }, { label: "CoA", href: search("CoA") }, { label: "PCI", href: search("PCI") }, { label: "UGC / DEB", href: search("UGC DEB") },
       ]},
-      { title: "Accreditation", items: [
-        { label: "NAAC", href: search("NAAC") }, { label: "NBA", href: search("NBA") }, { label: "AICTE", href: search("AICTE") }, { label: "UGC / DEB", href: search("UGC DEB") },
+      { title: "Constituent units", items: [
+        { label: "Campuses & off-campus centres", href: search("Constituent Units Campuses") }, { label: "Center for Distance Education", href: search("Center for Distance Education") }, { label: "BIT Mesra", href: "/content/groups-1" },
+      ]},
+    ]
+  },
+  {
+    slug: "administration", eyebrow: "Leadership & governance", title: "Administration",
+    intro: "Leadership, statutory bodies, officers and governance structures brought together in one clear institutional map.", image: "/media/hero-6.jpeg",
+    groups: [
+      { title: "Leadership", items: [
+        { label: "Chancellor", href: search("Chancellor") }, { label: "Vice Chancellor", href: search("Vice Chancellor") }, { label: "Key Officers", href: search("Key Officers") }, { label: "Deans", href: search("Deans") },
+        { label: "Registrar", href: search("Registrar") }, { label: "Finance Officer", href: search("Finance Officer") }, { label: "Controller of Examinations", href: search("Controller of Examinations") }, { label: "Director IQAC", href: search("Director IQAC") },
+      ]},
+      { title: "Governance bodies", items: [
+        { label: "Executive Council", href: search("Executive Council") }, { label: "Academic Council", href: search("Academic Council") }, { label: "Board of Studies", href: search("Board of Studies") },
+        { label: "Finance Committee", href: search("Finance Committee") }, { label: "Institutional Ethics Committee", href: search("Institutional Ethics Committee") },
+      ]},
+      { title: "Rules & disclosure", items: [
+        { label: "Act & Statutes / MoA", href: search("Act Statutes MoA") }, { label: "Rules & Regulations", href: search("Rules Regulations") }, { label: "Governance Framework", href: search("Governance Framework") }, { label: "Mandatory Disclosure", href: search("Mandatory Disclosure") },
       ]},
     ]
   },
@@ -34,10 +50,10 @@ export const NAV_SECTIONS: Section[] = [
     groups: [
       { title: "Apply", items: [
         { label: "Prospectus", href: search("Prospectus") }, { label: "Admission Notifications", href: search("Admission Notifications") }, { label: "Eligibility Criteria", href: search("Eligibility Criteria") },
-        { label: "Admission Process", href: search("Admission Process") }, { label: "Application Procedure", href: search("Application Procedure") }, { label: "Important Dates", href: search("Important Dates") },
+        { label: "Admission Process", href: search("Admission Process") }, { label: "Application Procedure", href: search("Application Procedure") }, { label: "Selection Process", href: search("Selection Process") }, { label: "Important Dates", href: search("Important Dates") },
       ]},
       { title: "Fees & support", items: [
-        { label: "Fee Structure", href: search("Fee Structure") }, { label: "Payment Guidelines", href: search("Payment Guidelines") }, { label: "Fee Refund Policy", href: search("Fee Refund Policy") }, { label: "Scholarships", href: search("Scholarships") },
+        { label: "Fee Structure", href: search("Fee Structure") }, { label: "Program Wise Fee", href: search("Program Wise Fee") }, { label: "Payment Guidelines", href: search("Payment Guidelines") }, { label: "Fee Refund Policy", href: search("Fee Refund Policy") }, { label: "Scholarships", href: search("Scholarships") },
       ]},
     ]
   },
@@ -50,7 +66,19 @@ export const NAV_SECTIONS: Section[] = [
         { label: "Academic Calendar", href: search("Academic Calendar") }, { label: "Statutes / Ordinance", href: search("Statutes Ordinance") }, { label: "UGC-recognized Online Programs", href: search("UGC-recognized Online Programs") },
       ]},
       { title: "Academic resources", items: [
-        { label: "IQAC", href: search("IQAC") }, { label: "Library", href: search("Library") }, { label: "Academic Collaboration", href: search("Academic Collaboration") },
+        { label: "IQAC", href: search("IQAC") }, { label: "Library", href: search("Library") }, { label: "Academic Collaboration", href: search("Academic Collaboration") }, { label: "Staff", href: search("Staff") },
+      ]},
+    ]
+  },
+  {
+    slug: "examination", eyebrow: "Assessment & records", title: "Examination",
+    intro: "Examination notices, schedules, academic rules and related records surfaced as a dedicated student-facing destination.", image: "/media/hero-5.jpeg",
+    groups: [
+      { title: "Examination information", items: [
+        { label: "Examination notices", href: search("Examination") }, { label: "Academic Calendar", href: search("Academic Calendar") }, { label: "Statutes / Ordinance", href: search("Statutes Ordinance") }, { label: "Controller of Examinations", href: search("Controller of Examinations") },
+      ]},
+      { title: "Student records & services", items: [
+        { label: "Student ERP", href: "https://erpportal.bitmesra.ac.in/" }, { label: "Rules & Regulations", href: search("Rules Regulations") }, { label: "Directory", href: search("Directory") },
       ]},
     ]
   },
@@ -73,11 +101,11 @@ export const NAV_SECTIONS: Section[] = [
     intro: "A residential campus experience with hostels, sports, health services, clubs, NCC, NSS and student support systems.", image: "/media/hero-4.jpeg",
     groups: [
       { title: "Campus facilities", items: [
-        { label: "Sports Facilities", href: search("Sports Facilities") }, { label: "Health Facilities", href: search("Health Facilities") }, { label: "Hostel Facilities", href: search("Hostel Facilities") },
+        { label: "Sports Facilities", href: search("Sports Facilities") }, { label: "Health Facilities", href: search("Health Facilities") }, { label: "Hostel Facilities", href: search("Hostel Facilities") }, { label: "Campus Facilities", href: search("Campus Facilities") },
       ]},
       { title: "Engagement & support", items: [
         { label: "NCC", href: search("NCC") }, { label: "NSS", href: search("NSS") }, { label: "Student Clubs", href: search("Student Clubs") }, { label: "Anti-Ragging Cell", href: search("Anti-Ragging Cell") },
-        { label: "Student Grievance Cell", href: search("Student Grievance Cell") }, { label: "Equal Opportunity Cell", href: search("Equal Opportunity Cell") },
+        { label: "Student Grievance Cell", href: search("Student Grievance Cell") }, { label: "Equal Opportunity Cell", href: search("Equal Opportunity Cell") }, { label: "SEDG Cell", href: search("SEDG Cell") },
       ]},
     ]
   },
@@ -86,7 +114,7 @@ export const NAV_SECTIONS: Section[] = [
     intro: "Placement data, recruitment guidance, internships and career support presented as a single student-to-employer journey.", image: "/media/hero-5.jpeg",
     groups: [
       { title: "Recruitment", items: [
-        { label: "Placement Statistics", href: search("Placement Statistics") }, { label: "Placement Fliers", href: search("Placement Fliers") }, { label: "Batch Profile", href: search("Batch Profile") },
+        { label: "Placement Statistics", href: search("Placement Statistics") }, { label: "Placement Fliers", href: search("Placement Fliers") }, { label: "Academic Programs Offered", href: search("Academic Programs Offered") }, { label: "Batch Profile", href: search("Batch Profile") },
         { label: "Placement Facilities", href: search("Placement Facilities") }, { label: "Campus Recruitment Guidelines", href: search("Campus Recruitment Guidelines") },
       ]},
       { title: "Career support", items: [
@@ -113,7 +141,7 @@ export const NAV_SECTIONS: Section[] = [
         { label: "Address & Location Map", href: search("Address Location Map") }, { label: "Phone Numbers", href: search("Phone Numbers") }, { label: "Official Email IDs", href: search("Official Email IDs") },
       ]},
       { title: "Directories", items: [
-        { label: "Faculty Directory", href: "/faculty" }, { label: "Telephone Directory", href: search("Telephone Directory") }, { label: "Staff Directory", href: search("Staff Directory") },
+        { label: "Faculty Directory", href: "/faculty" }, { label: "Telephone Directory", href: search("Telephone Directory") }, { label: "Staff Directory", href: search("Staff Directory") }, { label: "Directory", href: search("Directory") },
       ]},
     ]
   }
