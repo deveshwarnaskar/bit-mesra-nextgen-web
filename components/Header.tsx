@@ -19,7 +19,7 @@ export function Header() {
     <a className="skip-link" href="#main">Skip to main content</a>
     <div className="utility-bar">
       <div className="shell utility-inner">
-        <div className="utility-links"><Link href="/source-map">Complete index</Link><Link href="/faculty">Faculty directory</Link><a href="https://bitm.cygnusdvlp.in/" target="_blank" rel="noreferrer">Development-site reference ↗</a></div>
+        <div className="utility-links"><Link href="/search?q=Mandatory%20Disclosure">Mandatory Disclosure</Link><Link href="/placements">Career</Link><Link href="/search?q=Information%20Corner">Information Corner</Link><a href="https://bitmesra.ac.in/virtual-tour/" target="_blank" rel="noreferrer">Virtual tour ↗</a></div>
         <div className="utility-links right"><a href="tel:+916512276052">0651 2276052</a><a href="mailto:registrar@bitmesra.ac.in">registrar@bitmesra.ac.in</a></div>
       </div>
     </div>
