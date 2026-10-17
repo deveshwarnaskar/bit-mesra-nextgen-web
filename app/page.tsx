@@ -1,41 +1,240 @@
 import Link from "next/link";
-import { CAMPUSES, DEPARTMENTS, EVENTS, NOTICES } from "@/data/site";
+import { AcademicSwitcher } from "@/components/AcademicSwitcher";
+import { CAMPUSES, DEPARTMENTS, EVENTS, NAV_SECTIONS, NOTICES } from "@/data/site";
 import { FACULTY } from "@/lib/data";
 
-const ArrowIcon=()=> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg>;
-const Spark=()=> <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1.4 8.1 5.9 12.6 14 14-8.1 1.4-12.6 5.9-14 14-1.4-8.1-5.9-12.6-14-14C10.1 14.6 14.6 10.1 16 2Z" fill="currentColor"/></svg>;
+const Arrow = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg>
+);
+const Orbit = () => (
+  <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="48"/><path d="M22 100h156M100 22v156"/><circle className="dot" cx="155" cy="45" r="5"/></svg>
+);
 
-export default function Home(){
- const featured=FACULTY.slice(0,4);
- return <>
-<section className="hero">
- <div className="hero-media"></div><div className="hero-shade"></div><div className="hero-grid"></div>
- <div className="shell hero-content"><div className="hero-copy"><p className="hero-kicker"><span></span> Deemed to be University · Est. 1955</p><h1>Learn deeply.<br/><em>Build boldly.</em></h1><p className="hero-lead">A 780-acre ideas campus where engineering, science, design, management and the humanities meet real-world ambition.</p><div className="hero-cta"><Link className="button primary" href="/admissions">Explore admissions <ArrowIcon/></Link><Link className="button glass" href="/academics">Discover academics</Link></div></div>
- <div className="hero-side"><div className="hero-stat-feature"><span className="spark"><Spark/></span><p>India&apos;s pioneering Department of</p><strong>Space Engineering<br/>& Rocketry</strong><small>Established in 1964</small></div><div className="hero-mini-stats"><div><strong>71+</strong><span>years of legacy</span></div><div><strong>79</strong><span>programmes offered</span></div><div><strong>780</strong><span>acre campus</span></div></div></div>
- </div>
- <div className="hero-bottom"><div className="shell hero-bottom-inner"><span className="live-pill"><i></i> Now at BIT</span><p>Special Round Admission Notification / Internal Branch Sliding for M.Tech. candidates</p><Link href="/search?q=Admission%20Notification">View notice <span>→</span></Link></div></div>
-</section>
+const journeys = [
+  { num:"01", label:"Future student", title:"Study at BIT", copy:"Programmes, eligibility, fees, scholarships, deadlines and application routes.", href:"/admissions", accent:"crimson" },
+  { num:"02", label:"Current student", title:"Get things done", copy:"Academic resources, ERP, calendars, student services, clubs and support cells.", href:"/student-life", accent:"blue" },
+  { num:"03", label:"Researcher", title:"Find a research home", copy:"Themes, laboratories, sponsored projects, faculty and collaboration pathways.", href:"/research", accent:"teal" },
+  { num:"04", label:"Recruiter", title:"Meet BIT talent", copy:"Placement statistics, batch profile, internship pathways and recruitment guidance.", href:"/placements", accent:"gold" },
+];
 
-<section className="journeys section shell"><div className="section-heading"><div><span className="eyebrow">Find your way</span><h2>What brings you to BIT?</h2></div><p>Start with your goal, not the organisation chart. The information architecture is designed around real visitor journeys.</p></div><div className="journey-grid">
- {[["01","I want to study here","Programmes, eligibility, fees, deadlines and admissions.","/admissions"],["02","I am a current student","Academic calendar, ERP, services, clubs and support.","/student-life"],["03","I want to research","Labs, sponsored projects, collaborations and research themes.","/research"],["04","I want to recruit","Placement statistics, batch profile and recruitment guidelines.","/placements"]].map(([n,t,d,h])=><Link className="journey-card" href={h} key={n}><span>{n}</span><div><h3>{t}</h3><p>{d}</p></div><i><ArrowIcon/></i></Link>)}
-</div></section>
+const legacy = [
+  { year:"1955", title:"BIT Mesra is founded", copy:"B. M. Birla establishes the institute at Mesra with a practical, industry-aware vision for technical education." },
+  { year:"1964", title:"Space becomes a discipline", copy:"The Department of Space Engineering & Rocketry begins—an early expression of BIT's appetite for fields before they become obvious." },
+  { year:"Today", title:"A wider academic universe", copy:"Engineering, sciences, architecture, pharmacy, management and the humanities operate across a national network of campuses." },
+];
 
-<section className="story section"><div className="shell story-grid"><div className="story-visual"><div className="story-image"></div><div className="story-caption"><span>Mesra · Ranchi</span><strong>23.412° N · 85.440° E</strong></div></div><div className="story-copy"><span className="eyebrow light">Built on a bigger idea</span><h2>A campus created to make education <em>useful to society.</em></h2><p>Founded in 1955 by industrialist and philanthropist B. M. Birla, BIT Mesra grew from a bold idea: combine rigorous technical education with the freedom to experiment, build and serve.</p><div className="story-points"><div><strong>1955</strong><span>Institute founded at Mesra</span></div><div><strong>1964</strong><span>Space Engineering & Rocketry established</span></div><div><strong>Today</strong><span>Engineering, sciences, architecture, pharmacy & management</span></div></div><Link className="text-link light-link" href="/about">Read the BIT story →</Link></div></div></section>
+export default function Home() {
+  const featured = FACULTY.slice(0, 5);
+  return <div className="nx-home">
+    <section className="nx-hero">
+      <div className="nx-hero-image" aria-hidden="true" />
+      <div className="nx-hero-vignette" aria-hidden="true" />
+      <div className="nx-hero-lines" aria-hidden="true" />
+      <div className="nx-shell nx-hero-shell">
+        <div className="nx-hero-rail" aria-hidden="true"><span>BIT</span><i></i><span>MESRA</span><i></i><span>1955</span></div>
+        <div className="nx-hero-copy">
+          <div className="nx-status"><i></i><span>Deemed to be University · Ranchi, Jharkhand</span></div>
+          <h1>Built to imagine<br/><em>what comes next.</em></h1>
+          <p>Seven decades of engineering ambition, research and public purpose—on a 780-acre residential campus where disciplines are meant to collide.</p>
+          <div className="nx-hero-actions">
+            <Link href="/admissions" className="nx-button nx-button-bright">Explore admissions <Arrow/></Link>
+            <Link href="/academics" className="nx-button nx-button-ghost">Discover academics</Link>
+          </div>
+        </div>
+        <div className="nx-hero-index">
+          <div className="nx-hero-seal"><span>Est.</span><strong>1955</strong><small>Mesra · Ranchi</small></div>
+          <div className="nx-hero-metric"><strong>71+</strong><span>years of legacy</span></div>
+          <div className="nx-hero-metric"><strong>79</strong><span>programmes offered</span></div>
+          <div className="nx-hero-metric"><strong>901</strong><span>faculty records indexed</span></div>
+        </div>
+      </div>
+      <div className="nx-pulse">
+        <div className="nx-shell nx-pulse-inner">
+          <span className="nx-pulse-label"><i></i> Institute pulse</span>
+          <p>Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates</p>
+          <Link href="/search?q=Admission%20Notification">Open notice <span>↗</span></Link>
+        </div>
+      </div>
+    </section>
 
-<section className="section shell programmes"><div className="section-heading"><div><span className="eyebrow">Academic ecosystem</span><h2>Choose a path. Keep your options open.</h2></div><Link className="text-link" href="/academics">All academic information →</Link></div><div className="programme-grid">
- {[["UG","Undergraduate","B.Tech · B.Arch · B.Pharm · BBA · BCA · B.Sc","Build strong foundations across technology, design, science and business."],["PG","Postgraduate","M.Tech · M.Sc · MBA · MCA · M.Pharm · M.Plan","Deepen expertise through advanced coursework and research-led learning."],["PhD","Doctoral","Engineering · Sciences · Management · Humanities","Work with faculty across interdisciplinary research programmes."],["ON","Online","UGC-recognized online programmes","Flexible learning pathways supported by the institute's academic ecosystem."]].map(([code,title,list,desc],i)=><article className={`programme-card pc-${i+1}`} key={code}><div className="programme-top"><span>{code}</span><i><ArrowIcon/></i></div><h3>{title}</h3><p className="programme-list">{list}</p><p>{desc}</p><Link href={`/search?q=${encodeURIComponent(title)}`}>Explore programmes</Link></article>)}
-</div></section>
+    <section className="nx-section nx-shell nx-intro">
+      <div className="nx-intro-heading">
+        <span className="nx-overline">One university · many journeys</span>
+        <h2>Don&apos;t learn the website.<br/><em>Tell it what you need.</em></h2>
+      </div>
+      <div className="nx-intro-copy">
+        <p>The development site exposes a large institutional information set. This prototype keeps that breadth, but reorganises the experience around the people actually looking for it.</p>
+        <div className="nx-proof-line"><span>60 fresh public pages</span><span>901 current faculty records</span><span>3,883 archive records</span></div>
+      </div>
+    </section>
 
-<section className="departments-band"><div className="shell section"><div className="section-heading dark-heading"><div><span className="eyebrow light">20 academic departments</span><h2>From atoms to algorithms to orbit.</h2></div><Link className="text-link light-link" href="/departments">Explore departments →</Link></div><div className="department-cloud">{DEPARTMENTS.map((d,i)=><Link href={`/search?q=${encodeURIComponent(d)}`} key={d}><span>{String(i+1).padStart(2,"0")}</span>{d}</Link>)}</div></div></section>
+    <section className="nx-shell nx-journeys" aria-label="Visitor journeys">
+      {journeys.map((journey) => (
+        <Link key={journey.num} href={journey.href} className={`nx-journey nx-journey-${journey.accent}`}>
+          <span className="nx-journey-num">{journey.num}</span>
+          <div><span className="nx-overline">{journey.label}</span><h3>{journey.title}</h3><p>{journey.copy}</p></div>
+          <i className="nx-round-arrow"><Arrow/></i>
+        </Link>
+      ))}
+    </section>
 
-<section className="section shell research-home"><div className="section-heading"><div><span className="eyebrow">Research at BIT</span><h2>Questions that cross boundaries.</h2></div><p>Research themes surfaced as stories—not buried in organisational pages.</p></div><div className="research-grid"><Link className="research-card research-large" href="/content/node-44"><div className="research-img r1"></div><div className="research-overlay"><span>Artificial Intelligence · Cybersecurity · Data Science</span><h3>Intelligence you can trust.</h3><p>Developing intelligent systems, data-driven methods and secure digital infrastructure.</p><b>Explore research <ArrowIcon/></b></div></Link><Link className="research-card" href="/content/node-43"><div className="research-img r2"></div><div className="research-overlay"><span>Sustainable Energy</span><h3>Powering mobility differently.</h3><b>Explore <ArrowIcon/></b></div></Link><Link className="research-card" href="/content/node-42"><div className="research-img r3"></div><div className="research-overlay"><span>Space Engineering</span><h3>Engineering beyond Earth.</h3><b>Explore <ArrowIcon/></b></div></Link></div></section>
+    <section className="nx-section nx-now">
+      <div className="nx-shell">
+        <div className="nx-section-head nx-section-head-light">
+          <div><span className="nx-overline">The institute in one glance</span><h2>An information architecture<br/>with no dead ends.</h2></div>
+          <p>Every major domain surfaced on the audited development site remains reachable—from governance and admissions to research, support cells, alumni and directories.</p>
+        </div>
+        <div className="nx-domain-grid">
+          {NAV_SECTIONS.map((section, index) => (
+            <Link key={section.slug} href={`/${section.slug}`} className="nx-domain-card">
+              <span>{String(index + 1).padStart(2,"0")}</span>
+              <div><h3>{section.title}</h3><p>{section.intro}</p></div>
+              <b>Explore <Arrow/></b>
+            </Link>
+          ))}
+        </div>
+        <div className="nx-utility-dock">
+          <span>Fast lane</span>
+          <Link href="/search?q=Academic%20Calendar">Academic calendar</Link>
+          <Link href="/faculty">Faculty directory</Link>
+          <Link href="/search?q=notice">Notices</Link>
+          <a href="https://erpportal.bitmesra.ac.in/" target="_blank" rel="noreferrer">Student ERP ↗</a>
+          <Link href="/contact">Contact</Link>
+        </div>
+      </div>
+    </section>
 
-<section className="faculty-strip section"><div className="shell"><div className="section-heading"><div><span className="eyebrow">People of BIT</span><h2>Meet the faculty.</h2></div><div><strong className="faculty-count">901</strong><p className="faculty-count-label">public directory records indexed</p></div></div><div className="faculty-preview">{featured.map(m=><a href={m.profile} target="_blank" rel="noreferrer" className="faculty-preview-card" key={m.profile}><div>{m.photo?<img src={m.photo} alt={m.alt||m.name}/>:null}</div><span>{m.department}</span><h3>{m.name}</h3><p>{m.designation}</p><b>Profile ↗</b></a>)}</div><div className="center-link"><Link className="button outline" href="/faculty">Search the full faculty directory <ArrowIcon/></Link></div></div></section>
+    <section className="nx-section nx-shell nx-academics">
+      <div className="nx-section-head">
+        <div><span className="nx-overline">Academic ecosystem</span><h2>Choose a level.<br/><em>Keep a horizon.</em></h2></div>
+        <p>Programme discovery should feel like exploration, not a PDF hunt. Start with the academic level, then move into departments, people and source material.</p>
+      </div>
+      <AcademicSwitcher />
+      <div className="nx-department-marquee">
+        <div className="nx-dept-title"><span>20 departments & centres</span><Link href="/departments">View directory ↗</Link></div>
+        <div className="nx-dept-grid">
+          {DEPARTMENTS.map((department, index) => (
+            <Link href={`/search?q=${encodeURIComponent(department)}`} key={department}><span>{String(index + 1).padStart(2,"0")}</span>{department}</Link>
+          ))}
+        </div>
+      </div>
+    </section>
 
-<section className="campus-network section"><div className="shell"><div className="section-heading"><div><span className="eyebrow">One institute, many places</span><h2>The BIT network.</h2></div><p>Explore the Mesra campus and off-campus centres through one coherent experience.</p></div><div className="campus-grid">{CAMPUSES.map((c,i)=><Link href={c.href} className={`campus-card campus-${i}`} key={c.name}><img src={c.image} alt=""/><div><span>{c.role}</span><h3>BIT {c.name}</h3><b>Explore campus ↗</b></div></Link>)}</div></div></section>
+    <section className="nx-research">
+      <div className="nx-shell nx-research-shell">
+        <div className="nx-research-heading">
+          <div className="nx-orbit"><Orbit/></div>
+          <span className="nx-overline">Research at BIT</span>
+          <h2>Serious questions<br/>need <em>crossing lines.</em></h2>
+          <p>Three themes highlighted by the development site, reframed as an immersive research gateway with direct routes into the indexed source material.</p>
+          <Link href="/research" className="nx-arrow-link nx-arrow-link-light">Enter the research ecosystem <span>↗</span></Link>
+        </div>
+        <div className="nx-research-stack">
+          <Link href="/content/node-44" className="nx-research-card nx-research-card-large">
+            <img src="/media/research-3.png" alt=""/>
+            <div><span>01 · Intelligent systems</span><h3>AI, Cybersecurity<br/>& Data Science</h3><p>Intelligence, data-driven methods and secure digital infrastructure.</p><b>Explore theme ↗</b></div>
+          </Link>
+          <div className="nx-research-pair">
+            <Link href="/content/node-43" className="nx-research-card"><img src="/media/research-2.png" alt=""/><div><span>02 · Energy transition</span><h3>Sustainable Energy & Electric Mobility</h3><b>Explore ↗</b></div></Link>
+            <Link href="/content/node-42" className="nx-research-card"><img src="/media/research-1.png" alt=""/><div><span>03 · Beyond Earth</span><h3>Space Engineering & Rocketry</h3><b>Explore ↗</b></div></Link>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section className="section shell updates"><div className="updates-grid"><div><div className="section-heading compact"><div><span className="eyebrow">Noticeboard</span><h2>Latest notices</h2></div><Link className="text-link" href="/search?q=notice">All notices →</Link></div><div className="notice-list">{NOTICES.map(n=><Link href={`/search?q=${encodeURIComponent(n.title)}`} key={n.title}><div className="notice-date"><strong>{n.date.split(" ")[0]}</strong><span>{n.date.split(" ").slice(1).join(" ")}</span></div><div><span className="tag">{n.tag}</span><h3>{n.title}</h3></div><i><ArrowIcon/></i></Link>)}</div></div><div className="events-panel"><div className="section-heading compact"><div><span className="eyebrow light">Calendar</span><h2>Upcoming</h2></div></div>{EVENTS.map(e=><Link href={`/search?q=${encodeURIComponent(e.title)}`} className="event-row" key={e.title}><div className="event-date"><strong>{e.day}</strong><span>{e.mon}</span></div><div><h3>{e.title}</h3><p>{e.meta}</p></div><span>↗</span></Link>)}<Link className="light-link text-link" href="/search?q=events">See all events →</Link></div></div></section>
+    <section className="nx-section nx-legacy">
+      <div className="nx-shell">
+        <div className="nx-section-head">
+          <div><span className="nx-overline">Legacy is a launchpad</span><h2>History, without<br/><em>living in the past.</em></h2></div>
+          <p>The story of BIT works best when milestones explain the institution&apos;s character: practical education, early bets on emerging fields and a culture of building.</p>
+        </div>
+        <div className="nx-legacy-stage">
+          <div className="nx-legacy-photo"><img src="/media/hero-6.jpeg" alt="BIT Mesra campus"/><span>Mesra · Ranchi · 23.412° N</span></div>
+          <div className="nx-legacy-list">
+            {legacy.map((item, index) => <article key={item.year}><span>{String(index + 1).padStart(2,"0")}</span><strong>{item.year}</strong><div><h3>{item.title}</h3><p>{item.copy}</p></div></article>)}
+            <Link href="/about" className="nx-arrow-link">Read the BIT story <span>↗</span></Link>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section className="admission-cta"><div className="admission-bg"></div><div className="shell admission-inner"><div><span className="eyebrow light">Admissions 2026–27</span><h2>Your next chapter could start here.</h2><p>Find the programme and application route that fits where you want to go.</p></div><div><Link className="button white" href="/admissions">Explore admissions <ArrowIcon/></Link><a className="button glass" href="https://erpportal.bitmesra.ac.in/" target="_blank" rel="noreferrer">Student ERP ↗</a></div></div></section>
-</>;
+    <section className="nx-people">
+      <div className="nx-shell nx-people-shell">
+        <div className="nx-people-copy">
+          <span className="nx-overline">People of BIT</span>
+          <h2>Find the person<br/>behind the field.</h2>
+          <p>The audited development site contains 901 public faculty records across 76 directory pages. Here they become one searchable, filterable directory instead of a long paginated list.</p>
+          <form action="/faculty" className="nx-faculty-search"><label htmlFor="faculty-home-search">Search the directory</label><div><input id="faculty-home-search" name="q" placeholder="Name, department or designation"/><button type="submit">Search <span>↗</span></button></div></form>
+          <Link href="/faculty" className="nx-arrow-link">Browse all 901 indexed records <span>↗</span></Link>
+        </div>
+        <div className="nx-people-collage">
+          {featured.map((member, index) => (
+            <a className={`nx-person nx-person-${index + 1}`} href={member.profile} target="_blank" rel="noreferrer" key={member.profile}>
+              {member.photo ? <img src={member.photo} alt={member.alt || member.name}/> : <div className="nx-person-placeholder">BIT</div>}
+              <span>{member.department}</span><strong>{member.name}</strong><small>{member.designation}</small>
+            </a>
+          ))}
+          <div className="nx-people-count"><strong>901</strong><span>public faculty<br/>records indexed</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section className="nx-section nx-shell nx-campuses">
+      <div className="nx-section-head">
+        <div><span className="nx-overline">One institute · many places</span><h2>A network with<br/><em>Mesra at its heart.</em></h2></div>
+        <p>Campus discovery uses the same visual system and information hierarchy, so moving between locations never feels like moving between unrelated websites.</p>
+      </div>
+      <div className="nx-campus-map">
+        <div className="nx-campus-main">
+          <img src="/media/campus-mesra.png" alt="BIT Mesra campus"/>
+          <div><span>Main residential campus</span><h3>BIT Mesra</h3><p>Ranchi, Jharkhand · 780 acres</p><Link href="/content/groups-1">Explore Mesra ↗</Link></div>
+        </div>
+        <div className="nx-campus-list">
+          {CAMPUSES.slice(1).map((campus, index) => <Link key={campus.name} href={campus.href}><span>{String(index + 2).padStart(2,"0")}</span><img src={campus.image} alt=""/><div><small>{campus.role}</small><strong>BIT {campus.name}</strong></div><b>↗</b></Link>)}
+        </div>
+      </div>
+    </section>
+
+    <section className="nx-section nx-updates">
+      <div className="nx-shell nx-updates-grid">
+        <div className="nx-noticeboard">
+          <div className="nx-mini-head"><div><span className="nx-overline">Noticeboard</span><h2>What changed?</h2></div><Link href="/search?q=notice">All notices ↗</Link></div>
+          <div className="nx-notice-list">
+            {NOTICES.map((notice, index) => <Link href={`/search?q=${encodeURIComponent(notice.title)}`} key={notice.title}><span>{String(index + 1).padStart(2,"0")}</span><div><small>{notice.date} · {notice.tag}</small><h3>{notice.title}</h3></div><b>↗</b></Link>)}
+          </div>
+        </div>
+        <aside className="nx-events">
+          <span className="nx-overline">Upcoming</span><h2>On campus</h2>
+          {EVENTS.map(event => <Link href={`/search?q=${encodeURIComponent(event.title)}`} key={event.title}><div className="nx-event-date"><strong>{event.day}</strong><span>{event.mon}</span></div><div><h3>{event.title}</h3><p>{event.meta}</p></div><b>↗</b></Link>)}
+          <Link href="/search?q=events" className="nx-events-all">See all indexed events →</Link>
+        </aside>
+      </div>
+    </section>
+
+    <section className="nx-index-section">
+      <div className="nx-shell nx-index-grid">
+        <div>
+          <span className="nx-overline">No information sacrificed</span>
+          <h2>Beautiful at the surface.<br/><em>Complete underneath.</em></h2>
+          <p>The redesign does not win by deleting the difficult parts of a university website. It layers a clear interface over the information we actually captured.</p>
+        </div>
+        <div className="nx-index-stats">
+          <Link href="/source-map"><strong>60</strong><span>fresh public development-site pages</span><b>Source map ↗</b></Link>
+          <Link href="/faculty"><strong>901</strong><span>current faculty directory records</span><b>Faculty ↗</b></Link>
+          <Link href="/search"><strong>3,883</strong><span>older structured archive records, clearly labelled</span><b>Unified search ↗</b></Link>
+          <Link href="/departments"><strong>20</strong><span>departments & centres surfaced for discovery</span><b>Departments ↗</b></Link>
+        </div>
+      </div>
+    </section>
+
+    <section className="nx-final-cta">
+      <div className="nx-final-image" aria-hidden="true"></div>
+      <div className="nx-shell nx-final-inner">
+        <span className="nx-overline">Admissions 2026–27</span>
+        <h2>Your next chapter<br/>can start at Mesra.</h2>
+        <p>Find the programme, requirements and application route that fit where you want to go.</p>
+        <div><Link href="/admissions" className="nx-button nx-button-bright">Explore admissions <Arrow/></Link><Link href="/search" className="nx-button nx-button-ghost">Search everything</Link></div>
+      </div>
+    </section>
+  </div>;
 }
