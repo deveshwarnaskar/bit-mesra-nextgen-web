@@ -21,7 +21,7 @@ export function Footer(){return <footer className="site-footer nx-footer">
   </div>
   <div className="shell footer-top nx-footer-top">
     <div className="footer-brand"><img src="/media/bit-logo-white.svg" alt=""/><h2>BIT Mesra</h2><p>Mesra, Ranchi, Jharkhand 835215, India</p><div className="footer-contact"><a href="tel:+916512276052">+91 651 2276052</a><a href="mailto:registrar@bitmesra.ac.in">registrar@bitmesra.ac.in</a></div><div className="nx-footer-cta"><a href="https://erpportal.bitmesra.ac.in/" target="_blank" rel="noreferrer">Student ERP ↗</a><Link href="/search">Search everything ↗</Link></div></div>
-    {groups.map(([title,items])=><div className="footer-group" key={title}><h3>{title}</h3>{items.map(item=><Link href={searchHref(item)} key={item}>{item}</Link>)}</div>)}
+    {groups.map(([title,items])=><details className="footer-group" key={title}><summary>{title}<span aria-hidden="true">+</span></summary><div>{items.map(item=><Link href={searchHref(item)} key={item}>{item}</Link>)}</div></details>)}
   </div>
-  <div className="shell footer-bottom nx-footer-bottom"><p>© 2026 Birla Institute of Technology, Mesra · Concept prototype</p><div><Link href="/source-map">Complete content index</Link><span>•</span><Link href="/faculty">901-record faculty directory</Link><span>•</span><a href="https://bitmesra.ac.in/virtual-tour/" target="_blank" rel="noreferrer">Virtual tour ↗</a></div></div>
+  <div className="shell footer-bottom nx-footer-bottom"><p>© 2026 Birla Institute of Technology, Mesra · Concept prototype</p><div><Link href="/source-map">Complete content index</Link><span>•</span><Link href="/faculty">Faculty directory</Link><span>•</span><a href="https://bitmesra.ac.in/virtual-tour/" target="_blank" rel="noreferrer">Virtual tour ↗</a></div></div>
 </footer>}

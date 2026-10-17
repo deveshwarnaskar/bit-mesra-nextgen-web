@@ -1,4 +1,3 @@
-import { HomeV7 } from "@/components/HomeV7";
-import { FACULTY } from "@/lib/data";
+import { HomeV8 } from "@/components/HomeV8";
 
-export default function Home(){return <HomeV7 facultyCount={FACULTY.length}/>;}
+export default function Home(){return <HomeV8/>;}
