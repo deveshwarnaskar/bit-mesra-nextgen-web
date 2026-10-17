@@ -3,7 +3,7 @@ import "./globals.css";
 import "./ultimate.css";
 import "./footer-v2.css";
 import "./nav-v2-fix.css";
-import "./visual-v6.css";
+import "./visual-v7.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
@@ -13,5 +13,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({children}:{children:React.ReactNode}){
-  return <html lang="en"><body><Header/><main id="main">{children}</main><Footer/></body></html>;
+  return <html lang="en"><body className="v7-body"><Header/><main id="main">{children}</main><Footer/></body></html>;
 }

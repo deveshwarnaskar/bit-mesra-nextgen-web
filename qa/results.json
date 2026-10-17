@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "heroInitial": true,
+    "heroResolve": true,
+    "webgl": "true",
+    "pause": true,
+    "resume": true,
+    "journeyFocus": true,
+    "research": true,
+    "campus": true,
+    "facultySearch": true,
+    "routes": {
+      "count": 24,
+      "bad": []
+    },
+    "images": [],
+    "megaMenu": true,
+    "reducedMotion": true,
+    "keyboardFocus": true,
+    "addedGalleryAssets": [
+      {
+        "src": "/media/gallery-2.png",
+        "status": 200
+      },
+      {
+        "src": "/media/gallery-4.png",
+        "status": 200
+      }
+    ]
+  },
+  "dimensions": {
+    "viewport": 1440,
+    "width": 1440,
+    "height": 10856,
+    "garbled": false
+  },
+  "errors": [],
+  "finalHeroState": {
+    "opacity": "1",
+    "visibility": "visible"
+  }
+}
