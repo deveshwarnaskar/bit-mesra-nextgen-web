@@ -6,6 +6,7 @@ import "./nav-v2-fix.css";
 import "./visual-v9.css";
 import "./spatial-pillars.css";
 import "./opening-slideshow.css";
+import "./aurora-background.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
