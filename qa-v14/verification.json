@@ -1,0 +1,107 @@
+{
+  "homeSections": [
+    {
+      "id": "campus-film",
+      "height": 1558,
+      "width": 1440,
+      "background": "rgb(0, 48, 73)"
+    },
+    {
+      "id": "welcome",
+      "height": 487.765625,
+      "width": 1328,
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "id": "admissions",
+      "height": 560,
+      "width": 1440,
+      "background": "rgb(193, 18, 31)"
+    },
+    {
+      "id": "programmes",
+      "height": 588.34375,
+      "width": 1440,
+      "background": "rgb(0, 48, 73)"
+    },
+    {
+      "id": "research",
+      "height": 692.25,
+      "width": 1328,
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "id": "campuses",
+      "height": 484.046875,
+      "width": 1440,
+      "background": "rgb(193, 18, 31)"
+    },
+    {
+      "id": "events",
+      "height": 757.25,
+      "width": 1328,
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "id": "happenings",
+      "height": 757.25,
+      "width": 1440,
+      "background": "rgb(234, 241, 245)"
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "innerPagesUnchanged": [
+    "/about",
+    "/academics",
+    "/departments",
+    "/faculty",
+    "/search?q=admission",
+    "/content/node-14",
+    "/source-map"
+  ],
+  "videoUnchanged": true,
+  "campusSelectors": true,
+  "campusWrap": true,
+  "sharedCardAnimation": true,
+  "galleryArrowsAndKeyboard": true,
+  "pointerTilt": true,
+  "lightMoves": {
+    "before": {
+      "position": "215.615% 52.8128%",
+      "transform": "matrix(1.09501, 0, -0.00476221, 1.09501, 21.611, -17.9883)"
+    },
+    "after": {
+      "position": "244.051% 51.865%",
+      "transform": "matrix(1.07984, 0, -0.0476015, 1.07984, -8.96363, -7.07827)"
+    }
+  },
+  "tabs": true,
+  "reducedMotion": true,
+  "pageErrors": [],
+  "finalPolish": {
+    "campusArrowContrast": true,
+    "arrowStillOperates": true,
+    "continuousAlternateFlow": true
+  }
+}
