@@ -1,42 +1,39 @@
-# Spatial pillar controls — design QA
+# V11 opening slideshow and clip cleanup — design QA
 
-Source truth: user annotations image(20261018-021423).png (1518×742) and image(20261018-021304).png (1494×590), inspected from the supplied scratch attachment paths. Scope is the three marked pads and controls only.
+Source truth: supplied images 1–11, inspected locally by their upload filenames. Pictures 1 and 2 distinguish the opening image from the existing morph. Pictures 3–9 select seven slideshow images; pictures 5–9 request removal of their baked marketing typography. Picture 10 marks the embedded blue strip and sparkle watermark. Picture 11 is review-only, not approved for implementation.
 
-Implementation: qa-v10/pads-final.jpg, qa-v10/description-0.jpg through description-2.jpg, qa-v10/mobile-open.jpg, qa-v10/width-*.jpg. Desktop CSS viewport 1518×824, deviceScaleFactor 1. Header crop removes 82px to compare 1518×742 content regions. The source contains a black area and annotations; these are reference markup, not website content. Architectural frames differ slightly as the camera moves; the foreground-pad positions and front-facing panel orientation are the comparison target. Combined source/implementation comparison was inspected, followed by focused panel and description captures.
+## Scope and visual evidence
+- Browser-rendered implementation: qa-v11/opening-first.jpg, opening-second.jpg, film-0.25.jpg, film-0.467.jpg, film-0.99.jpg, late-hover.jpg and width-*.jpg.
+- Baseline: commit 617b572 and qa-v10 captures. Existing app/visual-v9.css, app/spatial-pillars.css, homepage sections, header and footer are unchanged.
+- CSS viewport 1920×1000, density 1: hero box x0/y112/1920×918. Native image layer still fills the same absolute frame. Mobile/responsive evidence at widths 1440, 1024, 768 and 390.
+- Source screenshot zoom/CSS viewport is unavailable, so native provided-image pixels are not treated as equivalent CSS coordinates. The geometry guarantee comes from the unchanged layout CSS and image-wrapper positioning. The supplied pictures and implementation were opened and inspected; focused checks covered the final buttons and watermark area.
 
-## Findings and iterations
-- P2, fixed: inherited opening photograph remained behind the mobile letterbox, producing an oversized second campus image. Fade that photograph with the actual film opacity; matched contain/cover rectangle now anchors the scene and controls.
-- P2, fixed: the whole control group faded during arrival, making description text faint. Controls now use an opaque upward reveal; only their bases illuminate with arrival progress.
-- P2, fixed: Escape did not close a pointer-open description when the pointer control lacked keyboard focus. A cleaned-up key listener closes the disclosure.
-- P2, fixed: pointer movement across the gap between a panel and its description could close it. An invisible hit-area bridge preserves hover while reaching Read more.
-- Refinement completed: taller panel faces follow the annotated upright rectangles rather than the previous horizontal cards.
+## Findings and intentional constraints
+No remaining actionable P0/P1/P2 implementation findings.
+- The first two selected banners retain their existing jubilee/convocation wording because text removal was requested only for pictures 5–9. Their wide source aspect ratio is cropped by the existing cover frame, as requested; no frame/boundary changes were introduced.
+- Existing opening BIT MESRA title, shade, Apply Now and location text stay in place.
+- The image edits reconstruct only the promotional-overlay areas. Original user uploads are retained. Five cleaned slideshow derivatives were generated with the built-in image tool.
+- The navy area is baked into the holographic source. A derivative holds its final clean campus frame at about 6.6s for the remainder, before the embedded navy panel enters. This avoids inventing lawn/building imagery or painting over structures.
+- Watermark cleanup is localized to the lower-right 66×70 source-pixel region in both clip derivatives. Original MP4/WebM media remain unchanged and recoverable.
+- The building-completion comparison is a separate approximate still-frame proposal, not an edited moving-film replacement. It is absent from public assets and component references.
 
 ## Required fidelity surfaces
-- Typography: existing Manrope/DM Sans retained; upright, centered titles; smaller mobile labels remain legible; descriptions use 12px text and 1.7 line height.
-- Spacing/layout: controls anchor at the three foreground pads in video coordinates; same object-fit rectangle used for overlays and video. Six viewport checks keep all faces inside the viewport and report no page overflow.
-- Color: sky-blue panel surfaces and raised bases follow the requested change. Existing #003049 text, #C1121F icons and links, and the rest of the site palette remain.
-- Assets: original supplied video files and WebM/MP4 sources unchanged. Existing prototype SVG icons retained. These live controls are HTML/CSS overlays, not baked into or generated inside the source video.
-- Copy: original pillar titles, excerpts and destinations retained. Restored missing whitespace/punctuation in the inherited history excerpt; no new animation captions added.
+- Typography: existing interface fonts, title sizes and content preserved; five selected image captions removed.
+- Spacing/layout: hero dimensions, sticky scene, transitions and 640px scroll travel unchanged; seven images use the existing cover image area.
+- Color: existing site palette and panel colors retained. Final scene now shows the original campus lawn between buttons.
+- Assets: original public banner7/8 used for the first two slides, without captured carousel arrows. Five supplied picture derivatives cleaned through image editing. No building additions enter the website.
+- Copy/content: no new visible homepage copy, sections, faculty content or animation captions.
 
 ## Verification
-Headless browser only on the user's PC; no foreground keyboard, mouse or browser operations.
-- Forward and backward native media seeks, existing 640px scroll travel and clip timing retained.
-- All three hover descriptions; moving from control to description; keyboard focus, Tab to Read more, Escape dismissal.
-- Touch tap at 390×844; only active description visible and fully opaque.
-- Three destination routes return 200.
-- Widths 1920, 1440, 1280, 1024, 768, 390; all controls within viewport, no horizontal overflow.
-- Reduced-motion alternative retains visible focusable controls.
-- No browser runtime errors.
-- Targeted ESLint, TypeScript and production build passed.
-- Detailed browser output: qa-v10/results.json.
+- Targeted ESLint, TypeScript and production build completed.
+- Seven image loads; automatic advance; pauses on hover/focus, hidden document, reduced motion, or film progress.
+- Forward/reverse native video seeks; both cleaned WebM sources decode without errors.
+- Three original 3D controls retain their placement, hover disclosure and destinations.
+- Responsive checks report no horizontal overflow; reduced motion uses the clean static campus still.
+- No runtime errors. Detailed evidence: qa-v11/results.json.
+- All browser automation ran headlessly in the background.
 
-## Implementation checklist
-- [x] Remove the separate solid pillar dock.
-- [x] Emerge from the marked video pads with sky-blue bases and front-facing faces.
-- [x] Preserve footage, timing, content, and destinations.
-- [x] Verify descriptions, keyboard/touch operation and responsive placement.
-
-Follow-up: additional text during the film is deliberately deferred at the user's request.
+## Review-only deliverable
+BIT-Mesra-Building-Completion-Review.mp4 is an 8-second before/after still-frame comparison of a possible side-wing completion. It is not a verified architectural reconstruction. The original model silhouette is preserved in the composited preview; side insertions are approximate. It has not been wired into the site.
 
 final result: passed
-

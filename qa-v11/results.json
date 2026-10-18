@@ -1,0 +1,141 @@
+{
+  "hero": {
+    "x": 0,
+    "y": 112,
+    "width": 1920,
+    "height": 918
+  },
+  "first": "0",
+  "next": "1",
+  "slides": [
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee.jpg&w=3840&q=75",
+      "alt": "BIT Mesra platinum jubilee celebration",
+      "loaded": true
+    },
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconvocation.jpg&w=3840&q=75",
+      "alt": "BIT Mesra convocation ceremony",
+      "loaded": true
+    },
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fworkshop.jpg&w=3840&q=75",
+      "alt": "Students working in the mechanical engineering workshop",
+      "loaded": true
+    },
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fsunset.jpg&w=3840&q=75",
+      "alt": "BIT Mesra campus and main building at sunset",
+      "loaded": true
+    },
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fstudents.jpg&w=3840&q=75",
+      "alt": "Students walking along the palm-lined campus road",
+      "loaded": true
+    },
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Frocket.jpg&w=3840&q=75",
+      "alt": "Rocket exhibit on the wooded BIT Mesra campus",
+      "loaded": true
+    },
+    {
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconcert.jpg&w=3840&q=75",
+      "alt": "Performance at BIT Mesra's annual cultural festival",
+      "loaded": true
+    }
+  ],
+  "frozenDuringFilm": true,
+  "states": [
+    {
+      "progress": "0.250",
+      "videos": [
+        {
+          "time": 4.102679,
+          "ready": 4,
+          "duration": 9.917,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture-clean-v11.webm"
+        },
+        {
+          "time": 1,
+          "ready": 4,
+          "duration": 10,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic-clean-v11.webm"
+        }
+      ]
+    },
+    {
+      "progress": "0.467",
+      "videos": [
+        {
+          "time": 8.780515,
+          "ready": 4,
+          "duration": 9.917,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture-clean-v11.webm"
+        },
+        {
+          "time": 1,
+          "ready": 4,
+          "duration": 10,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic-clean-v11.webm"
+        }
+      ]
+    },
+    {
+      "progress": "0.991",
+      "videos": [
+        {
+          "time": 9.7,
+          "ready": 4,
+          "duration": 9.917,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture-clean-v11.webm"
+        },
+        {
+          "time": 8,
+          "ready": 4,
+          "duration": 10,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic-clean-v11.webm"
+        }
+      ]
+    },
+    {
+      "progress": "0.250",
+      "videos": [
+        {
+          "time": 4.115909,
+          "ready": 4,
+          "duration": 9.917,
+          "src": "http://127.0.0.1:3500/media/cinematic/architecture-clean-v11.webm"
+        },
+        {
+          "time": 1,
+          "ready": 4,
+          "duration": 10,
+          "src": "http://127.0.0.1:3500/media/cinematic/holographic-clean-v11.webm"
+        }
+      ]
+    }
+  ],
+  "widths": [
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    }
+  ],
+  "reduced": "block",
+  "errors": [],
+  "pauseOnHover": true,
+  "pauseOnFocus": true,
+  "consoleErrors": []
+}

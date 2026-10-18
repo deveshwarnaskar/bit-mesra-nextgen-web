@@ -1,0 +1,8 @@
+/* Only the image layer changes; the existing hero and sticky scene retain their geometry. */
+.v11-opening-slideshow .v11-opening-slide{opacity:0;transition:opacity .85s ease;object-fit:cover}
+.v11-opening-slideshow .v11-opening-slide.is-current{opacity:1}
+.v11-opening-slideshow .v11-reduced-campus{display:none}
+@media(prefers-reduced-motion:reduce){
+ .v11-opening-slideshow .v11-opening-slide{display:none}
+ .v11-opening-slideshow .v11-reduced-campus{display:block}
+}
