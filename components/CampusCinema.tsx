@@ -7,6 +7,7 @@ import { ArrowDown, ArrowUpRight } from "@phosphor-icons/react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import source from "@/data/home-reference-v9.json";
+import { OpeningSlideshow } from "./OpeningSlideshow";
 
 gsap.registerPlugin(ScrollTrigger);
 const clamp=(v:number)=>Math.max(0,Math.min(1,v));
@@ -85,9 +86,9 @@ export function CampusCinema(){
 
   return <section className="v9-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
     <div className="v9-cinema-stage">
-      <div className="v9-opening-photo"><Image src="/media/cinematic/campus-opening.jpg" alt="BIT Mesra main building, lawns and surrounding campus" fill priority sizes="100vw"/></div>
-      <video ref={architecture} className="v9-film v9-film-architecture" poster="/media/cinematic/architecture-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}><source src="/media/cinematic/architecture.webm" type="video/webm"/><source src="/media/cinematic/architecture.mp4" type="video/mp4"/></video>
-      <video ref={holographic} className="v9-film v9-film-holographic" poster="/media/cinematic/campus-opening.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}><source src="/media/cinematic/holographic.webm" type="video/webm"/><source src="/media/cinematic/holographic.mp4" type="video/mp4"/></video>
+      <OpeningSlideshow/>
+      <video ref={architecture} className="v9-film v9-film-architecture" poster="/media/cinematic/architecture-clean-poster-v11.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}><source src="/media/cinematic/architecture-clean-v11.webm" type="video/webm"/><source src="/media/cinematic/architecture-clean-v11.mp4" type="video/mp4"/></video>
+      <video ref={holographic} className="v9-film v9-film-holographic" poster="/media/cinematic/campus-clean-poster-v11.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}><source src="/media/cinematic/holographic-clean-v11.webm" type="video/webm"/><source src="/media/cinematic/holographic-clean-v11.mp4" type="video/mp4"/></video>
       <div className="v9-hero-shade"/>
       <div className="v9-opening v9-shell">
         <p>BIRLA INSTITUTE OF TECHNOLOGY</p>
