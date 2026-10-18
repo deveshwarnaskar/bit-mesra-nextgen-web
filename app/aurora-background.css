@@ -1,59 +1,83 @@
-/* White/red adaptation of the supplied aurora, scoped to two existing white sections. */
+/* Four red/white surface designs; all decoration stays outside normal layout. */
 .v12-flow-section{position:relative;isolation:isolate}
 .v12-aurora{
  position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);
- overflow:hidden;z-index:-1;pointer-events:none;contain:paint;
- --v12-white:repeating-linear-gradient(100deg,#fff 0%,#fff 7%,#fff0 10%,#fff0 12%,#fff 16%);
- --v12-colors:repeating-linear-gradient(100deg,#c1121f 10%,#f7a4ad 15%,#fce1e5 20%,#fff 25%,#d34450 30%);
- -webkit-mask-image:linear-gradient(transparent 0%,#000 18%,#000 80%,transparent 100%);
- mask-image:linear-gradient(transparent 0%,#000 18%,#000 80%,transparent 100%);
+ z-index:-1;overflow:hidden;pointer-events:none;contain:paint;
+ -webkit-mask-image:linear-gradient(transparent,#000 12%,#000 86%,transparent);
+ mask-image:linear-gradient(transparent,#000 12%,#000 86%,transparent);
 }
-.v12-aurora__ribbons{
- position:absolute;inset:-35% -10%;background-image:var(--v12-white),var(--v12-colors);
- background-size:300% 200%,200% 200%;background-position:50% 50%,50% 50%;
- filter:blur(12px);opacity:.52;transform:rotate(-8deg) scale(1.14);
- animation:v12-aurora-drift 60s linear infinite;animation-play-state:paused;
+.v12-aurora[data-contained="true"]{left:0;width:100%;transform:none;border-radius:inherit}
+.v12-aurora[data-quiet="true"]{opacity:.48}
+.v12-aurora::before,.v12-aurora::after,.v12-aurora__ribbons{
+ content:"";position:absolute;inset:-16% -6%;background-repeat:no-repeat;
+ animation:v13-flow-fold 32s ease-in-out infinite alternate;animation-play-state:paused;
+ transform-origin:70% 60%;
 }
-.v12-aurora__ribbons::after{
- content:"";position:absolute;inset:0;background-image:var(--v12-white),var(--v12-colors);
- background-size:200% 100%,150% 100%;background-position:50% 50%,50% 50%;
- mix-blend-mode:soft-light;opacity:.6;
- animation:v12-aurora-drift 90s linear infinite reverse;animation-play-state:paused;
+.v12-aurora::after{animation-name:v13-flow-counter;animation-duration:44s}
+.v12-aurora__ribbons{animation-name:v13-flow-slide;animation-duration:38s}
+/* Silk: broad white folds with defined red edges and a second sweeping sheet. */
+.v12-aurora[data-variant="silk"]::before{
+ background:radial-gradient(ellipse 94% 150% at 88% 137%,#fff0 43%,#c1121f0e 46%,#c1121f54 48.5%,#fff 49.3%,#fff 54%,#edb7c0 55%,#c1121f28 56.4%,#fff0 61%);
 }
-.v12-aurora[data-radial="true"] .v12-aurora__ribbons{
- -webkit-mask-image:radial-gradient(ellipse at 85% 25%,#000 18%,#0000 78%);
- mask-image:radial-gradient(ellipse at 85% 25%,#000 18%,#0000 78%);
+.v12-aurora[data-variant="silk"]::after{
+ background:radial-gradient(ellipse 118% 170% at 7% -65%,#fff0 57%,#c1121f18 59%,#fff 60%,#fff 63%,#c1121f22 64%,#fff0 67%);opacity:.8;
 }
-.v12-aurora--research .v12-aurora__ribbons{
- opacity:.38;transform:rotate(8deg) scale(1.14);
- -webkit-mask-image:radial-gradient(ellipse at 18% 50%,#000 12%,#0000 75%);
- mask-image:radial-gradient(ellipse at 18% 50%,#000 12%,#0000 75%);
+.v12-aurora[data-variant="silk"] .v12-aurora__ribbons{
+ background:radial-gradient(ellipse 115% 150% at 96% 150%,#fff0 43%,#c1121f12 45%,#fff0 48%);opacity:.75;
 }
-.v12-aurora[data-active="true"] .v12-aurora__ribbons,
-.v12-aurora[data-active="true"] .v12-aurora__ribbons::after{animation-play-state:running}
-@keyframes v12-aurora-drift{
- from{background-position:50% 50%,50% 50%}
- to{background-position:350% 50%,350% 50%}
+/* Contour: finely spaced curved red lines, with a single white paper fold. */
+.v12-aurora[data-variant="contour"] .v12-aurora__ribbons{
+ background:repeating-radial-gradient(ellipse 135% 185% at 8% 120%,#fff0 0 29px,#c1121f2b 30px,#fff0 31px 51px,#c1121f12 52px,#fff0 53px 78px);
+ -webkit-mask-image:linear-gradient(115deg,#000b,#0000 79%);
+ mask-image:linear-gradient(115deg,#000b,#0000 79%);
+}
+.v12-aurora[data-variant="contour"]::before{
+ background:radial-gradient(ellipse 82% 175% at 10% 112%,#fff0 43%,#c1121f1c 45%,#c1121f3b 47%,#fff 47.5%,#fff 52%,#c1121f1c 53%,#fff0 57%);
+}
+.v12-aurora[data-variant="contour"]::after{
+ background:radial-gradient(ellipse 105% 145% at 105% -36%,#fff0 55%,#c1121f0e 57%,#fff 58%,#fff 62%,#c1121f18 63%,#fff0 65%);
+}
+/* Ribbons: crossing diagonal sheets, turned back into curved corner folds. */
+.v12-aurora[data-variant="ribbons"] .v12-aurora__ribbons{
+ background:linear-gradient(125deg,#fff0 58%,#c1121f1c 58.2%,#fff 59%,#fff 65%,#c1121f40 65.3%,#fff0 66%),linear-gradient(125deg,#fff0 78%,#c1121f28 78.2%,#fff 79%,#fff 84%,#c1121f17 84.3%,#fff0 85%);
+}
+.v12-aurora[data-variant="ribbons"]::before{
+ background:radial-gradient(ellipse 130% 155% at 105% 150%,#fff0 39%,#c1121f18 41%,#c1121f4a 43%,#fff 43.6%,#fff 48%,#c1121f28 49%,#fff0 52%);
+}
+.v12-aurora[data-variant="ribbons"]::after{
+ background:radial-gradient(ellipse 125% 155% at -4% -48%,#fff0 49%,#c1121f14 51%,#fff 52%,#fff 56%,#c1121f2e 56.5%,#fff0 59%);
+}
+/* Petals: overlapping rounded white sails, rather than striped light beams. */
+.v12-aurora[data-variant="petals"]::before{
+ background:radial-gradient(ellipse 68% 112% at 100% 0%,#fff0 48%,#c1121f26 50%,#fff 51%,#fff 61%,#c1121f45 61.6%,#fff0 64%);
+}
+.v12-aurora[data-variant="petals"]::after{
+ background:radial-gradient(ellipse 91% 128% at 0% 104%,#fff0 46%,#c1121f23 48%,#fff 49%,#fff 59%,#c1121f31 59.5%,#fff0 63%);
+}
+.v12-aurora[data-variant="petals"] .v12-aurora__ribbons{
+ background:radial-gradient(ellipse 94% 140% at 102% 123%,#fff0 39%,#c1121f0f 41%,#fff 42%,#fff 46%,#c1121f20 46.5%,#fff0 49%);opacity:.8;
+}
+.v12-aurora[data-active="true"]::before,.v12-aurora[data-active="true"]::after,
+.v12-aurora[data-active="true"] .v12-aurora__ribbons{animation-play-state:running}
+.v13-content-flow{position:relative;isolation:isolate}
+.v13-flow-article{position:relative;isolation:isolate}
+.v13-flow-article>.v12-aurora{max-height:720px}
+.v13-flow-card{position:relative;isolation:isolate}
+.v13-flow-card>.v12-aurora{-webkit-mask-image:none;mask-image:none}
+@keyframes v13-flow-fold{
+ from{transform:translate3d(-2%,1%,0) rotate(-3deg) scale(1.04)}
+ to{transform:translate3d(2%,-2%,0) rotate(2deg) scale(1.08)}
+}
+@keyframes v13-flow-counter{
+ from{transform:translate3d(1%,-1%,0) rotate(2deg) scale(1.03)}
+ to{transform:translate3d(-2%,2%,0) rotate(-2deg) scale(1.07)}
+}
+@keyframes v13-flow-slide{
+ from{transform:translate3d(-1%,0,0) scale(1.03)}
+ to{transform:translate3d(2%,1%,0) scale(1.06)}
 }
 @media(prefers-reduced-motion:reduce){
- .v12-aurora__ribbons,.v12-aurora__ribbons::after{animation:none!important}
+ .v12-aurora::before,.v12-aurora::after,.v12-aurora__ribbons{animation:none!important}
 }
-@media(prefers-contrast:more){.v12-aurora__ribbons{opacity:.1}}
+@media(prefers-contrast:more){.v12-aurora,.v12-aurora[data-quiet="true"]{opacity:.2}}
 @media print{.v12-aurora{display:none}}
-
-/* A curved red/white fold gives the light bands a readable flowing silhouette. */
-.v12-aurora::before{
- content:"";position:absolute;inset:-18% -6%;
- background:radial-gradient(ellipse 82% 150% at 85% 128%,#fff0 43%,#fff7 45%,#f8d4da 47%,#c1121f52 49%,#e68a9638 52%,#fff0 57%);
- animation:v12-flow-fold 28s ease-in-out infinite alternate;animation-play-state:paused;
-}
-.v12-aurora--research::before{
- background:radial-gradient(ellipse 88% 170% at 12% 100%,#fff0 44%,#fff9 46%,#f8d4da 48%,#c1121f42 50%,#e68a962b 53%,#fff0 58%);
-}
-.v12-aurora[data-active="true"]::before{animation-play-state:running}
-@keyframes v12-flow-fold{
- from{transform:translate3d(-2%,2%,0) rotate(-3deg) scale(1.04)}
- to{transform:translate3d(2%,-2%,0) rotate(3deg) scale(1.08)}
-}
-@media(prefers-reduced-motion:reduce){.v12-aurora::before{animation:none!important}}
-@media(prefers-contrast:more){.v12-aurora::before{opacity:.25}}

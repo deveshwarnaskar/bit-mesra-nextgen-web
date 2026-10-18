@@ -1,0 +1,243 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "silk",
+          "hidden": "true",
+          "pointer": "none"
+        },
+        {
+          "variant": "contour",
+          "hidden": "true",
+          "pointer": "none"
+        },
+        {
+          "variant": "contour",
+          "hidden": "true",
+          "pointer": "none"
+        },
+        {
+          "variant": "ribbons",
+          "hidden": "true",
+          "pointer": "none"
+        },
+        {
+          "variant": "petals",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "silk",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/academics",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "contour",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/departments",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "contour",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/faculty",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "petals",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/search?q=admission",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "ribbons",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/content/node-14",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "ribbons",
+          "hidden": "true",
+          "pointer": "none"
+        },
+        {
+          "variant": "contour",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    },
+    {
+      "route": "/source-map",
+      "baselineUnchanged": true,
+      "flows": [
+        {
+          "variant": "contour",
+          "hidden": "true",
+          "pointer": "none"
+        }
+      ]
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1920,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/about",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/search?q=admission",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/content/node-14",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/about",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/search?q=admission",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/content/node-14",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/about",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/search?q=admission",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/content/node-14",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/about",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/search?q=admission",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/content/node-14",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/about",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/search?q=admission",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/content/node-14",
+      "overflow": false
+    }
+  ],
+  "active": [
+    {
+      "active": "true",
+      "play": "running"
+    },
+    {
+      "active": "true",
+      "play": "running"
+    },
+    {
+      "active": "false",
+      "play": "paused"
+    },
+    {
+      "active": "false",
+      "play": "paused"
+    },
+    {
+      "active": "false",
+      "play": "paused"
+    }
+  ],
+  "reducedMotion": true,
+  "pageErrors": []
+}

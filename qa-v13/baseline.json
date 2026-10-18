@@ -1,0 +1,229 @@
+[
+  {
+    "route": "/",
+    "height": 6291,
+    "width": 1440,
+    "text": "BIRLA INSTITUTE OF TECHNOLOGY\n\nBIT MESRA\nRANCHI, JHARKHAND\nEST. 1955\nApply Now\nBirla Institute of Technology, Mesra\n1955 — 2026\nScroll to discover\nSkip to content\nAnnouncement\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\nWelcome to\nBIT Mesra.\n\nFounded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.\n\nKnow More\n71+\nYears of Legacy\n50000+\nAlumni\n780\nAcres of Campus\n79\nPrograms Offered\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nAdmissions.\n\nOne of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...\n\nAdmission Enquiry\nDownload Brochure 2026-2027\nCurrent Admission Notice\n06\n01\nStudents Induction Programme MO-2026\n\nUpdated on 15.09.2026\n\n02\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\n\nUpdated on 15.10.2026\n\n03\nAdmission Closure Notice AY MO-2024\n\nUpdated on 14.07.2023\n\n04\nList 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates\n\nUpdated on 30.07.2026\n\n05\nPh.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF\n\nUpdated on 13.08.2026\n\n06\nAdmission Closure Notice AY MO-2022\n\nUpdated on 12.12.2022\n\nMore\nOur Academic\nPrograms.\n01\nUG\nUG Programs\n02\nPG\nPG Programs\n03\nPhD\nPh.D. Programs\n04\nONLINE\nOnline Programs\nResearch at\nBIT Mesra.\n\nResearch at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...\n\n01\nAI, Cybersecurity & Data Science\n\nResearch in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…\n\nKnow More\n02\nSustainable Energy & Electric Mobility\n03\nSpace Engineering & Rocketry\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nOur\nCampuses.\nVirtual Tour\nBIT MESRA\nBIT PATNA\nBIT JAIPUR\nBIT DEOGHAR\nBIT NOIDA\nBIT KOLKATA\nUpcoming\nEvents.\nMore\n11\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n11-Dec-2026 → 12-Dec-2026\n\nBIT Mesra, Ranchi\n07\nJAN\n22nd IASSH Annual International Conference on the th\n\n07-Jan-2027 → 09-Jan-2027\n\nBIT Mesra, Ranchi\n17\nDEC\nCall For Papers International Conference on Communic\n\n17-Dec-2026 → 18-Dec-2026\n\nBIT Mesra, Ranchi\n17\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n17-Dec-2026 → 18-Dec-2026\n\nBIT Mesra, Ranchi\nWhats Happening at\nBIT Mesra.\nBlog\nVlog\nGallery\n24-Sep-2026 · Mesra, Ranchi (India)\n\nSpecial Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.\n\nKnow More\n5-Sep-2026 · Mesra, Ranchi (India)\n\nOne Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).\n\nKnow More\n24-Sep-2026 · Mesra, Ranchi (India)\n\nThe 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.\n\nKnow More\n5-Sep-2026 · Mesra, Ranchi (India)\n\nHands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.\n\nKnow More",
+    "sections": [
+      {
+        "className": "v9-cinema",
+        "width": 1440,
+        "height": 1558,
+        "background": "rgb(0, 48, 73)"
+      },
+      {
+        "className": "v9-welcome v9-shell v12-flow-section",
+        "width": 1328,
+        "height": 487.765625,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "className": "v9-admissions",
+        "width": 1440,
+        "height": 560,
+        "background": "rgb(193, 18, 31)"
+      },
+      {
+        "className": "v9-programmes",
+        "width": 1440,
+        "height": 588.34375,
+        "background": "rgb(0, 48, 73)"
+      },
+      {
+        "className": "v9-research v9-shell v12-flow-section",
+        "width": 1328,
+        "height": 692.25,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "className": "v9-campuses",
+        "width": 1440,
+        "height": 468,
+        "background": "rgb(193, 18, 31)"
+      },
+      {
+        "className": "v9-events v9-shell",
+        "width": 1328,
+        "height": 609.75,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "className": "v9-happenings",
+        "width": 1440,
+        "height": 645.796875,
+        "background": "rgb(234, 241, 245)"
+      }
+    ],
+    "media": [
+      "http://127.0.0.1:3500/media/cinematic/architecture-clean-v11.webm",
+      "http://127.0.0.1:3500/media/cinematic/architecture-clean-v11.mp4",
+      "http://127.0.0.1:3500/media/cinematic/holographic-clean-v11.webm",
+      "http://127.0.0.1:3500/media/cinematic/holographic-clean-v11.mp4"
+    ]
+  },
+  {
+    "route": "/about",
+    "height": 2248,
+    "width": 1440,
+    "text": "KNOW THE INSTITUTE\nAbout BIT Mesra\n\nA 71+ year legacy of engineering education, research and institution-building from Mesra to a national network of campuses.\n\n01\nInstitute\nOverview\n→\nVision & Mission\n→\nHistory & Legacy\n→\nInstitutional Development Plan\n→\nLegal & Statutory Information\n→\n02\nAccreditation & recognition\nNAAC\n→\nNBA\n→\nAICTE\n→\nCoA\n→\nPCI\n→\nUGC / DEB\n→\n03\nConstituent units\nCampuses & off-campus centres\n→\nCenter for Distance Education\n→\nBIT Mesra\n→\nCAN'T SEE WHAT YOU NEED?\nSearch the complete indexed content.\nSearch About BIT Mesra →",
+    "sections": [
+      {
+        "className": "section-hero",
+        "width": 1440,
+        "height": 490,
+        "background": "rgb(7, 21, 37)"
+      },
+      {
+        "className": "section shell",
+        "width": 1180,
+        "height": 1134.671875,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  },
+  {
+    "route": "/academics",
+    "height": 1914,
+    "width": 1440,
+    "text": "LEARN & BUILD\nAcademics\n\nProgrammes, departments, faculty, calendars and learning resources brought into one clear academic system.\n\n01\nAcademic information\nFaculty Members\n→\nDepartments\n→\nDetails of Academic Programs\n→\nAcademic Calendar\n→\nStatutes / Ordinance\n→\nUGC-recognized Online Programs\n→\n02\nAcademic resources\nIQAC\n→\nLibrary\n→\nAcademic Collaboration\n→\nStaff\n→\nCAN'T SEE WHAT YOU NEED?\nSearch the complete indexed content.\nSearch Academics →",
+    "sections": [
+      {
+        "className": "section-hero",
+        "width": 1440,
+        "height": 490,
+        "background": "rgb(7, 21, 37)"
+      },
+      {
+        "className": "section shell",
+        "width": 1180,
+        "height": 800.671875,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  },
+  {
+    "route": "/departments",
+    "height": 2598,
+    "width": 1440,
+    "text": "ACADEMIC BREADTH\nDepartments\n\nTwenty departments and centres spanning engineering, science, design, management and the humanities.\n\n01\nArchitecture and Planning\nExplore →\n02\nBioengineering and Biotechnology\nExplore →\n03\nChemical Engineering\nExplore →\n04\nCentre for Food Engineering and Technology\nExplore →\n05\nCentre of Distance Education\nExplore →\n06\nChemistry\nExplore →\n07\nCivil and Environmental Engineering\nExplore →\n08\nComputer Science and Engineering\nExplore →\n09\nQuantitative Economics and Data Science\nExplore →\n10\nElectrical and Electronics Engineering\nExplore →\n11\nElectronics and Communication Engineering\nExplore →\n12\nHumanities and Social Sciences\nExplore →\n13\nManagement Studies\nExplore →\n14\nMathematics\nExplore →\n15\nMechanical Engineering\nExplore →\n16\nPharmaceutical Sciences and Technology\nExplore →\n17\nPhysics\nExplore →\n18\nProduction and Industrial Engineering\nExplore →\n19\nRemote Sensing and Geoinformatics\nExplore →\n20\nSpace Engineering and Rocketry\nExplore →",
+    "sections": [
+      {
+        "className": "section-hero department-hero",
+        "width": 1440,
+        "height": 490,
+        "background": "rgb(7, 21, 37)"
+      },
+      {
+        "className": "section shell",
+        "width": 1180,
+        "height": 1485,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  },
+  {
+    "route": "/faculty",
+    "height": 3669,
+    "width": 1440,
+    "text": "ACADEMIC COMMUNITY\nFaculty directory\n\nSearch 901 public faculty records indexed from the supplied BIT Mesra development website.\n\n901 people\n20+ departments\nSearchable\nSEARCH 901 FACULTY RECORDS\nDEPARTMENT\nAll departments\nAnimation and Multimedia\nArchitecture and Planning\nBioengineering and Biotechnology\nCentre for Food Engineering and Technology\nChemical Engineering\nChemistry\nCivil and Environmental Engineering\nComputer Science and Engineering\nElectrical and Electronics Engineering\nElectronics and Communication Engineering\nHumanities and Social Sciences\nManagement Studies\nMathematics\nMechanical Engineering\nPharmaceutical Sciences and Technology\nPhysics\nProduction and Industrial Engineering\nQuantitative Economics and Data Science\nRemote Sensing and Geoinformatics\nSpace Engineering and Rocketry\n901\nmatching records\n\nBIOENGINEERING AND BIOTECHNOLOGY\n\nDr. (Mrs.) Shashwati Ghosh Sachan\n\nAssistant Professor\n\nView source profile ↗\n\nPHARMACEUTICAL SCIENCES AND TECHNOLOGY\n\nDr. (Ms.) Swastika Ganguly\n\nProfessor\n\nView source profile ↗\n\nSPACE ENGINEERING AND ROCKETRY\n\nDr. Abha Gupta\n\nAssistant Professor\n\nView source profile ↗\n\nMANAGEMENT STUDIES\n\nDr. Abhaya Ranjan Srivastava\n\nASSOCIATE PROFESSOR\n\nView source profile ↗\n\nCOMPUTER SCIENCE AND ENGINEERING\n\nDr. Abhijit Mustafi\n\nProfessor and Head\n\nView source profile ↗\n\nMECHANICAL ENGINEERING\n\nDr. Abhijit Nag\n\nAssistant Professor\n\nView source profile ↗\n\nCHEMICAL ENGINEERING\n\nDr. Abhijit Mondal\n\nAssistant Professor\n\nView source profile ↗\n\nPHARMACEUTICAL SCIENCES AND TECHNOLOGY\n\nAbhimanyu Dev Dev\n\nAssistant Professor\n\nView source profile ↗\n\nMANAGEMENT STUDIES\n\nDr. Abhinav Kumar Shandilya\n\nAssistant Professor\n\nView source profile ↗\n\nMATHEMATICS\n\nDr. Abhinav Chakraborty\n\nAssistant Professor\n\nView source profile ↗\n\nMATHEMATICS\n\nDr. Abhinavtandon Tandon\n\nAssistant Professor\n\nView source profile ↗\n\nMANAGEMENT STUDIES\n\nDr. Abhisek Jana\n\nAssistant Professor\n\nView source profile ↗\n\nELECTRICAL AND ELECTRONICS ENGINEERING\n\nDr. Abhishek Thakur\n\nAssistant Professor\n\nView source profile ↗\n\nPRODUCTION AND INDUSTRIAL ENGINEERING\n\nDr. Abhishek Kumar Singh\n\nAssistant Professor\n\nView source profile ↗\n\nCOMPUTER SCIENCE AND ENGINEERING\n\nDr. Abhishektiwari Tiwari\n\nAssistant Professor\n\nView source profile ↗\n\nELECTRONICS AND COMMUNICATION ENGINEERING\n\nAbu Nasar Ghazali\n\nAssistant Professor\n\nView source profile ↗\n\nCHEMICAL ENGINEERING\n\nDr. Achaudhury Choudhury\n\nASSOCIATE PROFESSOR\n\nView source profile ↗\n\nMANAGEMENT STUDIES\n\nDr. Adhip Kumar Mahanty\n\nAssistant Professor\n\nView source profile ↗\n\nELECTRICAL AND ELECTRONICS ENGINEERING\n\nDr. Adhishree\n\nAssistant Professor\n\nView source profile ↗\n\nCOMPUTER SCIENCE AND ENGINEERING\n\nDr. Aditipanda Panda\n\nAssistant Professor\n\nView source profile ↗\n\nCOMPUTER SCIENCE AND ENGINEERING\n\nAdnanmahmood Mahmood\n\nAssociate Lecturer\n\nView source profile ↗\n\nELECTRONICS AND COMMUNICATION ENGINEERING\n\nAfaqueazam Afaque Azam\n\nAssistant Professor\n\nView source profile ↗\n\nELECTRICAL AND ELECTRONICS ENGINEERING\n\nDr. Aftab Alam\n\nAssistant Professor\n\nView source profile ↗\n\nBIT MESRA\n\nAjanta\n\nASSOCIATE PROFESSOR\n\nView source profile ↗\n← Previous\nPage 1 of 38\nNext →",
+    "sections": [
+      {
+        "className": "page-hero page-hero-faculty",
+        "width": 1440,
+        "height": 419.53125,
+        "background": "rgb(7, 21, 37)"
+      },
+      {
+        "className": "section shell",
+        "width": 1180,
+        "height": 2626.796875,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  },
+  {
+    "route": "/search?q=admission",
+    "height": 5318,
+    "width": 1440,
+    "text": "ONE SEARCH, WHOLE INSTITUTE\nFind what you need.\n\nInstitutional pages, faculty, research, campuses and service information in one place.\n\n/\nTry:\nFee Structure\nSpace Engineering\nScholarships\nAcademic Calendar\nPlacement Statistics\nCURRENT DEVELOPMENT-SITE SNAPSHOT\n20 page matches\n↗\nFaculty Members\n\nStaff Details of Academic Programs Academic Calendar Statutes / Ordinance UGC-recognized Online Programs\n\n/faculty-member\n↗\nOverview\n\nVision & Mission History & Legacy Institutional Development Plan Legal & Statutory Information Act & Statutes / MoA\n\n/node/57\n↗\nVision & Mission\n\nHistory & Legacy Institutional Development Plan Legal & Statutory Information Act & Statutes / MoA Rules & Regulations\n\n/node/58\n↗\nOur Vision\n\nOur Vision | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/14\n↗\nOur Mission\n\nOur Mission | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/36\n↗\nOur History\n\nOur History | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/35\n↗\nAI, Cybersecurity & Data Science\n\nAI, Cybersecurity & Data Science | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/44\n↗\nSustainable Energy & Electric Mobility\n\nSustainable Energy & Electric Mobility | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/43\n↗\nSpace Engineering & Rocketry\n\nSpace Engineering & Rocketry | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/42\n↗\nBIT Noida\n\nBIT Noida | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/groups/5\n↗\nBIT Kolkata\n\nBIT Kolkata | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/groups/14\n↗\nSpecial Lecture by Prof. Kumar Vijay Mishra\n\nSpecial Lecture by Prof. Kumar Vijay Mishra | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/45\n↗\nOne Week Faculty Development Program on AI-HYDA 2026\n\nOne Week Faculty Development Program on AI-HYDA 2026 | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/46\n↗\n3rd International Conference on Computational Intelligence\n\n3rd International Conference on Computational Intelligence | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/47\n↗\nWorkshop on Hyperspectral and LiDAR Data Analysis\n\nWorkshop on Hyperspectral and LiDAR Data Analysis | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/48\n↗\nWorld Earth Day 2026\n\nWorld Earth Day 2026 | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/56\n↗\nRACEE 2026\n\nRACEE 2026 | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/55\n↗\nXXXIV Convocation\n\nXXXIV Convocation | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/54\n↗\nPlatinum Jubilee Celebration\n\nPlatinum Jubilee Celebration | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\n/node/53\n↗\nAbhisek\n\n\" width=\"406\" height=\"371\" loading=\"lazy\" > Academic Profile PROFESSIONAL QUALIFICATION: Ph.D (Management), IIT (ISM), Dhanbad Masters in Tourism Management, IGNOU\n\n/faculty/abhisek\nCURRENT PEOPLE DIRECTORY\n0 faculty matches\nFull directory →\nINSTITUTIONAL ARCHIVE SNAPSHOT\n393 wider archive matches\n\nOlder public BIT Mesra website snapshot, kept separate from the current development-site content so historical material is not mistaken for current information.\n\n3,883 indexed records\nPAGE\nAdmission\n\ngeneric-page-7f03d73e8a3a4606 Important Date for Admission 2024 For any enquiry related to Admission, please click the link ADMISSION ENQUIRY Filling of online Application Form commences from : 20 th April’24 Last date to apply online : 31\n\n/edudepartment/content/1/73/613\n↗\nPAGE\nAdmission > FAQ\n\ngeneric-page-4c848f975a8374ff Frequently Asked Questions(FAQ) What are the various programs offered by Birla Institute of Technology ? Ans: In order to view the complete list of the courses being offered by Birla Institute of Technology at\n\n/admission/faq/1\n↗\nPAGE\nAdmission > Important Dates\n\ngeneric-page-250798cfaacc8191 There is no published content Other-Department-Pages /Other-Department-Pages/content/12/301/535\n\n/Other-Department-Pages/content/12/301/535\n↗\nNOTICE\nAdmission 2025\n\nnotice-b91b5f56e8fed1eb 29-Apr-2025\n\nhttps://bitmesra.ac.in/updates/current/4\n↗\nNOTICE\nAdmission 2025 BBA / BCA\n\nnotice-eac11570ecc17f09 29-Apr-2025\n\nhttps://bitmesra.ac.in/updates/current/4\n↗\nPAGE\nAdmission BIT Noida\n\ngeneric-page-664c09ba12709f9f Admission open for : Academic Year 2026-27 We appreciate your interest in pursuing higher studies at BIT Mesra, Noida Campus . Title Course Details Manage BBA BCA Admission Brochure- Monsoon-2026 Academic Year\n\n/content/10/418\n↗\nPAGE\nAdmission BIT Patna\n\ngeneric-page-d173a52f0cc0080c We appreciate your interest in pursuing your higher studies from BIT, Off-Campus Patna. This page shall provide you all the details that you may need for making a decision on your choice of academic program as\n\n/content/8/425\n↗\nNOTICE\nAdmission closure notice for the academic year 2023-24\n\nnotice-1444d2ed23bd5aba 5-Oct-2023\n\nhttps://bitmesra.ac.in/updates/current/8\n↗\nPAGE\nAdmission Details UG and PG\n\ngeneric-page-428a9fbd662f0861 B. Pharm. Admission M. Pharm. Admission PCI Approval 23-24 : Serial No. 356 edudepartment /edudepartment/content/1/77/676\n\n/edudepartment/content/1/77/676\n↗\nPAGE\nAdmission Notification\n\ngeneric-page-84f2c8a33ae1fac8 Greetings from the Department of Management, Birla Institute of Technology. Link for admission to MBA https://www.bitmesra.ac.in/Show_Brochure_Details/65/67 Link for admission to MBA (Online) https://www.bitmes\n\n/edudepartment/content/1/75/614\n↗\nPAGE\nAdmission Notification\n\ngeneric-page-dfa0856a5f011944 “Where ambition meets opportunity, and learning transforms into leadership” Greetings from the Department of Management Birla Institute of Technology Patna Campus Admissions Open | Department of Management Stud\n\n/edudepartment/content/8/96/782\n↗\nNOTICE\nAdmission notification for BBA and BCA 2026\n\nnotice-cbfc6ae3b0b769db 13-Apr-2026\n\nhttps://bitmesra.ac.in/updates/current/8\n↗\nNEWS\nAdmission Notification for Master of Urban Planning\n\nnews-eeb82a9a43f39b25\n\nhttps://bitmesra.ac.in/Show_edu_news/1/327/49\n↗\nNEWS\nAdmission Notification for PhD in Architecture and Planning\n\nnews-d54e29e00e9eadfd\n\nhttps://bitmesra.ac.in/Show_edu_news/1/328/49\n↗\nPAGE\nAdmission Notifications\n\ngeneric-page-484949d88f030c7c ADMISSION SECTION ADMISSION NOTIFICATIONS Information Brochure (2026) [Download] FIRST ROUND Diploma in Engineering REGISTER ONLINE Help on Online Application Diploma in Engineering (Lateral Entry) Written Test\n\n/Other-Department-Pages/content/12/301/533\n↗\nPAGE\nAdmission Procedures\n\ngeneric-page-8b64635c5817b7ee Admission Procedures (A) Undergraduate Programs: Sl.No. Programs Admission criterion 01 B.Tech. (Duration : 4 Years) /Integrated M.Sc. (Duration : 5 Years) at Mesra Campus Indian students - Based on CRL in JEE-\n\n/admission/content/1/20\n↗\nPAGE\nAdmission Reservation Policy\n\ngeneric-page-e044df297f6b53f0 Category All India (50% Quota) Category Bihar State (50%Quota + 50 Seats) Gen 41 Gen 35 Gen - EWS 10 Gen - EWS 10 OBC 27 EBC 25 BC 18 SC 15 SC 20 ST 7.5 ST 2 Total 100.5 Total 110 content /content/8/598\n\n/content/8/598\n↗\nPAGE\nAdmission through NEET UG\n\ngeneric-page-2b904561e15583a4 Admission through NEET UG edudepartment /edudepartment/content/1/51/616\n\n/edudepartment/content/1/51/616\n↗\nNEWS\nAdmission to 5 Years Integrated M.Sc. Programme 2025\n\nnews-f1f1c5432293ced4\n\nhttps://bitmesra.ac.in/Show_edu_news/1/335/169\n↗\nPAGE\nAdmissions\n\ngeneric-page-0d3c0205015b5a40 ADMISSION SECTION One of India’s premier institutions known for excellence in engineering, management, pharmacy, architecture, Humanities and applied sciences. At BIT Mesra, we are committed to nurturing innova\n\n/admission/1/department/11\n↗\nNOTICE\nAdmissions 2024\n\nnotice-4eed233666222c87 2-Jul-2024\n\nhttps://bitmesra.ac.in/updates/current/10\n↗\nNEWS\nAdmissions Open for B.Arch Programme through NATA Score\n\nnews-530c3a458a606d9c\n\nhttps://bitmesra.ac.in/Show_edu_news/1/333/49\n↗\nNOTICE\n2026 Admission Diploma in Engineering( Lateral Entry)\n\nnotice-fa7be794eda59351 24-Apr-2026\n\nhttps://bitmesra.ac.in/updates/current/12\n↗\nNOTICE\n2026 Admission Notification Diploma in Engineering\n\nnotice-43ba39bb5f6c0ff1 2-Jun-2026\n\nhttps://bitmesra.ac.in/updates/current/12\n↗",
+    "sections": [
+      {
+        "className": "search-hero",
+        "width": 1440,
+        "height": 406.84375,
+        "background": "rgb(0, 48, 73)"
+      },
+      {
+        "className": "section shell",
+        "width": 1180,
+        "height": 4287.84375,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "className": "",
+        "width": 621.5,
+        "height": 2427.09375,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "className": "",
+        "width": 508.5,
+        "height": 2427.09375,
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "className": "archive-search-section",
+        "width": 1180,
+        "height": 1548.25,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  },
+  {
+    "route": "/content/node-14",
+    "height": 11807,
+    "width": 1440,
+    "text": "Home\n/\nIndexed content\n/\nOur Vision\nPUBLIC SOURCE SNAPSHOT\nOur Vision\n\nOur Vision | BIT-Mesra Skip to main content Top Header Left Menu Home Mandatory Disclosure\n\nOur Vision | BIT-Mesra\n\nSkip to main content\nTop Header Left Menu\nHome\nMandatory Disclosure\nCareer\nBlog\nInformation Corner\nTop Header Right Buttons\nVirtual tour\nApply Now\nSearch form\nSearch\nA-\nA+\nAbout\nAdministration\nAdmissions\nAcademics\nExamination\nResearch\nStudent Life\nPlacement\nAlumni\nContact\nDepartments\nArchitecture and Planning\nBioengineering and Biotechnology\nChemical Engineering\nCentre for Food Engineering and Technology\nCentre of Distance Education\nChemistry\nCivil and Env Engineering\nComputer Science and Engg\nCentre for Quantitative Economics and Data Science\nElectrical and Electronics Engg\nElectronics and Communication Engg\nHumanities and Social Sciences\nManagement Studies\nMathematics\nMechanical Engineering\nPharmaceutical Sciences and Tech\nPhysics\nProduction and Industrial Engineering\nRemote Sensing and Geoinformatics\nSpace Engineering and Rocketry\nAcademic Information\nFaculty Members\nStaff\nDetails of Academic Programs\nAcademic Calendar\nStatutes / Ordinance\nUGC-recognized Online Programs\nIQAC\nLibrary\nAcademic Collaboration\nAbout the Institute\nOverview\nVision & Mission\nHistory & Legacy\nInstitutional Development Plan\nLegal & Statutory Information\nAct & Statutes / MoA\nRules & Regulations\nGovernance Framework\nConstituent Units / Campuses\nOff Campuses / Units\nCenter for Distance Education\nAccreditation & Ranking\nNAAC\nNBA\nAICTE\nCoA\nPCI\nUGC DEB\nAdmission Information\nProspectus\nAdmission Notifications\nEligibility Criteria\nAdmission Process\nApplication Procedure\nSelection Process\nImportant Dates\nFee Structure\nProgram Wise Fee\nPayment Guidelines\nPolicies\nFee Refund Policy\nScholarships\nResearch & Development\nR&D Cell\nResearch Policies\nSponsored Projects\nCollaboration\nIndustry Collaborations\nAcademic Collaborations\nInnovation & Entrepreneurship\nIncubation Centre\nStartup Programs\nEntrepreneurship Cell\nCentral Facilities\nResearch Laboratories\nHigh-End Instrumentation\nAlumni Network\nAlumni Association\nAlumni Chapters\nAlumni Engagement\nAlumni Events\nDistinguished Alumni\nPlacement Fliers\nPlacement Statistics\nAcademic Programs Offered\nBatch Profile\nPlacement Facilities\nCampus Recruitment Guidelines\nPortal Login for Students\nCampus Facilities\nSports Facilities\nHealth Facilities\nHostel Facilities\nStudent Engagement\nNCC\nNSS\nStudent Clubs\nCareer Support\nPlacement Cell\nInternship Programs\nStudent Support Cells\nAnti-Ragging Cell\nStudent Grievance Cell\nEqual Opportunity Cell\nSEDG Cell\nContact Information\nAddress & Location Map\nPhone Numbers\nOfficial Email IDs\nDirectory\nTelephone Directory\nStaff Directory\nLeadership\nChancellor\nVice Chancellor\nKey Officers\nDeans\nRegistrar\nFinance Officer\nController of Examinations\nDirector IQAC\nDirectors Off Campuses\nGovernance Bodies\nExecutive Council\nAcademic Council\nBoard of Studies\nFinance Committee\nInstitutional Ethics Committee (IEC)\n\nTo become a globally recognized academic institution in consonance with the social, economic and ecological environment, striving continuously for excellence in education, research and technological service to the national needs.\n\nSOURCE PATH\n/node/14\nSOURCE\nOpen supplied development page ↗\nPROTOTYPE\nCoverage & provenance →",
+    "sections": [
+      {
+        "className": "content-hero",
+        "width": 1440,
+        "height": 427.96875,
+        "background": "rgb(7, 21, 37)"
+      },
+      {
+        "className": "section shell content-layout",
+        "width": 1180,
+        "height": 10755.625,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  },
+  {
+    "route": "/source-map",
+    "height": 3779,
+    "width": 1440,
+    "text": "PROTOTYPE TRANSPARENCY\nContent coverage\n\nThis concept combines a fresh public crawl of the supplied development website with a clearly separated archive index from the existing BIT modernization project.\n\n60\nlinked current-development HTML pages captured\n901\ncurrent-development faculty records indexed\n3,883\nolder institutional archive search records\n93\ncurrent-development public assets discovered\nWhat was and was not copied\n\nThe redesign reuses public institutional facts and selected public visual assets for a pitch prototype. It does not copy the Drupal source code or reproduce the supplied site's visual design. Admin, user-login and other robots-disallowed routes were not crawled. The 3,883-record wider archive is deliberately labelled as an older public-site snapshot, so historical notices or pages are never presented as current development-site information.\n\nCAPTURED CURRENT PAGES\nPublic content index\nSearch current + archive →\n/faculty-member\nFaculty Members\n→\n/node/57\nOverview\n→\n/node/58\nVision & Mission\n→\n/node/14\nOur Vision\n→\n/node/36\nOur Mission\n→\n/node/35\nOur History\n→\n/node/44\nAI, Cybersecurity & Data Science\n→\n/node/43\nSustainable Energy & Electric Mobility\n→\n/node/42\nSpace Engineering & Rocketry\n→\n/groups/1\nBIT Mesra\n→\n/groups/2\nBIT Patna\n→\n/groups/3\nBIT Jaipur\n→\n/groups/4\nBIT Deoghar\n→\n/groups/5\nBIT Noida\n→\n/groups/14\nBIT Kolkata\n→\n/node/45\nSpecial Lecture by Prof. Kumar Vijay Mishra\n→\n/node/46\nOne Week Faculty Development Program on AI-HYDA 2026\n→\n/node/47\n3rd International Conference on Computational Intelligence\n→\n/node/48\nWorkshop on Hyperspectral and LiDAR Data Analysis\n→\n/node/56\nWorld Earth Day 2026\n→\n/node/55\nRACEE 2026\n→\n/node/54\nXXXIV Convocation\n→\n/node/53\nPlatinum Jubilee Celebration\n→\n/faculty/mrs-shashwati\n(Mrs.) Shashwati\n→\n/node/158\n(Ms.) Swastika\n→\n/node/797\nAbha\n→\n/faculty/abhaya\nAbhaya\n→\n/node/74\nAbhijit\n→\n/faculty/abhijit\nAbhijit\n→\n/node/722\nAbhijit\n→\n/faculty/abhimanyu-dev\nAbhimanyu Dev\n→\n/faculty/abhinav-0\nAbhinav\n→\n/faculty/abhinav\nAbhinav\n→\n/faculty/abhinavtandon\nAbhinavtandon\n→\n/faculty/abhisek\nAbhisek\n→\n/current-sponsored-projects/75\nCurrent Sponsored Projects\n→\n/intellectual-property-rights-ipr/75\nIntellectual Property Rights (IPR)\n→\n/awards-recognition/101\nAwards and Recognition\n→\n/current-sponsored-projects/101\nCurrent Sponsored Projects\n→\n/intellectual-property-rights-ipr/101\nIntellectual Property Rights (IPR)\n→\n/intellectual-property-rights-ipr/849\nIntellectual Property Rights (IPR)\n→\n/current-sponsored-projects/357\nCurrent Sponsored Projects\n→\n/intellectual-property-rights-ipr/357\nIntellectual Property Rights (IPR)\n→\n/awards-recognition/17\nAwards and Recognition\n→\n/current-sponsored-projects/17\nCurrent Sponsored Projects\n→\n/awards-recognition/242\nAwards and Recognition\n→\n/current-sponsored-projects/242\nCurrent Sponsored Projects\n→\n/awards-recognition/697\nAwards and Recognition\n→\n/current-sponsored-projects/697\nCurrent Sponsored Projects\n→\n/intellectual-property-rights-ipr/697\nIntellectual Property Rights (IPR)\n→\n/awards-recognition/26\nAwards and Recognition\n→\n/current-sponsored-projects/26\nCurrent Sponsored Projects\n→\n/intellectual-property-rights-ipr/26\nIntellectual Property Rights (IPR)\n→\n/awards-recognition/82\nAwards and Recognition\n→\n/current-sponsored-projects/82\nCurrent Sponsored Projects\n→\n/awards-recognition/277\nAwards and Recognition\n→\n/awards-recognition/8\nAwards and Recognition\n→\n/publications/8\nPublications\n→\n/book-book-chapter-list/8\nBook Chapter List\n→",
+    "sections": [
+      {
+        "className": "page-hero source-map-hero",
+        "width": 1440,
+        "height": 386.03125,
+        "background": "rgb(7, 21, 37)"
+      },
+      {
+        "className": "section shell",
+        "width": 1180,
+        "height": 2769.5625,
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "media": []
+  }
+]
