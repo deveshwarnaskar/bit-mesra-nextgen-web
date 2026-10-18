@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight } from "@phosphor-icons/react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -13,12 +13,30 @@ const clamp=(v:number)=>Math.max(0,Math.min(1,v));
 
 export function CampusCinema(){
   const root=useRef<HTMLElement>(null);
+  const [activePillar,setActivePillar]=useState<number|null>(null);
   const architecture=useRef<HTMLVideoElement>(null);
   const holographic=useRef<HTMLVideoElement>(null);
   useEffect(()=>{
     const element=root.current,a=architecture.current,h=holographic.current;
     if(!element||!a||!h)return;
     let progress=0;
+    const stage=element.querySelector<HTMLElement>(".v9-cinema-stage");
+    const scene=element.querySelector<HTMLElement>(".v10-pad-scene");
+    // Match the exact object-fit rectangle, including the mobile letterbox.
+    const fitScene=()=>{
+      if(!stage||!scene)return;
+      const {width,height}=stage.getBoundingClientRect();
+      const contain=width<=700||width/height<1.25;
+      stage.style.setProperty("--film-fit",contain?"contain":"cover");
+      const scale=(contain?Math.min:Math.max)(width/1280,height/720);
+      scene.style.width=`${1280*scale}px`;
+      scene.style.height=`${720*scale}px`;
+      scene.style.left=`${(width-1280*scale)/2}px`;
+      scene.style.top=`${(height-720*scale)/2}px`;
+    };
+    const resize=new ResizeObserver(fitScene);
+    if(stage)resize.observe(stage);
+    fitScene();
     const media=window.matchMedia("(prefers-reduced-motion: reduce)");
     const targets=new Map<HTMLVideoElement,number>([[a,0],[h,1]]);
     const seek=(video:HTMLVideoElement)=>{
@@ -33,15 +51,22 @@ export function CampusCinema(){
       element.style.setProperty("--intro",String(1-clamp(p/.09)));
       element.style.setProperty("--architecture",String(first*(1-second)));
       element.style.setProperty("--holographic",String(second));
-      element.style.setProperty("--dock",String(clamp((p-.79)/.11)));
+      const arrival=clamp((p-.43)/.035),settle=clamp((p-.43)/.08);
+      element.style.setProperty("--dock",String(arrival));
+      element.style.setProperty("--pad-y",`${88-6*settle+3*second}%`);
+      element.style.setProperty("--pad-left",`${22+settle}%`);
+      element.style.setProperty("--pad-right",`${80-2*settle}%`);
       element.style.setProperty("--progress",String(p));
       element.dataset.progress=p.toFixed(3);
-      element.dataset.reveal=String(p>.79);
+      element.dataset.reveal=String(p>.43);
       element.dataset.intro=String(p<.1);
+      element.querySelectorAll<HTMLButtonElement>(".v10-pad-face").forEach(button=>{button.tabIndex=p>.43?0:-1;});
       targets.set(a,.25+clamp((p-.07)/.44)*9.45);
       targets.set(h,1+clamp((p-.48)/.39)*7);
       seek(a);seek(h);
     };
+    const onEscape=(event:KeyboardEvent)=>{if(event.key==="Escape")setActivePillar(null);};
+    window.addEventListener("keydown",onEscape);
     const onA=()=>seek(a),onH=()=>seek(h);
     a.addEventListener("loadedmetadata",onA);a.addEventListener("seeked",onA);
     h.addEventListener("loadedmetadata",onH);h.addEventListener("seeked",onH);
@@ -55,7 +80,7 @@ export function CampusCinema(){
     media.addEventListener("change",onMedia);
     // The reduced-motion layout uses the final photographic scene and live links.
     if(media.matches){progress=1;update();}else update();
-    return()=>{ctx.revert();a.removeEventListener("loadedmetadata",onA);a.removeEventListener("seeked",onA);h.removeEventListener("loadedmetadata",onH);h.removeEventListener("seeked",onH);media.removeEventListener("change",onMedia);};
+    return()=>{window.removeEventListener("keydown",onEscape);resize.disconnect();ctx.revert();a.removeEventListener("loadedmetadata",onA);a.removeEventListener("seeked",onA);h.removeEventListener("loadedmetadata",onH);h.removeEventListener("seeked",onH);media.removeEventListener("change",onMedia);};
   },[]);
 
   return <section className="v9-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
@@ -70,8 +95,18 @@ export function CampusCinema(){
         <div className="v9-opening-bottom"><span>RANCHI, JHARKHAND <i/> EST. 1955</span><Link href="/admissions" className="v9-cta">Apply Now <span><ArrowUpRight/></span></Link></div>
       </div>
       <div className="v9-film-caption"><span>Birla Institute of Technology, Mesra</span><span>1955 — 2026</span></div>
-      <div className="v9-pillar-dock">
-        <div className="v9-shell v9-pillars">{source.pillars.map((pillar,i)=><Link href={pillar.href} key={pillar.title} className="v9-pillar"><span className="v9-pillar-icon"><Image src={"/media/prototype/"+pillar.icon} alt="" width={35} height={35}/></span><div><small>0{i+1}</small><h2>{pillar.title}</h2><p>{pillar.copy}</p></div><ArrowUpRight/></Link>)}</div>
+      <div className="v10-pad-scene" role="group" aria-label="Explore our vision, mission and history">
+        {source.pillars.map((pillar,i)=><div key={pillar.title} className="v10-pad-control" data-active={activePillar===i} onMouseEnter={()=>setActivePillar(i)} onMouseLeave={()=>setActivePillar(null)} onFocus={event=>{if(event.target.matches(":focus-visible"))setActivePillar(i);}} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget))setActivePillar(null);}} onKeyDown={event=>{if(event.key==="Escape"){event.preventDefault();setActivePillar(null);}}}>
+          <span className="v10-pad-base" aria-hidden="true"/>
+          <span className="v10-pad-light" aria-hidden="true"/>
+          <button type="button" className="v10-pad-face" aria-expanded={activePillar===i} aria-controls={`campus-pillar-${i}`} tabIndex={-1} onClick={()=>setActivePillar(activePillar===i?null:i)}>
+            <Image src={"/media/prototype/"+pillar.icon} alt="" width={35} height={35}/>
+            <span>{pillar.title}</span><ArrowUpRight aria-hidden="true"/>
+          </button>
+          <div className="v10-pad-description" id={`campus-pillar-${i}`} inert={activePillar!==i}>
+            <h2>{pillar.title}</h2><p>{pillar.copy.replace("leadershipEstablished","leadership. Established")}</p><Link href={pillar.href} tabIndex={activePillar===i?0:-1}>Read more <ArrowUpRight aria-hidden="true"/></Link>
+          </div>
+        </div>)}
       </div>
       <a className="v9-scroll-hint" href="#welcome">Scroll to discover <ArrowDown/><span><i/></span></a>
       <a className="v9-skip-film" href="#welcome">Skip to content <ArrowDown/></a>

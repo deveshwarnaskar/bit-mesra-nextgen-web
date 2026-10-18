@@ -1,61 +1,42 @@
-# V9 cinematic redesign QA
+# Spatial pillar controls — design QA
+
+Source truth: user annotations image(20261018-021423).png (1518×742) and image(20261018-021304).png (1494×590), inspected from the supplied scratch attachment paths. Scope is the three marked pads and controls only.
+
+Implementation: qa-v10/pads-final.jpg, qa-v10/description-0.jpg through description-2.jpg, qa-v10/mobile-open.jpg, qa-v10/width-*.jpg. Desktop CSS viewport 1518×824, deviceScaleFactor 1. Header crop removes 82px to compare 1518×742 content regions. The source contains a black area and annotations; these are reference markup, not website content. Architectural frames differ slightly as the camera moves; the foreground-pad positions and front-facing panel orientation are the comparison target. Combined source/implementation comparison was inspected, followed by focused panel and description captures.
+
+## Findings and iterations
+- P2, fixed: inherited opening photograph remained behind the mobile letterbox, producing an oversized second campus image. Fade that photograph with the actual film opacity; matched contain/cover rectangle now anchors the scene and controls.
+- P2, fixed: the whole control group faded during arrival, making description text faint. Controls now use an opaque upward reveal; only their bases illuminate with arrival progress.
+- P2, fixed: Escape did not close a pointer-open description when the pointer control lacked keyboard focus. A cleaned-up key listener closes the disclosure.
+- P2, fixed: pointer movement across the gap between a panel and its description could close it. An invisible hit-area bridge preserves hover while reaching Read more.
+- Refinement completed: taller panel faces follow the annotated upright rectangles rather than the previous horizontal cards.
+
+## Required fidelity surfaces
+- Typography: existing Manrope/DM Sans retained; upright, centered titles; smaller mobile labels remain legible; descriptions use 12px text and 1.7 line height.
+- Spacing/layout: controls anchor at the three foreground pads in video coordinates; same object-fit rectangle used for overlays and video. Six viewport checks keep all faces inside the viewport and report no page overflow.
+- Color: sky-blue panel surfaces and raised bases follow the requested change. Existing #003049 text, #C1121F icons and links, and the rest of the site palette remain.
+- Assets: original supplied video files and WebM/MP4 sources unchanged. Existing prototype SVG icons retained. These live controls are HTML/CSS overlays, not baked into or generated inside the source video.
+- Copy: original pillar titles, excerpts and destinations retained. Restored missing whitespace/punctuation in the inherited history excerpt; no new animation captions added.
+
+## Verification
+Headless browser only on the user's PC; no foreground keyboard, mouse or browser operations.
+- Forward and backward native media seeks, existing 640px scroll travel and clip timing retained.
+- All three hover descriptions; moving from control to description; keyboard focus, Tab to Read more, Escape dismissal.
+- Touch tap at 390×844; only active description visible and fully opaque.
+- Three destination routes return 200.
+- Widths 1920, 1440, 1280, 1024, 768, 390; all controls within viewport, no horizontal overflow.
+- Reduced-motion alternative retains visible focusable controls.
+- No browser runtime errors.
+- Targeted ESLint, TypeScript and production build passed.
+- Detailed browser output: qa-v10/results.json.
+
+## Implementation checklist
+- [x] Remove the separate solid pillar dock.
+- [x] Emerge from the marked video pads with sky-blue bases and front-facing faces.
+- [x] Preserve footage, timing, content, and destinations.
+- [x] Verify descriptions, keyboard/touch operation and responsive placement.
+
+Follow-up: additional text during the film is deliberately deferred at the user's request.
 
 final result: passed
 
-This is a complete visual redesign of the rejected V8 homepage, retaining the reference prototype's content and colours. It is not a claim of pixel cloning or that the user's visual preference has been settled.
-
-## Evidence inspected
-
-The live Cygnus homepage was captured by section at 1440 x 1000. Original content, source images, counter attributes and computed colours were inspected. The uploaded screenshot was viewed directly, and both supplied videos were inspected through multiple actual frame extracts.
-
-The 21st expanding-media and image-accordion live previews were captured. The accordion's publicly delivered compiled client implementation was inspected. MICA/Fastspot university references and Animata/Codrops interaction implementation references were also read. Sources and limits are recorded in docs/V9_CINEMATIC_REDESIGN.md.
-
-The implemented page was inspected through screenshots of every section and actual video positions, including full-size opening and final-state captures. Browser verification used the existing isolated headless Chromium runner on the user's WSL host. No visible browser window, desktop input or active-tab changes were used. A cloud-hosted deployment is not claimed.
-
-## Composition and content
-
-- New full-width campus first screen, institutional typography and red Apply Now action.
-- Two real supplied clips, controlled by one short scroll sequence.
-- Final Vision/Mission/History links use the exact source destinations and excerpts.
-- Original welcome paragraph and data-original counters preserved.
-- Exact source red #C1121F and deep blue #003049 verified in the browser.
-- Six original admission notices, all original enquiry programme options, four academic programme labels/photos, three research fields, six campuses, four event entries and all four Blog/Vlog/Gallery entries retained.
-- Admissions surfaces, image programme panels, expanding research panels, campus mosaic, event-date treatments and tabbed happenings replace the V8 section compositions.
-- Existing faculty, archive and inner-page data remain unchanged.
-
-## Fixed during visual and functional review
-
-1. The existing headless Chromium build could not decode H.264 MP4. It displayed a poster while still returning successful HTTP responses. Added WebM sources ahead of MP4 fallbacks and verified real decoding, changing currentTime and reverse seeking. Historical failed states remain in qa-v9/results.json as originalMp4Check.
-2. The supplied holographic ending contains picture-only icons/text. Stop at eight seconds, before those generated controls enter, and replace the intended end state with three real clickable links.
-3. The opening frame originally included the generated lower UI band. Changed it to the clean 6.6-second photographic frame, with a new asset filename to avoid reusing the image optimizer's earlier cached version. Final evidence: qa-v9/hero.png.
-4. The inherited footer image rule shrank the institute wordmark. Corrected its dimensions. Final evidence: qa-v9/footer.png.
-5. Desktop Vision/Mission/History icons now align across the photo-to-blue boundary, with clear titles and excerpts underneath.
-
-## Verification results
-
-See qa-v9/results.json.
-
-- Both WebM clips decode with readyState >= 2 and no media errors.
-- Architecture time advances to about 4.1 seconds at quarter progress and 9.7 seconds at its end.
-- Holographic time advances through its line-to-campus transition, stopping at 8 seconds.
-- Reverse scrolling successfully seeks backwards.
-- Actual desktop scrubbing travel is 640 CSS pixels.
-- Final state reveals three working pillar links to node-14, node-36 and node-35.
-- Research activation works with keyboard focus and pointer/click interaction.
-- Blog, Vlog and Gallery each expose four source items; tab arrow-key navigation works.
-- Admission enquiry dialog opens/closes and validates fields; preparing the enquiry produces a reviewable mailto link. No message is sent in testing.
-- All 33 distinct internal homepage links return HTTP 200.
-- No unresolved in-page anchors or broken loaded homepage images.
-- No horizontal overflow at tested 1920, 1440, 1280, 1024, 768 and 390 widths.
-- Reduced-motion layout shows the photographic campus and three destination links without long pinning.
-- No console errors or uncaught page errors in the primary browser check.
-- Production build and TypeScript pass on the final implementation.
-- Lint: 0 errors, 10 existing image warnings.
-
-## Limits
-
-The supplied clips are 1280 x 720 and contain generated architecture; they are not a photogrammetric campus reconstruction. Source gallery/campus images remain limited by the reference site's original resolution. Their text, dates and source truncations are preserved rather than relabelled as newly verified current information.
-
-The reference's 2026-2027 brochure label links to an older closure-notice file; the redesign sends that label to matching brochure resources in search. The enquiry uses an explicit email-review handoff because this is the retained frontend prototype, not an institutional form backend.
-
-Earlier versions are preserved and unmerged. Preview runs independently on port 3500.
