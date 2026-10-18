@@ -4,6 +4,7 @@ import "./ultimate.css";
 import "./footer-v2.css";
 import "./nav-v2-fix.css";
 import "./visual-v9.css";
+import "./spatial-pillars.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
