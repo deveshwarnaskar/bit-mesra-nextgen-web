@@ -1,0 +1,39 @@
+{
+  "geometryContentAndVideosUnchanged": true,
+  "auroraSections": [
+    {
+      "id": "welcome",
+      "position": "57.0824% 50%, 57.0824% 50%",
+      "animation": "v12-aurora-drift",
+      "playState": "running",
+      "pointer": "none",
+      "hidden": "true",
+      "foldState": "running"
+    },
+    {
+      "id": "research",
+      "position": "56.8328% 50%, 56.8328% 50%",
+      "animation": "v12-aurora-drift",
+      "playState": "running",
+      "pointer": "none",
+      "hidden": "true",
+      "foldState": "running"
+    }
+  ],
+  "offscreen": "paused",
+  "reduced": [
+    "none",
+    "none",
+    "none",
+    "none",
+    "none",
+    "none"
+  ],
+  "widths": [
+    1920,
+    1024,
+    768,
+    390
+  ],
+  "consoleErrors": []
+}
