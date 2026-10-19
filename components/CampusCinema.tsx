@@ -1,116 +1,163 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight } from "@phosphor-icons/react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import source from "@/data/home-reference-v9.json";
+import padFrames from "@/data/campus-pad-track-v15.json";
 import { OpeningSlideshow } from "./OpeningSlideshow";
 
 gsap.registerPlugin(ScrollTrigger);
-const clamp=(v:number)=>Math.max(0,Math.min(1,v));
+const clamp = (value: number) => Math.max(0, Math.min(1, value));
+const FILM_WIDTH = 1920;
+const FILM_HEIGHT = 1080;
 
-export function CampusCinema(){
-  const root=useRef<HTMLElement>(null);
-  const [activePillar,setActivePillar]=useState<number|null>(null);
-  const architecture=useRef<HTMLVideoElement>(null);
-  const holographic=useRef<HTMLVideoElement>(null);
-  useEffect(()=>{
-    const element=root.current,a=architecture.current,h=holographic.current;
-    if(!element||!a||!h)return;
-    let progress=0;
-    const stage=element.querySelector<HTMLElement>(".v9-cinema-stage");
-    const scene=element.querySelector<HTMLElement>(".v10-pad-scene");
-    // Match the exact object-fit rectangle, including the mobile letterbox.
-    const fitScene=()=>{
-      if(!stage||!scene)return;
-      const {width,height}=stage.getBoundingClientRect();
-      const contain=width<=700||width/height<1.25;
-      stage.style.setProperty("--film-fit",contain?"contain":"cover");
-      const scale=(contain?Math.min:Math.max)(width/1280,height/720);
-      scene.style.width=`${1280*scale}px`;
-      scene.style.height=`${720*scale}px`;
-      scene.style.left=`${(width-1280*scale)/2}px`;
-      scene.style.top=`${(height-720*scale)/2}px`;
+function padsAt(time: number) {
+  const nextIndex = padFrames.findIndex(frame => frame.time > time);
+  if (nextIndex === 0) return padFrames[0].pads;
+  if (nextIndex < 0) return padFrames[padFrames.length - 1].pads;
+  const previous = padFrames[nextIndex - 1];
+  const next = padFrames[nextIndex];
+  const mix = clamp((time - previous.time) / (next.time - previous.time));
+  return previous.pads.map((pad, index) => ({
+    x: pad.x + (next.pads[index].x - pad.x) * mix,
+    y: pad.y + (next.pads[index].y - pad.y) * mix,
+    width: pad.width + (next.pads[index].width - pad.width) * mix,
+    height: pad.height + (next.pads[index].height - pad.height) * mix,
+  }));
+}
+
+export function CampusCinema() {
+  const root = useRef<HTMLElement>(null);
+  const film = useRef<HTMLVideoElement>(null);
+  const controls = useRef<Array<HTMLDivElement | null>>([]);
+  const [activePillar, setActivePillar] = useState<number | null>(null);
+
+  useEffect(() => {
+    const element = root.current;
+    const video = film.current;
+    if (!element || !video) return;
+    const stage = element.querySelector<HTMLElement>(".v9-cinema-stage");
+    const scene = element.querySelector<HTMLElement>(".v10-pad-scene");
+    const buttons = element.querySelectorAll<HTMLButtonElement>(".v10-pad-face");
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let progress = media.matches ? 1 : 0;
+    let target = 0;
+
+    const fitScene = () => {
+      if (!stage || !scene) return;
+      const { width, height } = stage.getBoundingClientRect();
+      const contain = width <= 700 || width / height < 1.55 || width / height > 1.9;
+      stage.style.setProperty("--film-fit", contain ? "contain" : "cover");
+      const scale = (contain ? Math.min : Math.max)(width / FILM_WIDTH, height / FILM_HEIGHT);
+      scene.style.width = `${FILM_WIDTH * scale}px`;
+      scene.style.height = `${FILM_HEIGHT * scale}px`;
+      scene.style.left = `${(width - FILM_WIDTH * scale) / 2}px`;
+      scene.style.top = `${(height - FILM_HEIGHT * scale) / 2}px`;
     };
-    const resize=new ResizeObserver(fitScene);
-    if(stage)resize.observe(stage);
+
+    const positionPads = (time: number) => {
+      const displayedTime = Math.floor(time * 24 + 0.0001) / 24;
+      padsAt(displayedTime).forEach((pad, index) => {
+        const control = controls.current[index];
+        if (!control) return;
+        control.style.setProperty("--pad-x", `${pad.x}%`);
+        control.style.setProperty("--pad-y", `${pad.y}%`);
+        control.style.setProperty("--pad-width", `${pad.width}%`);
+        control.style.setProperty("--pad-height", `${pad.height}%`);
+      });
+      // Use the displayed video's time, not the scroll target, so an in-flight
+      // seek cannot leave the live controls ahead of the visible blue pads.
+      const visible = media.matches || (progress > 0.1 && time >= 6);
+      element.style.setProperty("--dock", String(media.matches ? 1 : clamp((time - 5.7) / 0.3)));
+      element.dataset.reveal = String(visible);
+      element.dataset.filmTime = time.toFixed(3);
+      buttons.forEach(button => { button.tabIndex = visible ? 0 : -1; });
+      if (scene) scene.inert = !visible;
+    };
+
+    const seek = () => {
+      if (video.readyState < 1 || video.seeking || !Number.isFinite(video.duration)) return;
+      if (Math.abs(video.currentTime - target) > 0.02) video.currentTime = target;
+    };
+
+    const update = () => {
+      const p = progress;
+      element.style.setProperty("--intro", String(1 - clamp(p / 0.1)));
+      element.style.setProperty("--architecture", String(clamp((p - 0.055) / 0.055)));
+      element.style.setProperty("--holographic", "0");
+      element.style.setProperty("--progress", String(p));
+      element.dataset.progress = p.toFixed(3);
+      element.dataset.intro = String(p < 0.1);
+      const duration = Number.isFinite(video.duration) ? video.duration : 10;
+      target = clamp((p - 0.1) / 0.78) * Math.max(0, duration - 0.005);
+      positionPads(media.matches ? duration : video.currentTime);
+      seek();
+    };
+    const onSeeked = () => { positionPads(video.currentTime); seek(); };
+    const onMetadata = () => { fitScene(); update(); };
+    const onEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setActivePillar(null);
+    };
+    const resize = new ResizeObserver(fitScene);
+    if (stage) resize.observe(stage);
     fitScene();
-    const media=window.matchMedia("(prefers-reduced-motion: reduce)");
-    const targets=new Map<HTMLVideoElement,number>([[a,0],[h,1]]);
-    const seek=(video:HTMLVideoElement)=>{
-      const target=targets.get(video)??0;
-      if(video.readyState<1||video.seeking||!Number.isFinite(video.duration))return;
-      const time=Math.min(target,video.duration-.06);
-      if(Math.abs(video.currentTime-time)>.035)video.currentTime=time;
-    };
-    const update=()=>{
-      const p=progress;
-      const first=clamp((p-.055)/.08),second=clamp((p-.47)/.07);
-      element.style.setProperty("--intro",String(1-clamp(p/.09)));
-      element.style.setProperty("--architecture",String(first*(1-second)));
-      element.style.setProperty("--holographic",String(second));
-      const arrival=clamp((p-.43)/.035),settle=clamp((p-.43)/.08);
-      element.style.setProperty("--dock",String(arrival));
-      element.style.setProperty("--pad-y",`${88-6*settle+3*second}%`);
-      element.style.setProperty("--pad-left",`${22+settle}%`);
-      element.style.setProperty("--pad-right",`${80-2*settle}%`);
-      element.style.setProperty("--progress",String(p));
-      element.dataset.progress=p.toFixed(3);
-      element.dataset.reveal=String(p>.43);
-      element.dataset.intro=String(p<.1);
-      element.querySelectorAll<HTMLButtonElement>(".v10-pad-face").forEach(button=>{button.tabIndex=p>.43?0:-1;});
-      targets.set(a,.25+clamp((p-.07)/.44)*9.45);
-      targets.set(h,1+clamp((p-.48)/.39)*7);
-      seek(a);seek(h);
-    };
-    const onEscape=(event:KeyboardEvent)=>{if(event.key==="Escape")setActivePillar(null);};
-    window.addEventListener("keydown",onEscape);
-    const onA=()=>seek(a),onH=()=>seek(h);
-    a.addEventListener("loadedmetadata",onA);a.addEventListener("seeked",onA);
-    h.addEventListener("loadedmetadata",onH);h.addEventListener("seeked",onH);
-    const ctx=gsap.context(()=>{
-      if(!media.matches){
-        const playhead={p:0};
-        gsap.to(playhead,{p:1,ease:"none",scrollTrigger:{trigger:element,start:()=>"top top+="+(document.querySelector("header")?.getBoundingClientRect().height??82),end:"bottom bottom",scrub:.16,invalidateOnRefresh:true},onUpdate:()=>{progress=playhead.p;update();}});
-      }
-    },element);
-    const onMedia=()=>{progress=media.matches?1:progress;update();};
-    media.addEventListener("change",onMedia);
-    // The reduced-motion layout uses the final photographic scene and live links.
-    if(media.matches){progress=1;update();}else update();
-    return()=>{window.removeEventListener("keydown",onEscape);resize.disconnect();ctx.revert();a.removeEventListener("loadedmetadata",onA);a.removeEventListener("seeked",onA);h.removeEventListener("loadedmetadata",onH);h.removeEventListener("seeked",onH);media.removeEventListener("change",onMedia);};
-  },[]);
+    video.addEventListener("loadedmetadata", onMetadata);
+    video.addEventListener("seeked", onSeeked);
+    window.addEventListener("keydown", onEscape);
 
-  return <section className="v9-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
+    const context = gsap.context(() => {
+      const playhead = { p: 0 };
+      gsap.to(playhead, {
+        p: 1, ease: "none",
+        scrollTrigger: {
+          trigger: element,
+          start: () => "top top+=" + (document.querySelector("header")?.getBoundingClientRect().height ?? 82),
+          end: "bottom bottom", scrub: 0.16, invalidateOnRefresh: true,
+        },
+        onUpdate: () => { progress = media.matches ? 1 : playhead.p; update(); },
+      });
+    }, element);
+    const onMedia = () => { progress = media.matches ? 1 : Number(element.dataset.progress ?? 0); update(); ScrollTrigger.refresh(); };
+    media.addEventListener("change", onMedia);
+    update();
+    return () => {
+      resize.disconnect(); context.revert();
+      video.removeEventListener("loadedmetadata", onMetadata);
+      video.removeEventListener("seeked", onSeeked);
+      window.removeEventListener("keydown", onEscape);
+      media.removeEventListener("change", onMedia);
+    };
+  }, []);
+
+  return <section className="v9-cinema v15-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
     <div className="v9-cinema-stage">
-      <OpeningSlideshow/>
-      <video ref={architecture} className="v9-film v9-film-architecture" poster="/media/cinematic/architecture-clean-poster-v11.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}><source src="/media/cinematic/architecture-clean-v11.webm" type="video/webm"/><source src="/media/cinematic/architecture-clean-v11.mp4" type="video/mp4"/></video>
-      <video ref={holographic} className="v9-film v9-film-holographic" poster="/media/cinematic/campus-clean-poster-v11.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}><source src="/media/cinematic/holographic-clean-v11.webm" type="video/webm"/><source src="/media/cinematic/holographic-clean-v11.mp4" type="video/mp4"/></video>
-      <div className="v9-hero-shade"/>
+      <OpeningSlideshow />
+      <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v15-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
+        <source src="/media/cinematic/campus-blueprint-v15.mp4" type="video/mp4" />
+      </video>
+      <div className="v9-hero-shade" />
       <div className="v9-opening v9-shell">
-        <p>BIRLA INSTITUTE OF TECHNOLOGY</p>
-        <h1>BIT <span>MESRA</span></h1>
-        <div className="v9-opening-bottom"><span>RANCHI, JHARKHAND <i/> EST. 1955</span><Link href="/admissions" className="v9-cta">Apply Now <span><ArrowUpRight/></span></Link></div>
+        <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1>BIT <span>MESRA</span></h1>
+        <div className="v9-opening-bottom"><span>RANCHI, JHARKHAND <i /> EST. 1955</span><Link href="/admissions" className="v9-cta">Apply Now <span><ArrowUpRight /></span></Link></div>
       </div>
       <div className="v9-film-caption"><span>Birla Institute of Technology, Mesra</span><span>1955 — 2026</span></div>
-      <div className="v10-pad-scene" role="group" aria-label="Explore our vision, mission and history">
-        {source.pillars.map((pillar,i)=><div key={pillar.title} className="v10-pad-control" data-active={activePillar===i} onMouseEnter={()=>setActivePillar(i)} onMouseLeave={()=>setActivePillar(null)} onFocus={event=>{if(event.target.matches(":focus-visible"))setActivePillar(i);}} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget))setActivePillar(null);}} onKeyDown={event=>{if(event.key==="Escape"){event.preventDefault();setActivePillar(null);}}}>
-          <span className="v10-pad-base" aria-hidden="true"/>
-          <span className="v10-pad-light" aria-hidden="true"/>
-          <button type="button" className="v10-pad-face" aria-expanded={activePillar===i} aria-controls={`campus-pillar-${i}`} tabIndex={-1} onClick={()=>setActivePillar(activePillar===i?null:i)}>
-            <Image src={"/media/prototype/"+pillar.icon} alt="" width={35} height={35}/>
-            <span>{pillar.title}</span><ArrowUpRight aria-hidden="true"/>
-          </button>
-          <div className="v10-pad-description" id={`campus-pillar-${i}`} inert={activePillar!==i}>
-            <h2>{pillar.title}</h2><p>{pillar.copy.replace("leadershipEstablished","leadership. Established")}</p><Link href={pillar.href} tabIndex={activePillar===i?0:-1}>Read more <ArrowUpRight aria-hidden="true"/></Link>
+      <div className="v10-pad-scene" role="group" aria-label="Explore our vision, mission and history" inert>
+        {source.pillars.map((pillar, index) => <div key={pillar.title} ref={node => { controls.current[index] = node; }} className="v10-pad-control" data-active={activePillar === index}
+          onPointerEnter={event => { if (event.pointerType === "mouse") setActivePillar(index); }}
+          onPointerLeave={event => { if (event.pointerType === "mouse") setActivePillar(null); }}
+          onFocus={event => { if (event.target.matches(":focus-visible")) setActivePillar(index); }}
+          onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setActivePillar(null); }}>
+          <button type="button" className="v10-pad-face" aria-label={pillar.title} aria-expanded={activePillar === index} aria-controls={`campus-pillar-${index}`} tabIndex={-1} onClick={() => setActivePillar(activePillar === index ? null : index)} />
+          <div className="v10-pad-description" id={`campus-pillar-${index}`} inert={activePillar !== index}>
+            <h2>{pillar.title}</h2><p>{pillar.copy.replace("leadershipEstablished", "leadership. Established")}</p><Link href={pillar.href} tabIndex={activePillar === index ? 0 : -1}>Read more <ArrowUpRight aria-hidden="true" /></Link>
           </div>
         </div>)}
       </div>
-      <a className="v9-scroll-hint" href="#welcome">Scroll to discover <ArrowDown/><span><i/></span></a>
-      <a className="v9-skip-film" href="#welcome">Skip to content <ArrowDown/></a>
+      <a className="v9-scroll-hint" href="#welcome">Scroll to discover <ArrowDown /><span><i /></span></a>
+      <a className="v9-skip-film" href="#welcome">Skip to content <ArrowDown /></a>
     </div>
   </section>;
 }

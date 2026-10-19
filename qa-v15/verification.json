@@ -1,0 +1,761 @@
+{
+  "responsive": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 436.953125,
+            "y": 943.234375
+          },
+          "size": {
+            "width": 365.921875,
+            "height": 114.578125
+          },
+          "expected": {
+            "x": 436.035400390625,
+            "y": 943.237037037037,
+            "width": 367.78076171875,
+            "height": 114.58518518518518
+          },
+          "error": 0.9177284702425237,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 959.984375,
+            "y": 942.3125
+          },
+          "size": {
+            "width": 332.65625,
+            "height": 112.734375
+          },
+          "expected": {
+            "x": 960.908447265625,
+            "y": 943.237037037037,
+            "width": 330.81787109375,
+            "height": 114.58518518518518
+          },
+          "error": 1.307164214990019,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1484.84375,
+            "y": 942.3125
+          },
+          "size": {
+            "width": 369.625,
+            "height": 112.734375
+          },
+          "expected": {
+            "x": 1484.857421875,
+            "y": 942.312962962963,
+            "width": 369.62890625,
+            "height": 112.73703703703703
+          },
+          "error": 0.01367971128060436,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 950,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 505.09375,
+            "y": 831.046875
+          },
+          "size": {
+            "width": 318.265625,
+            "height": 99.65625
+          },
+          "expected": {
+            "x": 504.2927001953125,
+            "y": 831.0518518518518,
+            "width": 319.87371419270835,
+            "height": 99.65925925925926
+          },
+          "error": 0.8010652649093412,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 959.984375,
+            "y": 830.234375
+          },
+          "size": {
+            "width": 289.328125,
+            "height": 98.046875
+          },
+          "expected": {
+            "x": 960.7958902994791,
+            "y": 831.0518518518518,
+            "width": 287.72560221354166,
+            "height": 99.65925925925926
+          },
+          "error": 1.1518791102377552,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1416.484375,
+            "y": 830.234375
+          },
+          "size": {
+            "width": 321.46875,
+            "height": 98.046875
+          },
+          "expected": {
+            "x": 1416.4953776041666,
+            "y": 830.2481481481482,
+            "width": 321.4811197916667,
+            "height": 98.05185185185185
+          },
+          "error": 0.0176282985100263,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 210.125,
+            "y": 700.0625
+          },
+          "size": {
+            "width": 211.1875,
+            "height": 66.125
+          },
+          "expected": {
+            "x": 209.6,
+            "y": 700.0666666666666,
+            "width": 212.26666666666668,
+            "height": 66.13333333333333
+          },
+          "error": 0.5250165341311801,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 512,
+            "y": 699.53125
+          },
+          "size": {
+            "width": 192,
+            "height": 65.0625
+          },
+          "expected": {
+            "x": 512.5333333333333,
+            "y": 700.0666666666666,
+            "width": 190.93333333333334,
+            "height": 66.13333333333333
+          },
+          "error": 0.7557218081998108,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 814.921875,
+            "y": 699.53125
+          },
+          "size": {
+            "width": 213.328125,
+            "height": 65.0625
+          },
+          "expected": {
+            "x": 814.9333333333333,
+            "y": 699.5333333333333,
+            "width": 213.33333333333334,
+            "height": 65.06666666666666
+          },
+          "error": 0.011646187382753782,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 950,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 157.59375,
+            "y": 672.796875
+          },
+          "size": {
+            "width": 158.390625,
+            "height": 49.59375
+          },
+          "expected": {
+            "x": 157.2,
+            "y": 672.8,
+            "width": 159.20000000000002,
+            "height": 49.6
+          },
+          "error": 0.3937624005983922,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 384,
+            "y": 672.390625
+          },
+          "size": {
+            "width": 144,
+            "height": 48.796875
+          },
+          "expected": {
+            "x": 384.4,
+            "y": 672.8,
+            "width": 143.2,
+            "height": 49.6
+          },
+          "error": 0.5723529423572002,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 611.1875,
+            "y": 672.390625
+          },
+          "size": {
+            "width": 159.984375,
+            "height": 48.796875
+          },
+          "expected": {
+            "x": 611.1999999999999,
+            "y": 672.4,
+            "width": 160,
+            "height": 48.8
+          },
+          "error": 0.015624999999931787,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 80.015625,
+            "y": 537.625
+          },
+          "size": {
+            "width": 80.4375,
+            "height": 25.1875
+          },
+          "expected": {
+            "x": 79.828125,
+            "y": 537.625,
+            "width": 80.84375,
+            "height": 25.1875
+          },
+          "error": 0.1875,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 195,
+            "y": 537.40625
+          },
+          "size": {
+            "width": 73.125,
+            "height": 24.78125
+          },
+          "expected": {
+            "x": 195.203125,
+            "y": 537.625,
+            "width": 72.71875,
+            "height": 25.1875
+          },
+          "error": 0.29851520585223124,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 310.359375,
+            "y": 537.40625
+          },
+          "size": {
+            "width": 81.234375,
+            "height": 24.78125
+          },
+          "expected": {
+            "x": 310.375,
+            "y": 537.421875,
+            "width": 81.25,
+            "height": 24.78125
+          },
+          "error": 0.02209708691207961,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 65.65625,
+            "y": 489
+          },
+          "size": {
+            "width": 66,
+            "height": 24
+          },
+          "expected": {
+            "x": 65.5,
+            "y": 487.3333333333333,
+            "width": 66.33333333333334,
+            "height": 20.666666666666668
+          },
+          "error": 1.6739748624987896,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 160,
+            "y": 488.9921875
+          },
+          "size": {
+            "width": 60,
+            "height": 24
+          },
+          "expected": {
+            "x": 160.16666666666666,
+            "y": 487.3333333333333,
+            "width": 59.66666666666667,
+            "height": 20.666666666666668
+          },
+          "error": 1.6672057233722535,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 254.65625,
+            "y": 488.9921875
+          },
+          "size": {
+            "width": 66.65625,
+            "height": 24
+          },
+          "expected": {
+            "x": 254.66666666666666,
+            "y": 487.16666666666663,
+            "width": 66.66666666666667,
+            "height": 20.333333333333332
+          },
+          "error": 1.8255505525398663,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    }
+  ],
+  "seekSamples": [
+    {
+      "time": 6.026639,
+      "progress": "0.570",
+      "fit": "cover",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 230.390625,
+            "y": 892.046875
+          },
+          "size": {
+            "width": 278.796875,
+            "height": 107.09375
+          },
+          "expected": {
+            "x": 232.10000000000002,
+            "y": 892.05,
+            "width": 278.8,
+            "height": 107.10000000000001
+          },
+          "error": 1.7093778564875812,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 720,
+            "y": 892.890625
+          },
+          "size": {
+            "width": 251.59375,
+            "height": 108.796875
+          },
+          "expected": {
+            "x": 720,
+            "y": 892.9,
+            "width": 251.60000000000002,
+            "height": 108.8
+          },
+          "error": 0.009374999999977263,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1204.5,
+            "y": 893.734375
+          },
+          "size": {
+            "width": 282.1875,
+            "height": 103.6875
+          },
+          "expected": {
+            "x": 1205.35,
+            "y": 893.75,
+            "width": 280.5,
+            "height": 103.7
+          },
+          "error": 0.8501436000022852,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "time": 6.927201,
+      "progress": "0.641",
+      "fit": "cover",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 235.5,
+            "y": 880.984375
+          },
+          "size": {
+            "width": 343.390625,
+            "height": 98.59375
+          },
+          "expected": {
+            "x": 235.5,
+            "y": 881,
+            "width": 343.4,
+            "height": 98.60000000000001
+          },
+          "error": 0.015625,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 718.296875,
+            "y": 880.984375
+          },
+          "size": {
+            "width": 309.390625,
+            "height": 98.59375
+          },
+          "expected": {
+            "x": 720,
+            "y": 881,
+            "width": 309.4,
+            "height": 98.60000000000001
+          },
+          "error": 1.703196672803819,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1204.5,
+            "y": 880.984375
+          },
+          "size": {
+            "width": 343.390625,
+            "height": 98.59375
+          },
+          "expected": {
+            "x": 1204.5,
+            "y": 881,
+            "width": 343.4,
+            "height": 98.60000000000001
+          },
+          "error": 0.015625,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "time": 8.329166,
+      "progress": "0.750",
+      "fit": "cover",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 237.1875,
+            "y": 875.890625
+          },
+          "size": {
+            "width": 339.984375,
+            "height": 105.390625
+          },
+          "expected": {
+            "x": 237.2,
+            "y": 875.9,
+            "width": 340,
+            "height": 105.4
+          },
+          "error": 0.015624999999977263,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 720,
+            "y": 875.890625
+          },
+          "size": {
+            "width": 306,
+            "height": 105.390625
+          },
+          "expected": {
+            "x": 720,
+            "y": 875.9,
+            "width": 306,
+            "height": 105.4
+          },
+          "error": 0.009374999999977263,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1202.796875,
+            "y": 875.890625
+          },
+          "size": {
+            "width": 339.984375,
+            "height": 105.390625
+          },
+          "expected": {
+            "x": 1202.8,
+            "y": 875.9,
+            "width": 340,
+            "height": 105.4
+          },
+          "error": 0.009882117687990235,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "time": 9.995,
+      "progress": "0.891",
+      "fit": "cover",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 238.890625,
+            "y": 874.1875
+          },
+          "size": {
+            "width": 336.59375,
+            "height": 105.390625
+          },
+          "expected": {
+            "x": 238.05,
+            "y": 874.1999999999999,
+            "width": 338.3,
+            "height": 105.4
+          },
+          "error": 0.8407179316661322,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 720,
+            "y": 873.34375
+          },
+          "size": {
+            "width": 306,
+            "height": 103.6875
+          },
+          "expected": {
+            "x": 720.8499999999999,
+            "y": 874.1999999999999,
+            "width": 304.3,
+            "height": 105.4
+          },
+          "error": 1.2065090395433133,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1202.796875,
+            "y": 873.34375
+          },
+          "size": {
+            "width": 339.984375,
+            "height": 103.6875
+          },
+          "expected": {
+            "x": 1202.8,
+            "y": 873.35,
+            "width": 340,
+            "height": 103.7
+          },
+          "error": 0.006987712429686843,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "start": [
+      "0+",
+      "0+",
+      "0",
+      "0"
+    ],
+    "mid": [
+      "1+",
+      "731+",
+      "11",
+      "1"
+    ],
+    "end": [
+      "71+",
+      "50000+",
+      "780",
+      "79"
+    ],
+    "once": true
+  },
+  "interactions": [
+    {
+      "index": 0,
+      "hover": true,
+      "escape": true,
+      "popup": {
+        "left": 68.890625,
+        "right": 408.890625,
+        "top": 592.8828125,
+        "bottom": 799.4921875,
+        "visibility": "visible"
+      }
+    },
+    {
+      "index": 1,
+      "hover": true,
+      "escape": true,
+      "popup": {
+        "left": 550,
+        "right": 890,
+        "top": 592.890625,
+        "bottom": 799.5,
+        "visibility": "visible"
+      }
+    },
+    {
+      "index": 2,
+      "hover": true,
+      "escape": true,
+      "popup": {
+        "left": 1032.7890625,
+        "right": 1372.7890625,
+        "top": 613.28125,
+        "bottom": 799.5,
+        "visibility": "visible"
+      }
+    }
+  ],
+  "reducedMotion": {
+    "count": [
+      "71+",
+      "50000+",
+      "780",
+      "79"
+    ],
+    "reveal": "true",
+    "film": "none",
+    "poster": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-blueprint-v15-poster.jpg&w=3840&q=75"
+  },
+  "errors": [],
+  "mobileTouch": true,
+  "pass": true
+}

@@ -1,0 +1,21 @@
+/* The film already contains its cards. Live controls occupy those exact faces. */
+.v15-cinema .v10-pad-scene{opacity:1;visibility:hidden}
+.v15-cinema[data-reveal="true"] .v10-pad-scene{visibility:visible}
+.v15-cinema .v10-pad-control,.v15-cinema .v10-pad-control:first-child,.v15-cinema .v10-pad-control:last-child{left:var(--pad-x,50%);top:var(--pad-y,86%);width:var(--pad-width,20%);height:var(--pad-height,12%);transform:translate(-50%,-50%);perspective:none}
+.v15-cinema .v10-pad-control::after{height:24px}
+.v9-site .v15-cinema .v10-pad-face{inset:0;min-width:24px;min-height:24px;padding:0;border:0;border-radius:12%;background:transparent;box-shadow:none;transform:none;clip-path:none;transition:background .15s ease,box-shadow .15s ease}
+.v9-site .v15-cinema .v10-pad-face:hover,.v15-cinema .v10-pad-control[data-active="true"] .v10-pad-face{background:linear-gradient(145deg,#c9f5ff29,#a0e2ff0d);box-shadow:0 0 0 1px #e8fcff96,0 0 22px #a0e4ff73}
+.v9-site .v15-cinema .v10-pad-face:focus-visible{outline:3px solid #fff;outline-offset:4px;box-shadow:0 0 0 7px #003049c9}
+.v15-cinema .v10-pad-description{bottom:calc(100% + 22px);max-height:min(280px,48svh);width:clamp(230px,25cqw,340px)}
+.v15-cinema .v10-pad-description::after{bottom:-25px;height:25px}
+.v15-cinema:not([data-reveal="true"]) .v10-pad-description{opacity:0;visibility:hidden;pointer-events:none}
+.v9-stats strong{font-variant-numeric:tabular-nums}
+@media(max-width:700px){
+ .v15-cinema .v10-pad-description{width:min(230px,calc(100vw - 32px));padding:16px;bottom:calc(100% + 16px)}
+ .v15-cinema .v10-pad-control:first-child .v10-pad-description{left:0;transform:none}
+ .v15-cinema .v10-pad-control:last-child .v10-pad-description{right:0;left:auto;transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .v15-cinema .v11-reduced-campus{object-fit:var(--film-fit,cover)!important;object-position:center!important;background:#bdd2db}
+ .v15-cinema[data-reveal="true"] .v10-pad-scene{visibility:visible}
+}

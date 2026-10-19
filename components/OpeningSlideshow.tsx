@@ -30,6 +30,6 @@ export function OpeningSlideshow() {
 
   return <div className="v9-opening-photo v11-opening-slideshow" ref={root} data-slide={active} tabIndex={0} role="region" aria-label="BIT Mesra campus photographs; hover or focus to pause" aria-roledescription="slideshow">
     {slides.map((slide, index) => <Image key={slide.src} src={`/media/slideshow-v11/${slide.src}`} alt={slide.alt} fill priority={index === 0} loading={index === 0 ? "eager" : "lazy"} sizes="100vw" quality={85} className={`v11-opening-slide${active === index ? " is-current" : ""}`} style={{objectPosition:slide.position}} aria-hidden={active !== index} />)}
-    <Image src="/media/cinematic/campus-clean-poster-v11.jpg" alt="BIT Mesra main building and campus lawns" fill sizes="100vw" className="v11-reduced-campus" />
+    <Image src="/media/cinematic/campus-blueprint-v15-poster.jpg" alt="BIT Mesra main building and campus lawns" fill sizes="100vw" className="v11-reduced-campus" />
   </div>;
 }

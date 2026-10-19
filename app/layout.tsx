@@ -8,6 +8,7 @@ import "./spatial-pillars.css";
 import "./opening-slideshow.css";
 import "./aurora-background.css";
 import "./gallery-v14.css";
+import "./campus-video-v15.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 

@@ -8,6 +8,7 @@ import { ArrowUpRight, ArrowRight, DownloadSimple, Play, X, EnvelopeSimple } fro
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { CampusCinema } from "./CampusCinema";
+import { WelcomeStats } from "./WelcomeStats";
 import { AuroraBackground } from "@/components/ui/aurora-background";
 import { CampusShowcase } from "./CampusShowcase";
 import { MotionGallery } from "@/components/ui/motion-gallery";
@@ -54,7 +55,7 @@ export function HomeV9(){
   <CampusCinema/>
   <div className="v9-announcement"><strong>Announcement</strong><Link href="/search?q=admission">Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates <ArrowUpRight/></Link><Link href="/search?q=notice" aria-label="All announcements"><ArrowRight/></Link></div>
 
-  <section className="v9-welcome v9-shell v12-flow-section" id="welcome" aria-labelledby="v9-welcome-title"><AuroraBackground variant="silk" /><div className="v9-welcome-top"><h2 id="v9-welcome-title" className="v9-reveal"><small>Welcome to</small>BIT Mesra<span>.</span></h2><div className="v9-welcome-copy v9-reveal"><p>{source.welcome}</p><Link href="/about" className="v9-link">Know More <ArrowUpRight/></Link></div></div><div className="v9-stats">{source.stats.map(s=><div key={s.label}><strong>{s.value}</strong><span>{s.label}</span></div>)}</div></section>
+  <section className="v9-welcome v9-shell v12-flow-section" id="welcome" aria-labelledby="v9-welcome-title"><AuroraBackground variant="silk" /><div className="v9-welcome-top"><h2 id="v9-welcome-title" className="v9-reveal"><small>Welcome to</small>BIT Mesra<span>.</span></h2><div className="v9-welcome-copy v9-reveal"><p>{source.welcome}</p><Link href="/about" className="v9-link">Know More <ArrowUpRight/></Link></div></div><WelcomeStats stats={source.stats}/></section>
 
   <section className="v9-admissions" id="admissions" aria-labelledby="v9-admissions-title"><div className="v9-shell v9-admissions-grid"><div className="v9-admissions-lead v9-reveal"><p className="v9-eyebrow">BIRLA INSTITUTE OF TECHNOLOGY</p><h2 id="v9-admissions-title">Admissions<span>.</span></h2><p>{source.admissionIntro}</p><div className="v9-admission-actions"><EnquiryDialog/><Link href="/search?q=Brochure%202026-2027" className="v9-link">Download Brochure 2026-2027 <DownloadSimple/></Link></div><div className="v9-admission-image"><Image src="/media/prototype/ug-prog.png" alt="A student studying" fill sizes="35vw"/></div></div><div className="v9-notice-panel v9-reveal v13-flow-card"><AuroraBackground variant="contour" contained quiet /><div className="v9-notice-title"><h3>Current Admission Notice</h3><span>{source.notices.length.toString().padStart(2,"0")}</span></div><div className="v9-notice-list">{source.notices.map((n,i)=><Link href={"/search?q="+encodeURIComponent(n.title)} key={n.title}><small>0{i+1}</small><div><h4>{n.title}</h4><p>Updated on {n.date}</p></div><ArrowUpRight/></Link>)}</div><Link className="v9-link" href="/admissions">More <ArrowRight/></Link></div></div></section>
 
