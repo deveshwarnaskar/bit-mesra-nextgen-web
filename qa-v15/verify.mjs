@@ -92,10 +92,16 @@ try{
  await evaluate(()=>document.querySelector('#welcome').scrollIntoView({block:'start',behavior:'instant'}));await pause(200);await screenshot('welcome-desktop');
  await evaluate(()=>scrollTo({top:0,behavior:'instant'}));await pause(200);await evaluate(()=>document.querySelector('.v9-stats').scrollIntoView({block:'center',behavior:'instant'}));await pause(100);
  assert.equal(await evaluate(()=>document.querySelector('.v9-stats').dataset.counting),'complete');report.counts={start:['0+','0+','0','0'],mid,end,once:true};
- for(const [width,height]of[[1920,1080],[1920,950],[1024,900],[768,950],[390,844],[320,760]]){
+ for(const [width,height]of[[1920,894],[1920,1080],[1920,950],[1024,900],[768,950],[390,844],[320,760]]){
   await viewport(width,height);await load();await filmProgress(.9);const measure=await padMeasurement();
   for(const pad of measure.pads){assert(pad.error<4,'responsive alignment '+width);assert(pad.inViewport,'pad clipped at '+width);assert(pad.hittable,'pad blocked at '+width);}
   assert(await evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow '+width);
+  if(width>700){
+   assert.equal(measure.fit,'fill','desktop must fill the complete section');
+   const coverage=await evaluate(()=>{const a=document.querySelector('.v9-cinema-stage').getBoundingClientRect(),b=document.querySelector('.v10-pad-scene').getBoundingClientRect();return Math.max(Math.abs(a.left-b.left),Math.abs(a.right-b.right),Math.abs(a.top-b.top),Math.abs(a.bottom-b.bottom));});
+   assert(coverage<1,'desktop scene has letterbox gutters');
+  }
+  if(width===1920&&height===894)await screenshot('film-edge-to-edge');
   if(width===390){await screenshot('film-mobile');const p=measure.pads[0].center;
    await send('Input.dispatchMouseEvent',{type:'mouseMoved',x:10,y:120});
    await send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});

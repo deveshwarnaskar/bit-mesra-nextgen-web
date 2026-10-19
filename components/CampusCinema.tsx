@@ -49,13 +49,17 @@ export function CampusCinema() {
     const fitScene = () => {
       if (!stage || !scene) return;
       const { width, height } = stage.getBoundingClientRect();
-      const contain = width <= 700 || width / height < 1.55 || width / height > 1.9;
-      stage.style.setProperty("--film-fit", contain ? "contain" : "cover");
-      const scale = (contain ? Math.min : Math.max)(width / FILM_WIDTH, height / FILM_HEIGHT);
-      scene.style.width = `${FILM_WIDTH * scale}px`;
-      scene.style.height = `${FILM_HEIGHT * scale}px`;
-      scene.style.left = `${(width - FILM_WIDTH * scale) / 2}px`;
-      scene.style.top = `${(height - FILM_HEIGHT * scale) / 2}px`;
+      // Desktop uses the complete section canvas: no colored side gutters and
+      // no cropped pad artwork. The control plane shares both scaling axes.
+      const contain = width <= 700;
+      stage.style.setProperty("--film-fit", contain ? "contain" : "fill");
+      const scale = Math.min(width / FILM_WIDTH, height / FILM_HEIGHT);
+      const filmWidth = contain ? FILM_WIDTH * scale : width;
+      const filmHeight = contain ? FILM_HEIGHT * scale : height;
+      scene.style.width = `${filmWidth}px`;
+      scene.style.height = `${filmHeight}px`;
+      scene.style.left = `${(width - filmWidth) / 2}px`;
+      scene.style.top = `${(height - filmHeight) / 2}px`;
     };
 
     const positionPads = (time: number) => {

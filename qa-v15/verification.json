@@ -2,68 +2,137 @@
   "responsive": [
     {
       "width": 1920,
-      "height": 1080,
+      "height": 894,
       "time": 9.995,
       "progress": "0.900",
-      "fit": "contain",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
-            "x": 436.953125,
-            "y": 943.234375
+            "x": 393.984375,
+            "y": 782.71875
           },
           "size": {
-            "width": 365.921875,
-            "height": 114.578125
+            "width": 396,
+            "height": 93.21875
           },
           "expected": {
-            "x": 436.035400390625,
-            "y": 943.237037037037,
-            "width": 367.78076171875,
-            "height": 114.58518518518518
+            "x": 393,
+            "y": 782.7259259259259,
+            "width": 398,
+            "height": 93.22962962962963
           },
-          "error": 0.9177284702425237,
+          "error": 0.9844011552908168,
           "inViewport": true,
           "hittable": true
         },
         {
           "label": "Our Mission",
           "center": {
-            "x": 959.984375,
-            "y": 942.3125
+            "x": 960,
+            "y": 781.96875
           },
           "size": {
-            "width": 332.65625,
-            "height": 112.734375
+            "width": 360,
+            "height": 91.71875
           },
           "expected": {
-            "x": 960.908447265625,
-            "y": 943.237037037037,
-            "width": 330.81787109375,
-            "height": 114.58518518518518
+            "x": 961,
+            "y": 782.7259259259259,
+            "width": 358,
+            "height": 93.22962962962963
           },
-          "error": 1.307164214990019,
+          "error": 1.2543186926781398,
           "inViewport": true,
           "hittable": true
         },
         {
           "label": "Our History",
           "center": {
-            "x": 1484.84375,
+            "x": 1527.984375,
+            "y": 781.96875
+          },
+          "size": {
+            "width": 399.984375,
+            "height": 91.71875
+          },
+          "expected": {
+            "x": 1528,
+            "y": 781.9740740740741,
+            "width": 400,
+            "height": 91.72592592592592
+          },
+          "error": 0.01650716177138315,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "fill",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 393.984375,
+            "y": 943.234375
+          },
+          "size": {
+            "width": 396,
+            "height": 114.578125
+          },
+          "expected": {
+            "x": 393,
+            "y": 943.237037037037,
+            "width": 398,
+            "height": 114.58518518518518
+          },
+          "error": 0.9843785994556089,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 960,
             "y": 942.3125
           },
           "size": {
-            "width": 369.625,
+            "width": 360,
             "height": 112.734375
           },
           "expected": {
-            "x": 1484.857421875,
+            "x": 961,
+            "y": 943.237037037037,
+            "width": 358,
+            "height": 114.58518518518518
+          },
+          "error": 1.3618989437007256,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1527.984375,
+            "y": 942.3125
+          },
+          "size": {
+            "width": 399.984375,
+            "height": 112.734375
+          },
+          "expected": {
+            "x": 1528,
             "y": 942.312962962963,
-            "width": 369.62890625,
+            "width": 400,
             "height": 112.73703703703703
           },
-          "error": 0.01367971128060436,
+          "error": 0.015631857205881495,
           "inViewport": true,
           "hittable": true
         }
@@ -74,65 +143,65 @@
       "height": 950,
       "time": 9.995,
       "progress": "0.900",
-      "fit": "contain",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
-            "x": 505.09375,
+            "x": 393.984375,
             "y": 831.046875
           },
           "size": {
-            "width": 318.265625,
+            "width": 396,
             "height": 99.65625
           },
           "expected": {
-            "x": 504.2927001953125,
+            "x": 393,
             "y": 831.0518518518518,
-            "width": 319.87371419270835,
+            "width": 398,
             "height": 99.65925925925926
           },
-          "error": 0.8010652649093412,
+          "error": 0.9843875810265763,
           "inViewport": true,
           "hittable": true
         },
         {
           "label": "Our Mission",
           "center": {
-            "x": 959.984375,
+            "x": 960,
             "y": 830.234375
           },
           "size": {
-            "width": 289.328125,
+            "width": 360,
             "height": 98.046875
           },
           "expected": {
-            "x": 960.7958902994791,
+            "x": 961,
             "y": 831.0518518518518,
-            "width": 287.72560221354166,
+            "width": 358,
             "height": 99.65925925925926
           },
-          "error": 1.1518791102377552,
+          "error": 1.2916146496976164,
           "inViewport": true,
           "hittable": true
         },
         {
           "label": "Our History",
           "center": {
-            "x": 1416.484375,
+            "x": 1527.984375,
             "y": 830.234375
           },
           "size": {
-            "width": 321.46875,
+            "width": 399.984375,
             "height": 98.046875
           },
           "expected": {
-            "x": 1416.4953776041666,
+            "x": 1528,
             "y": 830.2481481481482,
-            "width": 321.4811197916667,
+            "width": 400,
             "height": 98.05185185185185
           },
-          "error": 0.0176282985100263,
+          "error": 0.020828831818217243,
           "inViewport": true,
           "hittable": true
         }
@@ -143,25 +212,25 @@
       "height": 900,
       "time": 9.995,
       "progress": "0.900",
-      "fit": "contain",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
             "x": 210.125,
-            "y": 700.0625
+            "y": 787.890625
           },
           "size": {
             "width": 211.1875,
-            "height": 66.125
+            "height": 93.90625
           },
           "expected": {
             "x": 209.6,
-            "y": 700.0666666666666,
+            "y": 787.9037037037036,
             "width": 212.26666666666668,
-            "height": 66.13333333333333
+            "height": 93.91851851851852
           },
-          "error": 0.5250165341311801,
+          "error": 0.525162881866734,
           "inViewport": true,
           "hittable": true
         },
@@ -169,19 +238,19 @@
           "label": "Our Mission",
           "center": {
             "x": 512,
-            "y": 699.53125
+            "y": 787.140625
           },
           "size": {
             "width": 192,
-            "height": 65.0625
+            "height": 92.390625
           },
           "expected": {
             "x": 512.5333333333333,
-            "y": 700.0666666666666,
+            "y": 787.9037037037036,
             "width": 190.93333333333334,
-            "height": 66.13333333333333
+            "height": 93.91851851851852
           },
-          "error": 0.7557218081998108,
+          "error": 0.9309852590081219,
           "inViewport": true,
           "hittable": true
         },
@@ -189,19 +258,19 @@
           "label": "Our History",
           "center": {
             "x": 814.921875,
-            "y": 699.53125
+            "y": 787.140625
           },
           "size": {
             "width": 213.328125,
-            "height": 65.0625
+            "height": 92.390625
           },
           "expected": {
             "x": 814.9333333333333,
-            "y": 699.5333333333333,
+            "y": 787.1462962962963,
             "width": 213.33333333333334,
-            "height": 65.06666666666666
+            "height": 92.4037037037037
           },
-          "error": 0.011646187382753782,
+          "error": 0.012785030483237005,
           "inViewport": true,
           "hittable": true
         }
@@ -212,25 +281,25 @@
       "height": 950,
       "time": 9.995,
       "progress": "0.900",
-      "fit": "contain",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
             "x": 157.59375,
-            "y": 672.796875
+            "y": 831.046875
           },
           "size": {
             "width": 158.390625,
-            "height": 49.59375
+            "height": 99.65625
           },
           "expected": {
             "x": 157.2,
-            "y": 672.8,
+            "y": 831.0518518518518,
             "width": 159.20000000000002,
-            "height": 49.6
+            "height": 99.65925925925926
           },
-          "error": 0.3937624005983922,
+          "error": 0.3937814515113219,
           "inViewport": true,
           "hittable": true
         },
@@ -238,19 +307,19 @@
           "label": "Our Mission",
           "center": {
             "x": 384,
-            "y": 672.390625
+            "y": 830.234375
           },
           "size": {
             "width": 144,
-            "height": 48.796875
+            "height": 98.046875
           },
           "expected": {
             "x": 384.4,
-            "y": 672.8,
+            "y": 831.0518518518518,
             "width": 143.2,
-            "height": 49.6
+            "height": 99.65925925925926
           },
-          "error": 0.5723529423572002,
+          "error": 0.9100925245893836,
           "inViewport": true,
           "hittable": true
         },
@@ -258,19 +327,19 @@
           "label": "Our History",
           "center": {
             "x": 611.1875,
-            "y": 672.390625
+            "y": 830.234375
           },
           "size": {
             "width": 159.984375,
-            "height": 48.796875
+            "height": 98.046875
           },
           "expected": {
             "x": 611.1999999999999,
-            "y": 672.4,
+            "y": 830.2481481481482,
             "width": 160,
-            "height": 48.8
+            "height": 98.05185185185185
           },
-          "error": 0.015624999999931787,
+          "error": 0.018599720694404895,
           "inViewport": true,
           "hittable": true
         }
@@ -419,25 +488,25 @@
     {
       "time": 6.026639,
       "progress": "0.570",
-      "fit": "cover",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
-            "x": 230.390625,
+            "x": 288,
             "y": 892.046875
           },
           "size": {
-            "width": 278.796875,
+            "width": 245.984375,
             "height": 107.09375
           },
           "expected": {
-            "x": 232.10000000000002,
+            "x": 289.5,
             "y": 892.05,
-            "width": 278.8,
+            "width": 246,
             "height": 107.10000000000001
           },
-          "error": 1.7093778564875812,
+          "error": 1.500003255204801,
           "inViewport": true,
           "hittable": true
         },
@@ -448,13 +517,13 @@
             "y": 892.890625
           },
           "size": {
-            "width": 251.59375,
+            "width": 222,
             "height": 108.796875
           },
           "expected": {
             "x": 720,
             "y": 892.9,
-            "width": 251.60000000000002,
+            "width": 222,
             "height": 108.8
           },
           "error": 0.009374999999977263,
@@ -464,20 +533,20 @@
         {
           "label": "Our History",
           "center": {
-            "x": 1204.5,
+            "x": 1147.5,
             "y": 893.734375
           },
           "size": {
-            "width": 282.1875,
+            "width": 249,
             "height": 103.6875
           },
           "expected": {
-            "x": 1205.35,
+            "x": 1148.25,
             "y": 893.75,
-            "width": 280.5,
+            "width": 247.5,
             "height": 103.7
           },
-          "error": 0.8501436000022852,
+          "error": 0.7501627427598627,
           "inViewport": true,
           "hittable": true
         }
@@ -486,22 +555,22 @@
     {
       "time": 6.927624,
       "progress": "0.641",
-      "fit": "cover",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
-            "x": 235.5,
+            "x": 292.5,
             "y": 880.984375
           },
           "size": {
-            "width": 343.390625,
+            "width": 303,
             "height": 98.59375
           },
           "expected": {
-            "x": 235.5,
+            "x": 292.5,
             "y": 881,
-            "width": 343.4,
+            "width": 303,
             "height": 98.60000000000001
           },
           "error": 0.015625,
@@ -511,37 +580,37 @@
         {
           "label": "Our Mission",
           "center": {
-            "x": 718.296875,
+            "x": 718.484375,
             "y": 880.984375
           },
           "size": {
-            "width": 309.390625,
+            "width": 272.984375,
             "height": 98.59375
           },
           "expected": {
             "x": 720,
             "y": 881,
-            "width": 309.4,
+            "width": 273,
             "height": 98.60000000000001
           },
-          "error": 1.703196672803819,
+          "error": 1.515705539097222,
           "inViewport": true,
           "hittable": true
         },
         {
           "label": "Our History",
           "center": {
-            "x": 1204.5,
+            "x": 1147.5,
             "y": 880.984375
           },
           "size": {
-            "width": 343.390625,
+            "width": 303,
             "height": 98.59375
           },
           "expected": {
-            "x": 1204.5,
+            "x": 1147.5,
             "y": 881,
-            "width": 343.4,
+            "width": 303,
             "height": 98.60000000000001
           },
           "error": 0.015625,
@@ -553,25 +622,25 @@
     {
       "time": 8.329166,
       "progress": "0.750",
-      "fit": "cover",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
-            "x": 237.1875,
+            "x": 294,
             "y": 875.890625
           },
           "size": {
-            "width": 339.984375,
+            "width": 299.984375,
             "height": 105.390625
           },
           "expected": {
-            "x": 237.2,
+            "x": 294,
             "y": 875.9,
-            "width": 340,
+            "width": 300,
             "height": 105.4
           },
-          "error": 0.015624999999977263,
+          "error": 0.009374999999977263,
           "inViewport": true,
           "hittable": true
         },
@@ -582,13 +651,13 @@
             "y": 875.890625
           },
           "size": {
-            "width": 306,
+            "width": 270,
             "height": 105.390625
           },
           "expected": {
             "x": 720,
             "y": 875.9,
-            "width": 306,
+            "width": 270,
             "height": 105.4
           },
           "error": 0.009374999999977263,
@@ -598,20 +667,20 @@
         {
           "label": "Our History",
           "center": {
-            "x": 1202.796875,
+            "x": 1145.984375,
             "y": 875.890625
           },
           "size": {
-            "width": 339.984375,
+            "width": 299.984375,
             "height": 105.390625
           },
           "expected": {
-            "x": 1202.8,
+            "x": 1146,
             "y": 875.9,
-            "width": 340,
+            "width": 300,
             "height": 105.4
           },
-          "error": 0.009882117687990235,
+          "error": 0.018221724671379867,
           "inViewport": true,
           "hittable": true
         }
@@ -620,25 +689,25 @@
     {
       "time": 9.995,
       "progress": "0.891",
-      "fit": "cover",
+      "fit": "fill",
       "pads": [
         {
           "label": "Our Vision",
           "center": {
-            "x": 238.890625,
+            "x": 295.484375,
             "y": 874.1875
           },
           "size": {
-            "width": 336.59375,
+            "width": 297,
             "height": 105.390625
           },
           "expected": {
-            "x": 238.05,
+            "x": 294.75,
             "y": 874.1999999999999,
-            "width": 338.3,
+            "width": 298.5,
             "height": 105.4
           },
-          "error": 0.8407179316661322,
+          "error": 0.7344813752744165,
           "inViewport": true,
           "hittable": true
         },
@@ -649,36 +718,36 @@
             "y": 873.34375
           },
           "size": {
-            "width": 306,
+            "width": 270,
             "height": 103.6875
           },
           "expected": {
-            "x": 720.8499999999999,
+            "x": 720.75,
             "y": 874.1999999999999,
-            "width": 304.3,
+            "width": 268.5,
             "height": 105.4
           },
-          "error": 1.2065090395433133,
+          "error": 1.1382724025908224,
           "inViewport": true,
           "hittable": true
         },
         {
           "label": "Our History",
           "center": {
-            "x": 1202.796875,
+            "x": 1145.984375,
             "y": 873.34375
           },
           "size": {
-            "width": 339.984375,
+            "width": 299.984375,
             "height": 103.6875
           },
           "expected": {
-            "x": 1202.8,
+            "x": 1146,
             "y": 873.35,
-            "width": 340,
+            "width": 300,
             "height": 103.7
           },
-          "error": 0.006987712429686843,
+          "error": 0.01682864002230377,
           "inViewport": true,
           "hittable": true
         }
@@ -694,8 +763,8 @@
     ],
     "mid": [
       "1+",
-      "1104+",
-      "17",
+      "1209+",
+      "18",
       "1"
     ],
     "end": [
@@ -712,8 +781,8 @@
       "hover": true,
       "escape": true,
       "popup": {
-        "left": 68.890625,
-        "right": 408.890625,
+        "left": 125.484375,
+        "right": 465.484375,
         "top": 592.8828125,
         "bottom": 799.4921875,
         "visibility": "visible"
@@ -736,8 +805,8 @@
       "hover": true,
       "escape": true,
       "popup": {
-        "left": 1032.7890625,
-        "right": 1372.7890625,
+        "left": 975.9765625,
+        "right": 1315.9765625,
         "top": 613.28125,
         "bottom": 799.5,
         "visibility": "visible"
