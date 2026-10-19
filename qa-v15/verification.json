@@ -484,7 +484,7 @@
       ]
     },
     {
-      "time": 6.927201,
+      "time": 6.927624,
       "progress": "0.641",
       "fit": "cover",
       "pads": [
@@ -694,8 +694,8 @@
     ],
     "mid": [
       "1+",
-      "731+",
-      "11",
+      "1104+",
+      "17",
       "1"
     ],
     "end": [
@@ -753,7 +753,9 @@
     ],
     "reveal": "true",
     "film": "none",
-    "poster": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-blueprint-v15-poster.jpg&w=3840&q=75"
+    "poster": "/media/cinematic/campus-blueprint-v15-poster.jpg",
+    "posterWidth": 1920,
+    "posterOpacity": "1"
   },
   "errors": [],
   "mobileTouch": true,

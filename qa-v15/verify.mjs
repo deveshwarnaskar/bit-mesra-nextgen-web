@@ -110,8 +110,9 @@ try{
   report.responsive.push({width,height,...measure});
  }
  await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});await viewport(1440,1000);await load();
- const reduced=await evaluate(()=>({count:[...document.querySelectorAll('.v9-stats strong')].map(e=>e.textContent),reveal:document.querySelector('.v15-cinema').dataset.reveal,film:getComputedStyle(document.querySelector('video')).display,poster:document.querySelector('.v11-reduced-campus').getAttribute('src')}));
- assert.deepEqual(reduced.count,['71+','50000+','780','79']);assert.equal(reduced.reveal,'true');assert.equal(reduced.film,'none');report.reducedMotion=reduced;
+ await until(()=>document.querySelector('.v11-reduced-campus').complete&&document.querySelector('.v11-reduced-campus').naturalWidth>0,'reduced-motion photograph');
+ const reduced=await evaluate(()=>({count:[...document.querySelectorAll('.v9-stats strong')].map(e=>e.textContent),reveal:document.querySelector('.v15-cinema').dataset.reveal,film:getComputedStyle(document.querySelector('video')).display,poster:document.querySelector('.v11-reduced-campus').getAttribute('src'),posterWidth:document.querySelector('.v11-reduced-campus').naturalWidth,posterOpacity:getComputedStyle(document.querySelector('.v9-opening-photo')).opacity}));
+ assert.deepEqual(reduced.count,['71+','50000+','780','79']);assert.equal(reduced.reveal,'true');assert.equal(reduced.film,'none');assert.equal(reduced.posterOpacity,'1');assert(reduced.posterWidth>0);report.reducedMotion=reduced;
  await screenshot('reduced-motion-desktop');
  assert.equal(errors.length,0,errors.join('\n'));report.pass=true;
  fs.writeFileSync(path.join(dir,'verification.json'),JSON.stringify(report,null,2));console.log(JSON.stringify({pass:true,widths:report.responsive.map(r=>r.width),maxPadCenterError:Math.max(...[...report.responsive,...report.seekSamples].flatMap(s=>s.pads.map(p=>p.error))),counts:report.counts,interactions:report.interactions.length,reducedMotion:report.reducedMotion,errors}));
