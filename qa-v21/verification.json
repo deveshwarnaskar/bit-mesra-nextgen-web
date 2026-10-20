@@ -1,0 +1,110 @@
+{
+  "layouts": [
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "0",
+      "label": "Announcement",
+      "box": {
+        "x": 36,
+        "y": 652.75,
+        "width": 131.765625,
+        "height": 37.5,
+        "top": 652.75,
+        "right": 167.765625,
+        "bottom": 690.25,
+        "left": 36
+      },
+      "background": "rgb(193, 18, 31)",
+      "color": "rgb(255, 255, 255)",
+      "border": "1px",
+      "radius": "6px",
+      "weight": "800",
+      "barBackground": "rgba(0, 0, 0, 0)",
+      "gap": 40,
+      "labelFits": true,
+      "headlineGap": 18,
+      "overflow": false
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "2",
+      "label": "Announcement",
+      "box": {
+        "x": 36,
+        "y": 652.75,
+        "width": 131.765625,
+        "height": 37.5,
+        "top": 652.75,
+        "right": 167.765625,
+        "bottom": 690.25,
+        "left": 36
+      },
+      "background": "rgb(193, 18, 31)",
+      "color": "rgb(255, 255, 255)",
+      "border": "1px",
+      "radius": "6px",
+      "weight": "800",
+      "barBackground": "rgba(0, 0, 0, 0)",
+      "gap": 40,
+      "labelFits": true,
+      "headlineGap": 18,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "0",
+      "label": "Announcement",
+      "box": {
+        "x": 12,
+        "y": 711,
+        "width": 96.28125,
+        "height": 31,
+        "top": 711,
+        "right": 108.28125,
+        "bottom": 742,
+        "left": 12
+      },
+      "background": "rgb(193, 18, 31)",
+      "color": "rgb(255, 255, 255)",
+      "border": "1px",
+      "radius": "6px",
+      "weight": "800",
+      "barBackground": "rgba(0, 0, 0, 0)",
+      "gap": 40,
+      "labelFits": true,
+      "headlineGap": 8,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "2",
+      "label": "Announcement",
+      "box": {
+        "x": 12,
+        "y": 711,
+        "width": 96.28125,
+        "height": 31,
+        "top": 711,
+        "right": 108.28125,
+        "bottom": 742,
+        "left": 12
+      },
+      "background": "rgb(193, 18, 31)",
+      "color": "rgb(255, 255, 255)",
+      "border": "1px",
+      "radius": "6px",
+      "weight": "800",
+      "barBackground": "rgba(0, 0, 0, 0)",
+      "gap": 40,
+      "labelFits": true,
+      "headlineGap": 8,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "pass": true
+}
