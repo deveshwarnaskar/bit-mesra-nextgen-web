@@ -1,0 +1,265 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "scrollRange": 584,
+      "stage": {
+        "width": 1366,
+        "height": 650
+      },
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1152
+        },
+        {
+          "id": "welcome",
+          "height": 384
+        },
+        {
+          "id": "admissions",
+          "height": 368
+        },
+        {
+          "id": "programmes",
+          "height": 310
+        },
+        {
+          "id": "research",
+          "height": 458
+        },
+        {
+          "id": "campuses",
+          "height": 319
+        },
+        {
+          "id": "events",
+          "height": 451
+        },
+        {
+          "id": "happenings",
+          "height": 471
+        }
+      ],
+      "source": "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4",
+      "timeAt512": 9.943987,
+      "priorTimeAt512": 8.964233,
+      "pads": {
+        "time": 9.995,
+        "progress": "0.920",
+        "fit": "fill",
+        "pads": [
+          {
+            "label": "Our Vision",
+            "center": {
+              "x": 280.3125,
+              "y": 607.921875
+            },
+            "size": {
+              "width": 281.734375,
+              "height": 74.625
+            },
+            "expected": {
+              "x": 279.603125,
+              "y": 607.9259259259259,
+              "width": 283.16041666666666,
+              "height": 74.62962962962963
+            },
+            "error": 0.7093865664261546,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our Mission",
+            "center": {
+              "x": 683,
+              "y": 607.3125
+            },
+            "size": {
+              "width": 256.125,
+              "height": 73.421875
+            },
+            "expected": {
+              "x": 683.7114583333333,
+              "y": 607.9259259259259,
+              "width": 254.70208333333335,
+              "height": 74.62962962962963
+            },
+            "error": 0.9393957242118153,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our History",
+            "center": {
+              "x": 1087.09375,
+              "y": 607.3125
+            },
+            "size": {
+              "width": 284.578125,
+              "height": 73.421875
+            },
+            "expected": {
+              "x": 1087.8197916666668,
+              "y": 607.9259259259259,
+              "width": 286.00625,
+              "height": 74.62962962962963
+            },
+            "error": 0.950488226299671,
+            "inViewport": true,
+            "hittable": true
+          }
+        ]
+      },
+      "cardFit": [
+        {
+          "overflow": -24,
+          "textOverflow": false
+        },
+        {
+          "overflow": -24,
+          "textOverflow": false
+        },
+        {
+          "overflow": -24,
+          "textOverflow": false
+        },
+        {
+          "overflow": -24,
+          "textOverflow": false
+        }
+      ]
+    },
+    {
+      "scrollRange": 584,
+      "stage": {
+        "width": 390,
+        "height": 772
+      },
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1356
+        },
+        {
+          "id": "welcome",
+          "height": 537
+        },
+        {
+          "id": "admissions",
+          "height": 665
+        },
+        {
+          "id": "programmes",
+          "height": 511
+        },
+        {
+          "id": "research",
+          "height": 662
+        },
+        {
+          "id": "campuses",
+          "height": 442
+        },
+        {
+          "id": "events",
+          "height": 533
+        },
+        {
+          "id": "happenings",
+          "height": 553
+        }
+      ],
+      "source": "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4",
+      "timeAt512": 9.952867,
+      "priorTimeAt512": 8.964233,
+      "pads": {
+        "time": 9.995,
+        "progress": "0.920",
+        "fit": "contain",
+        "pads": [
+          {
+            "label": "Our Vision",
+            "center": {
+              "x": 80.015625,
+              "y": 537.625
+            },
+            "size": {
+              "width": 80.4375,
+              "height": 25.1875
+            },
+            "expected": {
+              "x": 79.828125,
+              "y": 537.625,
+              "width": 80.84375,
+              "height": 25.1875
+            },
+            "error": 0.1875,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our Mission",
+            "center": {
+              "x": 195,
+              "y": 537.40625
+            },
+            "size": {
+              "width": 73.125,
+              "height": 24.78125
+            },
+            "expected": {
+              "x": 195.203125,
+              "y": 537.625,
+              "width": 72.71875,
+              "height": 25.1875
+            },
+            "error": 0.29851520585223124,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our History",
+            "center": {
+              "x": 310.359375,
+              "y": 537.40625
+            },
+            "size": {
+              "width": 81.234375,
+              "height": 24.78125
+            },
+            "expected": {
+              "x": 310.578125,
+              "y": 537.625,
+              "width": 81.65625,
+              "height": 25.1875
+            },
+            "error": 0.30935921676911454,
+            "inViewport": true,
+            "hittable": true
+          }
+        ]
+      },
+      "cardFit": [
+        {
+          "overflow": -19.40625,
+          "textOverflow": false
+        },
+        {
+          "overflow": -19.40625,
+          "textOverflow": false
+        },
+        {
+          "overflow": -19.40625,
+          "textOverflow": false
+        },
+        {
+          "overflow": -19.40625,
+          "textOverflow": false
+        }
+      ]
+    }
+  ],
+  "reducedMotion": true,
+  "pass": true
+}

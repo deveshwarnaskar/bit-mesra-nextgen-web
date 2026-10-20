@@ -143,3 +143,19 @@
  .v9-happenings .v9-tabs{margin-top:12px}
  .v9-tabs button{padding:8px 16px}
 }
+
+/* V28: one small wheel-step less travel, with the full original film canvas. */
+@media(prefers-reduced-motion:no-preference){
+ .v9-cinema{height:calc(100svh - 82px + 584px)}
+}
+.v9-events{padding-block:clamp(16px,2.2svh,24px)}
+.v9-events .v9-section-top{margin-bottom:10px}
+.v9-events .v14-gallery-track{padding-bottom:10px}
+.v9-events .v14-gallery-depth>.v9-event{min-height:280px}
+@media(max-width:760px){
+ .v9-events{padding-block:20px}
+ .v9-events .v14-gallery-depth>.v9-event{min-height:302px}
+}
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){
+ .v9-cinema{height:calc(100svh - 72px + 584px)}
+}

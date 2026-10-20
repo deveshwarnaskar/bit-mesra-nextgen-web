@@ -1,0 +1,90 @@
+{
+  "1366x650": {
+    "height": 4671,
+    "filmHeight": 1208,
+    "scrollRange": 640,
+    "stage": {
+      "width": 1366,
+      "height": 650
+    },
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1208
+      },
+      {
+        "id": "welcome",
+        "height": 384
+      },
+      {
+        "id": "admissions",
+        "height": 368
+      },
+      {
+        "id": "programmes",
+        "height": 310
+      },
+      {
+        "id": "research",
+        "height": 458
+      },
+      {
+        "id": "campuses",
+        "height": 319
+      },
+      {
+        "id": "events",
+        "height": 471
+      },
+      {
+        "id": "happenings",
+        "height": 471
+      }
+    ],
+    "timeAt512": 8.964233
+  },
+  "390x844": {
+    "height": 6195,
+    "filmHeight": 1412,
+    "scrollRange": 640,
+    "stage": {
+      "width": 390,
+      "height": 772
+    },
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1412
+      },
+      {
+        "id": "welcome",
+        "height": 537
+      },
+      {
+        "id": "admissions",
+        "height": 665
+      },
+      {
+        "id": "programmes",
+        "height": 511
+      },
+      {
+        "id": "research",
+        "height": 662
+      },
+      {
+        "id": "campuses",
+        "height": 442
+      },
+      {
+        "id": "events",
+        "height": 549
+      },
+      {
+        "id": "happenings",
+        "height": 553
+      }
+    ],
+    "timeAt512": 8.964233
+  }
+}
