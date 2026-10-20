@@ -1,0 +1,21 @@
+{
+  "source": "Robot_waving_with_friendly_gesture_20261020183409.mp4",
+  "source_sha256": "0ded12c1fd05ba1136cd526995e56d4e5817a6db9bea5cc09e1549af6f1b5b08",
+  "source_dimensions": [
+    1920,
+    1080
+  ],
+  "source_fps": 24,
+  "source_seconds": 10,
+  "animation_dimensions": [
+    176,
+    176
+  ],
+  "animation_frames": 120,
+  "animation_seconds": 10,
+  "animation_bytes": 874372,
+  "animation_sha256": "d20b5b8a1ae521c88c7bb402984b1206aca502b7d0988b21f64b1655a743fa81",
+  "poster_sha256": "aeef86336bac7611355ca6b2846e5e8d43e4a40b13fd65776328f30a11dc241a",
+  "transparent_corners_all_frames": true,
+  "preserve_aspect_ratio": true
+}

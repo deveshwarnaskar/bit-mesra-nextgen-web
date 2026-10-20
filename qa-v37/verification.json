@@ -1,0 +1,315 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1366,
+      "height": 650,
+      "alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "docks": [
+        {
+          "corner": "bottom-left",
+          "robot": {
+            "x": 16,
+            "y": 502,
+            "width": 76,
+            "height": 76,
+            "right": 92,
+            "bottom": 578
+          },
+          "panel": {
+            "x": 16,
+            "y": 136,
+            "width": 352,
+            "height": 358,
+            "right": 368,
+            "bottom": 494
+          },
+          "headerBottom": 112,
+          "overflow": 0
+        },
+        {
+          "corner": "top-left",
+          "robot": {
+            "x": 16,
+            "y": 186,
+            "width": 76,
+            "height": 76,
+            "right": 92,
+            "bottom": 262
+          },
+          "panel": {
+            "x": 16,
+            "y": 270,
+            "width": 352,
+            "height": 296,
+            "right": 368,
+            "bottom": 566
+          },
+          "headerBottom": 112,
+          "overflow": 0
+        },
+        {
+          "corner": "top-right",
+          "robot": {
+            "x": 1274,
+            "y": 186,
+            "width": 76,
+            "height": 76,
+            "right": 1350,
+            "bottom": 262
+          },
+          "panel": {
+            "x": 998,
+            "y": 270,
+            "width": 352,
+            "height": 296,
+            "right": 1350,
+            "bottom": 566
+          },
+          "headerBottom": 112,
+          "overflow": 0
+        },
+        {
+          "corner": "bottom-right",
+          "robot": {
+            "x": 1274,
+            "y": 502,
+            "width": 76,
+            "height": 76,
+            "right": 1350,
+            "bottom": 578
+          },
+          "panel": {
+            "x": 998,
+            "y": 136,
+            "width": 352,
+            "height": 358,
+            "right": 1350,
+            "bottom": 494
+          },
+          "headerBottom": 112,
+          "overflow": 0
+        }
+      ],
+      "drags": [
+        {
+          "corner": "top-left",
+          "robot": {
+            "x": 16,
+            "y": 186,
+            "width": 76,
+            "height": 76,
+            "right": 92,
+            "bottom": 262
+          },
+          "panel": null,
+          "headerBottom": 112,
+          "overflow": 0
+        },
+        {
+          "corner": "top-right",
+          "robot": {
+            "x": 1274,
+            "y": 186,
+            "width": 76,
+            "height": 76,
+            "right": 1350,
+            "bottom": 262
+          },
+          "panel": null,
+          "headerBottom": 112,
+          "overflow": 0
+        },
+        {
+          "corner": "bottom-left",
+          "robot": {
+            "x": 16,
+            "y": 502,
+            "width": 76,
+            "height": 76,
+            "right": 92,
+            "bottom": 578
+          },
+          "panel": null,
+          "headerBottom": 112,
+          "overflow": 0
+        },
+        {
+          "corner": "bottom-right",
+          "robot": {
+            "x": 1274,
+            "y": 502,
+            "width": 76,
+            "height": 76,
+            "right": 1350,
+            "bottom": 578
+          },
+          "panel": null,
+          "headerBottom": 112,
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "docks": [
+        {
+          "corner": "bottom-left",
+          "robot": {
+            "x": 16,
+            "y": 704,
+            "width": 68,
+            "height": 68,
+            "right": 84,
+            "bottom": 772
+          },
+          "panel": {
+            "x": 16,
+            "y": 266,
+            "width": 352,
+            "height": 430,
+            "right": 368,
+            "bottom": 696
+          },
+          "headerBottom": 72,
+          "overflow": 0
+        },
+        {
+          "corner": "top-left",
+          "robot": {
+            "x": 16,
+            "y": 136,
+            "width": 68,
+            "height": 68,
+            "right": 84,
+            "bottom": 204
+          },
+          "panel": {
+            "x": 16,
+            "y": 212,
+            "width": 352,
+            "height": 430,
+            "right": 368,
+            "bottom": 642
+          },
+          "headerBottom": 72,
+          "overflow": 0
+        },
+        {
+          "corner": "top-right",
+          "robot": {
+            "x": 306,
+            "y": 136,
+            "width": 68,
+            "height": 68,
+            "right": 374,
+            "bottom": 204
+          },
+          "panel": {
+            "x": 22,
+            "y": 212,
+            "width": 352,
+            "height": 430,
+            "right": 374,
+            "bottom": 642
+          },
+          "headerBottom": 72,
+          "overflow": 0
+        },
+        {
+          "corner": "bottom-right",
+          "robot": {
+            "x": 306,
+            "y": 704,
+            "width": 68,
+            "height": 68,
+            "right": 374,
+            "bottom": 772
+          },
+          "panel": {
+            "x": 22,
+            "y": 266,
+            "width": 352,
+            "height": 430,
+            "right": 374,
+            "bottom": 696
+          },
+          "headerBottom": 72,
+          "overflow": 0
+        }
+      ],
+      "drags": [
+        {
+          "corner": "top-left",
+          "robot": {
+            "x": 16,
+            "y": 136,
+            "width": 68,
+            "height": 68,
+            "right": 84,
+            "bottom": 204
+          },
+          "panel": null,
+          "headerBottom": 72,
+          "overflow": 0
+        },
+        {
+          "corner": "top-right",
+          "robot": {
+            "x": 306,
+            "y": 136,
+            "width": 68,
+            "height": 68,
+            "right": 374,
+            "bottom": 204
+          },
+          "panel": null,
+          "headerBottom": 72,
+          "overflow": 0
+        },
+        {
+          "corner": "bottom-left",
+          "robot": {
+            "x": 16,
+            "y": 704,
+            "width": 68,
+            "height": 68,
+            "right": 84,
+            "bottom": 772
+          },
+          "panel": null,
+          "headerBottom": 72,
+          "overflow": 0
+        },
+        {
+          "corner": "bottom-right",
+          "robot": {
+            "x": 306,
+            "y": 704,
+            "width": 68,
+            "height": 68,
+            "right": 374,
+            "bottom": 772
+          },
+          "panel": null,
+          "headerBottom": 72,
+          "overflow": 0
+        }
+      ]
+    }
+  ],
+  "reducedSource": "http://127.0.0.1:3500/media/chatbot/bit-robot-poster.png",
+  "pass": true
+}

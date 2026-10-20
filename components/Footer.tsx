@@ -26,7 +26,7 @@ const campuses = [
   ["Mesra","/content/groups-1"], ["Patna","/content/groups-2"], ["Jaipur","/content/groups-3"], ["Deoghar","/content/groups-4"], ["Noida","/content/groups-5"], ["Kolkata","/content/groups-14"]
 ] as const;
 
-export function Footer(){return <footer className="site-footer nx-footer">
+export function Footer(){return <footer id="bit-guide-footer" className="site-footer nx-footer">
   <div className="footer-glow"></div>
   <div className="shell nx-footer-lead">
     <div><span>Birla Institute of Technology</span><h2>Mesra is a place.<br/>BIT is a network.</h2></div>

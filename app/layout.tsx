@@ -16,8 +16,10 @@ import "./compact-scale-v27.css";
 import "./campus-backdrop-v29.css";
 import "./blue-sections-aura-v30.css";
 import "./open-happenings-v36.css";
+import "./bit-guide.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { BitGuide } from "@/components/BitGuide";
 
 export const metadata: Metadata = {
   title: { default: "BIT Mesra — Next-generation public website concept", template: "%s | BIT Mesra" },
@@ -25,5 +27,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({children}:{children:React.ReactNode}){
-  return <html lang="en"><body className="v9-body"><Header/><main id="main">{children}</main><Footer/></body></html>;
+  return <html lang="en"><body className="v9-body"><Header/><main id="main">{children}</main><Footer/><BitGuide/></body></html>;
 }
