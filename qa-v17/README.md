@@ -1,0 +1,7 @@
+# Hero controls and Mission symbol verification
+
+The opening title has no trailing period; Mesra is about 6% larger. Event masks end before the people’s faces, and the common lower gradient is lighter. The existing six prototype notices appear in a compact rotating strip. Slideshow previous/next edge regions are transparent, reveal arrows on hover or keyboard focus, wrap in both directions, and support arrow keys.
+
+Mission uses only a white target SVG. The old bulb strokes are locally restored in a separate video variant within x906–1018, y786–905 from 7.375 seconds onward. The original v15 video is retained. clean-mission.mjs reproduces the edit using the already installed Windows ffmpeg; architecture, camera motion, Vision and History remain as supplied. The replacement glyph grows with the icon formation rather than appearing at full size early.
+
+All verification uses a separate headless Chrome profile and native Node/PowerShell. No desktop keyboard, mouse, clipboard or active browser session is used. verify.mjs covers six notice headlines and destinations; hidden/hover/keyboard arrows; next, previous and wrap; mobile and desktop layouts at 320, 390, 1100, 1440 and 1920 pixels; no notice/Apply overlap; reduced motion; formation frames and final pad alignment. Maximum measured pad-center error: 1.674 CSS pixels. No browser exceptions. ESLint, TypeScript and production build pass; see checks.json and verification.json.

@@ -1,0 +1,462 @@
+{
+  "hero": [
+    {
+      "title": "BIT\nMesra",
+      "mesra": "180px",
+      "shade": "linear-gradient(90deg, rgb(0, 48, 73) 0%, rgb(0, 48, 73) 33.5%, rgba(0, 48, 73, 0.85) 34.5%, rgba(0, 48, 73, 0) 36.5%)"
+    }
+  ],
+  "controls": [
+    {
+      "slide": "0",
+      "left": "0",
+      "right": "0",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Students Induction Programme MO-2026",
+      "date": "15.09.2026",
+      "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+      "rect": {
+        "x": 1010,
+        "y": 1002.5,
+        "width": 670,
+        "height": 49.5,
+        "top": 1002.5,
+        "right": 1680,
+        "bottom": 1052,
+        "left": 1010
+      }
+    },
+    {
+      "title": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "date": "15.10.2026",
+      "href": "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+      "rect": {
+        "x": 1010,
+        "y": 984.5,
+        "width": 670,
+        "height": 67.5,
+        "top": 984.5,
+        "right": 1680,
+        "bottom": 1052,
+        "left": 1010
+      }
+    },
+    {
+      "title": "Admission Closure Notice AY MO-2024",
+      "date": "14.07.2023",
+      "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+      "rect": {
+        "x": 1010,
+        "y": 1002.5,
+        "width": 670,
+        "height": 49.5,
+        "top": 1002.5,
+        "right": 1680,
+        "bottom": 1052,
+        "left": 1010
+      }
+    },
+    {
+      "title": "List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates",
+      "date": "30.07.2026",
+      "href": "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+      "rect": {
+        "x": 1010,
+        "y": 984.5,
+        "width": 670,
+        "height": 67.5,
+        "top": 984.5,
+        "right": 1680,
+        "bottom": 1052,
+        "left": 1010
+      }
+    },
+    {
+      "title": "Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF",
+      "date": "13.08.2026",
+      "href": "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+      "rect": {
+        "x": 1010,
+        "y": 984.5,
+        "width": 670,
+        "height": 67.5,
+        "top": 984.5,
+        "right": 1680,
+        "bottom": 1052,
+        "left": 1010
+      }
+    },
+    {
+      "title": "Admission Closure Notice AY MO-2022",
+      "date": "12.12.2022",
+      "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+      "rect": {
+        "x": 1010,
+        "y": 1002.5,
+        "width": 670,
+        "height": 49.5,
+        "top": 1002.5,
+        "right": 1680,
+        "bottom": 1052,
+        "left": 1010
+      }
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "title": {
+        "x": 56,
+        "y": 495.671875,
+        "width": 478.078125,
+        "height": 240.328125,
+        "top": 495.671875,
+        "right": 534.078125,
+        "bottom": 736,
+        "left": 56
+      },
+      "notices": {
+        "x": 714,
+        "y": 822.5,
+        "width": 670,
+        "height": 49.5,
+        "top": 822.5,
+        "right": 1384,
+        "bottom": 872,
+        "left": 714
+      },
+      "caption": {
+        "x": 56,
+        "y": 180,
+        "width": 317.03125,
+        "height": 23.4375,
+        "top": 180,
+        "right": 373.03125,
+        "bottom": 203.4375,
+        "left": 56
+      }
+    },
+    {
+      "width": 1100,
+      "overflow": false,
+      "title": {
+        "x": 36,
+        "y": 550.84375,
+        "width": 400.90625,
+        "height": 185.15625,
+        "top": 550.84375,
+        "right": 436.90625,
+        "bottom": 736,
+        "left": 36
+      },
+      "notices": {
+        "x": 404,
+        "y": 822.5,
+        "width": 660,
+        "height": 49.5,
+        "top": 822.5,
+        "right": 1064,
+        "bottom": 872,
+        "left": 404
+      },
+      "caption": {
+        "x": 36,
+        "y": 180,
+        "width": 295.015625,
+        "height": 21.6875,
+        "top": 180,
+        "right": 331.015625,
+        "bottom": 201.6875,
+        "left": 36
+      }
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "title": {
+        "x": 18,
+        "y": 421.078125,
+        "width": 354,
+        "height": 205.984375,
+        "top": 421.078125,
+        "right": 372,
+        "bottom": 627.0625,
+        "left": 18
+      },
+      "notices": {
+        "x": 24,
+        "y": 753,
+        "width": 342,
+        "height": 43,
+        "top": 753,
+        "right": 366,
+        "bottom": 796,
+        "left": 24
+      },
+      "caption": {
+        "x": 24,
+        "y": 342.40625,
+        "width": 265,
+        "height": 41.59375,
+        "top": 342.40625,
+        "right": 289,
+        "bottom": 384,
+        "left": 24
+      }
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "title": {
+        "x": 18,
+        "y": 349.078125,
+        "width": 284,
+        "height": 205.984375,
+        "top": 349.078125,
+        "right": 302,
+        "bottom": 555.0625,
+        "left": 18
+      },
+      "notices": {
+        "x": 24,
+        "y": 680,
+        "width": 272,
+        "height": 44,
+        "top": 680,
+        "right": 296,
+        "bottom": 724,
+        "left": 24
+      },
+      "caption": {
+        "x": 24,
+        "y": 270.40625,
+        "width": 265,
+        "height": 41.59375,
+        "top": 270.40625,
+        "right": 289,
+        "bottom": 312,
+        "left": 24
+      }
+    }
+  ],
+  "pads": [
+    {
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "fill",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 393.984375,
+            "y": 943.234375
+          },
+          "size": {
+            "width": 396,
+            "height": 114.578125
+          },
+          "expected": {
+            "x": 393,
+            "y": 943.237037037037,
+            "width": 398,
+            "height": 114.58518518518518
+          },
+          "error": 0.9843785994556089,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 960,
+            "y": 942.3125
+          },
+          "size": {
+            "width": 360,
+            "height": 112.734375
+          },
+          "expected": {
+            "x": 961,
+            "y": 943.237037037037,
+            "width": 358,
+            "height": 114.58518518518518
+          },
+          "error": 1.3618989437007256,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 1527.984375,
+            "y": 942.3125
+          },
+          "size": {
+            "width": 399.984375,
+            "height": 112.734375
+          },
+          "expected": {
+            "x": 1529,
+            "y": 943.237037037037,
+            "width": 402,
+            "height": 114.58518518518518
+          },
+          "error": 1.3734128561645809,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 80.015625,
+            "y": 537.625
+          },
+          "size": {
+            "width": 80.4375,
+            "height": 25.1875
+          },
+          "expected": {
+            "x": 79.828125,
+            "y": 537.625,
+            "width": 80.84375,
+            "height": 25.1875
+          },
+          "error": 0.1875,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 195,
+            "y": 537.40625
+          },
+          "size": {
+            "width": 73.125,
+            "height": 24.78125
+          },
+          "expected": {
+            "x": 195.203125,
+            "y": 537.625,
+            "width": 72.71875,
+            "height": 25.1875
+          },
+          "error": 0.29851520585223124,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 310.359375,
+            "y": 537.40625
+          },
+          "size": {
+            "width": 81.234375,
+            "height": 24.78125
+          },
+          "expected": {
+            "x": 310.578125,
+            "y": 537.625,
+            "width": 81.65625,
+            "height": 25.1875
+          },
+          "error": 0.30935921676911454,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "time": 9.995,
+      "progress": "0.900",
+      "fit": "contain",
+      "pads": [
+        {
+          "label": "Our Vision",
+          "center": {
+            "x": 65.65625,
+            "y": 489
+          },
+          "size": {
+            "width": 66,
+            "height": 24
+          },
+          "expected": {
+            "x": 65.5,
+            "y": 487.3333333333333,
+            "width": 66.33333333333334,
+            "height": 20.666666666666668
+          },
+          "error": 1.6739748624987896,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our Mission",
+          "center": {
+            "x": 160,
+            "y": 488.9921875
+          },
+          "size": {
+            "width": 60,
+            "height": 24
+          },
+          "expected": {
+            "x": 160.16666666666666,
+            "y": 487.3333333333333,
+            "width": 59.66666666666667,
+            "height": 20.666666666666668
+          },
+          "error": 1.6672057233722535,
+          "inViewport": true,
+          "hittable": true
+        },
+        {
+          "label": "Our History",
+          "center": {
+            "x": 254.65625,
+            "y": 488.9921875
+          },
+          "size": {
+            "width": 66.65625,
+            "height": 24
+          },
+          "expected": {
+            "x": 254.83333333333334,
+            "y": 487.3333333333333,
+            "width": 67,
+            "height": 20.666666666666668
+          },
+          "error": 1.6682792491701959,
+          "inViewport": true,
+          "hittable": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "icon": {
+    "count": 1,
+    "background": "none",
+    "color": "rgb(255, 255, 255)",
+    "border": "0px",
+    "shadow": "none",
+    "opacity": "1",
+    "source": "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v17.mp4",
+    "notices": "hidden"
+  },
+  "pass": true
+}

@@ -78,7 +78,7 @@ export function CampusCinema() {
       element.style.setProperty("--dock", String(media.matches ? 1 : clamp((time - 5.7) / 0.3)));
       element.dataset.reveal = String(visible);
       element.dataset.filmTime = time.toFixed(3);
-      element.style.setProperty("--mission-symbol", String(clamp((time - 7.15) / 0.2)));
+      element.style.setProperty("--mission-symbol", String(clamp((time - 7.4) / 0.6)));
       buttons.forEach(button => { button.tabIndex = visible ? 0 : -1; });
       if (scene) scene.inert = !visible;
     };
@@ -139,13 +139,13 @@ export function CampusCinema() {
 
   return <section className="v9-cinema v15-cinema v16-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
     <div className="v9-cinema-stage">
-      <OpeningSlideshow />
-      <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v15-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
-        <source src="/media/cinematic/campus-blueprint-v15.mp4" type="video/mp4" />
+      <OpeningSlideshow notices={source.notices} />
+      <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v17-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
+        <source src="/media/cinematic/campus-blueprint-v17.mp4" type="video/mp4" />
       </video>
       <div className="v9-hero-shade" />
       <div className="v9-opening v9-shell">
-        <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1 aria-label="BIT Mesra"><span className="v16-hero-bit">BIT</span><span className="v16-hero-mesra">Mesra<span className="v16-hero-period">.</span></span></h1>
+        <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1 aria-label="BIT Mesra"><span className="v16-hero-bit">BIT</span><span className="v16-hero-mesra">Mesra</span></h1>
         <div className="v9-opening-bottom"><span>RANCHI, JHARKHAND <i /> EST. 1955</span><Link href="/admissions" className="v9-cta">Apply Now <span><ArrowUpRight /></span></Link></div>
       </div>
       <div className="v9-film-caption"><span>Birla Institute of Technology, Mesra</span><span>1955 — 2026</span></div>

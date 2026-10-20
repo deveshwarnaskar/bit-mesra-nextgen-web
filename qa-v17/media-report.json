@@ -1,0 +1,15 @@
+{
+  "frames": 240,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "changedRegion": {
+    "x": 906,
+    "y": 786,
+    "width": 113,
+    "height": 120
+  },
+  "firstChangedTime": 7.375,
+  "original": "public/media/cinematic/campus-blueprint-v15.mp4",
+  "output": "public/media/cinematic/campus-blueprint-v17.mp4"
+}
