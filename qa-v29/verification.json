@@ -1,0 +1,88 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1366,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1152
+        },
+        {
+          "id": "welcome",
+          "height": 384
+        },
+        {
+          "id": "admissions",
+          "height": 368
+        },
+        {
+          "id": "programmes",
+          "height": 310
+        },
+        {
+          "id": "research",
+          "height": 458
+        },
+        {
+          "id": "campuses",
+          "height": 319
+        },
+        {
+          "id": "events",
+          "height": 451
+        },
+        {
+          "id": "happenings",
+          "height": 471
+        }
+      ],
+      "background": "linear-gradient(90deg, rgba(0, 35, 57, 0.74), rgba(0, 35, 57, 0.66) 55%, rgba(0, 35, 57, 0.64)), url(\"http://127.0.0.1:3500/media/campus-backdrop-v29.png\")",
+      "attachment": "fixed, fixed",
+      "contentMovement": 70
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1356
+        },
+        {
+          "id": "welcome",
+          "height": 537
+        },
+        {
+          "id": "admissions",
+          "height": 665
+        },
+        {
+          "id": "programmes",
+          "height": 511
+        },
+        {
+          "id": "research",
+          "height": 662
+        },
+        {
+          "id": "campuses",
+          "height": 442
+        },
+        {
+          "id": "events",
+          "height": 533
+        },
+        {
+          "id": "happenings",
+          "height": 553
+        }
+      ],
+      "background": "linear-gradient(90deg, rgba(0, 35, 57, 0.74), rgba(0, 35, 57, 0.66) 55%, rgba(0, 35, 57, 0.64)), url(\"http://127.0.0.1:3500/media/campus-backdrop-v29.png\")",
+      "attachment": "fixed, fixed",
+      "contentMovement": 40
+    }
+  ],
+  "pass": true
+}

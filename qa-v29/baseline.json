@@ -1,0 +1,78 @@
+{
+  "1366x650": {
+    "height": 4595,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1152
+      },
+      {
+        "id": "welcome",
+        "height": 384
+      },
+      {
+        "id": "admissions",
+        "height": 368
+      },
+      {
+        "id": "programmes",
+        "height": 310
+      },
+      {
+        "id": "research",
+        "height": 458
+      },
+      {
+        "id": "campuses",
+        "height": 319
+      },
+      {
+        "id": "events",
+        "height": 451
+      },
+      {
+        "id": "happenings",
+        "height": 471
+      }
+    ],
+    "selected": "BIT MESRA "
+  },
+  "390x844": {
+    "height": 6123,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1356
+      },
+      {
+        "id": "welcome",
+        "height": 537
+      },
+      {
+        "id": "admissions",
+        "height": 665
+      },
+      {
+        "id": "programmes",
+        "height": 511
+      },
+      {
+        "id": "research",
+        "height": 662
+      },
+      {
+        "id": "campuses",
+        "height": 442
+      },
+      {
+        "id": "events",
+        "height": 533
+      },
+      {
+        "id": "happenings",
+        "height": 553
+      }
+    ],
+    "selected": "BIT MESRA "
+  }
+}

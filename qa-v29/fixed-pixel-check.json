@@ -1,0 +1,14 @@
+[
+    {
+        "changed":  69,
+        "samples":  225,
+        "width":  1366,
+        "maximumChannelDifference":  1
+    },
+    {
+        "changed":  3,
+        "samples":  225,
+        "width":  390,
+        "maximumChannelDifference":  1
+    }
+]

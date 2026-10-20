@@ -1,0 +1,16 @@
+/* The official reference photograph stays anchored to the viewport. */
+.v9-campuses{
+ background-color:#092d46;
+ background-image:linear-gradient(90deg,rgba(0,35,57,.74),rgba(0,35,57,.66) 55%,rgba(0,35,57,.64)),url("/media/campus-backdrop-v29.png");
+ background-position:center center;
+ background-repeat:no-repeat;
+ background-size:cover;
+ background-attachment:fixed;
+ color:#fff;
+}
+.v9-campuses .v9-campus-heading .v9-eyebrow{color:#e2eef6}
+.v9-campuses .v14-campus-stage::before{background:#00172255}
+.v9-campuses .v14-campus-postcard{box-shadow:0 16px 28px #001b2b40}
+.v9-campuses .v14-campus-postcard[data-selected="true"]:hover{box-shadow:0 25px 35px #001b2b55}
+.v9-campuses .v14-campus-selectors button[aria-pressed="true"]{color:var(--v9-blue);box-shadow:0 3px 15px #00162426}
+.v9-campuses .v14-campus-arrow{color:var(--v9-blue);box-shadow:0 3px 12px #00162426}
