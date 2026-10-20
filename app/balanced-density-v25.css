@@ -1,0 +1,147 @@
+/* Natural-size content with less vertical ceremony. No page zoom or scale. */
+.v9-welcome,.v9-admissions,.v9-programmes,.v9-research,.v9-campuses,.v9-events,.v9-happenings{padding-block:clamp(26px,4svh,38px)}
+.v9-welcome h2,.v9-section-top h2,.v9-admissions-lead h2,.v9-campus-heading h2{font-size:clamp(48px,4.4vw,66px);line-height:1.04}
+.v9-site h2>small{font-size:clamp(16px,1.4vw,20px);margin-bottom:7px;line-height:1.3}
+.v9-section-top,.v9-events .v9-section-top,.v9-happenings .v9-section-top{margin-bottom:16px;gap:40px}
+.v9-welcome-top{gap:28px}
+.v9-welcome-copy>p{line-height:1.75}
+.v24-equipped>p{line-height:1.75}
+.v24-equipped-heading{margin-bottom:9px}
+.v9-stats{margin-top:22px;padding-top:20px}
+.v9-stats strong{font-size:clamp(38px,3.6vw,54px)}
+.v9-stats>div{gap:5px}
+.v9-admissions-grid{gap:80px}
+.v9-admissions-lead .v9-eyebrow{margin-bottom:12px}
+.v9-admissions-lead>p:not(.v9-eyebrow){margin-top:17px;line-height:1.7}
+.v9-admission-actions{margin-top:20px;gap:17px}
+.v9-admission-actions .v9-cta{min-height:48px}
+.v9-admission-image{height:162px;bottom:-38px;width:198px}
+.v9-notice-panel{padding:22px 25px 18px}
+.v9-notice-title{padding-bottom:13px}
+.v9-notice-title h3{font-size:18px}
+.v9-notice-list{max-height:250px}
+.v9-notice-list>a{padding-block:13px;gap:13px}
+.v9-notice-list p{margin-top:5px}
+.v9-notice-panel>.v9-link{margin-top:15px}
+.v9-programme-grid{gap:22px}
+.v9-programme-photo{height:156px}
+.v9-programme-label{margin-top:14px;padding-bottom:14px;gap:10px}
+.v9-programme-label strong{font-size:clamp(34px,3.2vw,46px)}
+.v9-programme:last-child strong{font-size:clamp(27px,2.4vw,35px)}
+.v9-academic-trace{height:180px}
+.v9-research .v9-section-top{min-height:0;gap:44px}
+.v24-research-intro{max-width:580px;padding-top:0}
+.v24-research-intro>p{font-size:12px;line-height:1.65;margin-bottom:11px}
+.v24-research-tabs{padding:3px}
+.v24-research-tabs button{padding:8px 15px}
+.v24-research-stage,.v9-research-accordion{height:356px}
+.v24-grants-toolbar{height:36px}
+.v24-grants-rail{gap:18px;padding-block:5px 11px}
+.v24-grant-card{padding:16px 21px 14px;border-radius:15px}
+.v24-grant-card>header{gap:12px}
+.v24-grant-card>header>img{width:50px;height:50px}
+.v24-project-number{top:17px;right:16px}
+.v24-project-title{font-size:15px;min-height:63px;max-height:63px;margin-top:13px}
+.v24-project-funder{margin-top:9px;padding-block:7px}
+.v24-grant-card>footer{padding-top:10px}
+.v24-grant-card footer strong{font-size:24px}
+.v9-research-panel.is-active .v9-research-toggle{padding-bottom:148px}
+.v9-research-toggle{padding-inline:25px}
+.v9-research-toggle>span{font-size:clamp(23px,2.1vw,30px)}
+.v9-research-panel:not(.is-active) .v9-research-toggle>span{font-size:21px}
+.v9-research-details{left:25px;right:25px;bottom:22px}
+.v9-research-details p{margin-bottom:14px}
+.v9-campus-heading .v9-eyebrow{margin-bottom:16px}
+.v9-campus-heading>.v9-cta{margin-top:24px}
+.v14-campus-stage{height:280px}
+.v14-campus-postcard{height:235px;width:60%;left:21%}
+.v14-campus-navigation{margin-top:6px}
+.v14-campus-selectors button{padding-block:8px}
+.v14-gallery-controls button{width:32px;height:32px}
+.v14-gallery .v14-gallery-track{gap:20px;padding-block:8px 20px}
+.v14-gallery-depth>.v9-event,.v14-gallery-depth>.v9-story{min-height:340px;padding:8px 9px 14px;border-radius:15px}
+.v14-gallery-depth .v9-event-image,.v14-gallery-depth .v9-story-photo,.v14-gallery-depth .v9-gallery-story .v9-story-photo{height:148px;margin-bottom:12px;border-radius:10px}
+.v14-gallery-depth .v9-event h3{min-height:60px;font-size:15px;line-height:1.4}
+.v14-gallery-depth .v9-event>p{margin-top:8px}
+.v14-gallery-depth .v9-event>div:last-child{margin-top:12px;padding-top:11px}
+.v14-gallery-depth .v9-event-date{padding:7px 9px}
+.v14-gallery-depth .v9-event-date strong{font-size:27px}
+.v14-gallery-depth .v9-story>p{min-height:0;font-size:12px;line-height:1.6;margin-top:8px}
+.v14-gallery-depth .v9-story-more{margin-top:12px;padding-top:10px}
+.v14-gallery-depth .v9-gallery-story,.v14-gallery-depth .v9-vlog-story{min-height:270px}
+.v9-tabs button{padding:9px 20px}
+@media(max-width:1250px){.v9-admissions-grid{gap:55px}.v9-programme-label>span{margin-top:7px}}
+@media(min-width:761px) and (max-width:1100px){
+ .v9-campus-layout{grid-template-columns:.65fr 1.35fr;gap:24px}
+ .v9-campus-heading{display:block}
+ .v9-campus-heading h2 br{display:block}
+ .v9-campus-heading>.v9-cta{margin-top:22px}
+ .v14-campus-stage{height:260px}
+ .v14-campus-postcard{height:218px}
+ .v14-campus-selectors button{font-size:10px;padding:7px 8px}
+ .v14-campus-navigation{gap:6px}
+ .v24-research-intro{max-width:52%}
+ .v24-research-intro>p{font-size:12px}
+ .v9-stats strong{font-size:clamp(32px,4.2vw,42px)}
+}
+@media(max-width:760px){
+ .v9-welcome,.v9-admissions,.v9-programmes,.v9-research,.v9-campuses,.v9-events,.v9-happenings{padding-block:28px}
+ .v9-welcome h2,.v9-section-top h2,.v9-admissions-lead h2,.v9-campus-heading h2{font-size:clamp(42px,13.2vw,52px)}
+ .v9-site h2>small{font-size:16px;margin-bottom:6px}
+ .v9-welcome h2{margin-bottom:18px}
+ .v24-welcome-switch{margin-bottom:13px}
+ .v24-welcome-info{min-height:0}
+ .v9-welcome-copy>p,.v24-equipped>p{font-size:12px;line-height:1.8}
+ .v9-stats{margin-top:18px;padding-top:17px;padding-bottom:8px}
+ .v9-stats strong{font-size:40px}
+ .v9-admissions-grid{gap:24px}
+ .v9-admissions-lead>p:not(.v9-eyebrow){font-size:12px;line-height:1.7;margin-top:15px}
+ .v9-admission-actions{margin-top:18px;gap:14px}
+ .v9-notice-panel{padding:19px 20px 17px}
+ .v9-notice-list{max-height:240px}
+ .v9-notice-list>a{padding-block:12px}
+ .v9-notice-title h3{font-size:17px}
+ .v9-programme-grid{gap:20px 16px}
+ .v9-programme-photo{height:112px}
+ .v9-programme-label{margin-top:11px;padding-bottom:12px}
+ .v9-programme-label strong{font-size:37px}
+ .v9-programme:last-child strong{font-size:28px}
+ .v9-programme-label>span{margin-top:7px}
+ .v9-section-top,.v9-events .v9-section-top,.v9-happenings .v9-section-top{margin-bottom:16px}
+ .v24-research-intro{max-width:none;padding-top:16px}
+ .v24-research-intro>p{line-height:1.7;margin-bottom:13px}
+ .v24-research-tabs button{font-size:11px;padding:9px 13px}
+ .v24-research-stage{height:auto;min-height:366px}
+ .v24-sponsored{height:366px}
+ .v24-grants-toolbar{height:40px}
+ .v24-grant-card{padding:17px 18px 14px}
+ .v24-grant-card>header>img{width:50px;height:50px}
+ .v24-project-title{font-size:15px;margin-top:14px}
+ .v24-grant-card footer strong{font-size:24px}
+ .v9-research-accordion{height:auto}
+ .v9-research-panel{height:96px}
+ .v9-research-panel.is-active{height:340px}
+ .v9-research-toggle>span{font-size:25px}
+ .v9-research-panel:not(.is-active) .v9-research-toggle>span{font-size:18px}
+ .v9-research-panel.is-active .v9-research-toggle{padding-bottom:150px}
+ .v9-research-details{left:20px;right:20px;bottom:20px}
+ .v9-research-details p{font-size:11px}
+ .v9-campus-layout{gap:20px}
+ .v9-campus-heading{display:flex;align-items:end;justify-content:space-between;gap:15px}
+ .v9-campus-heading h2 br{display:block}
+ .v9-campus-heading>.v9-cta{margin:0;min-height:43px;padding-left:13px;gap:12px;font-size:10px}
+ .v9-campus-heading>.v9-cta>span{width:30px;height:30px}
+ .v14-campus-stage{height:238px}
+ .v14-campus-postcard{height:199px;top:12px}
+ .v14-campus-navigation{margin-top:3px}
+ .v14-gallery .v14-gallery-track{padding-block:8px 18px;gap:16px}
+ .v14-gallery-controls{margin-top:10px}
+ .v14-gallery-depth>.v9-event,.v14-gallery-depth>.v9-story{min-height:354px;padding-bottom:14px}
+ .v14-gallery-depth .v9-event-image,.v14-gallery-depth .v9-story-photo,.v14-gallery-depth .v9-gallery-story .v9-story-photo{height:164px;margin-bottom:13px}
+ .v14-gallery-depth .v9-event h3{font-size:15px;line-height:1.45;min-height:60px}
+ .v14-gallery-depth .v9-story>p{font-size:13px;line-height:1.6;min-height:0}
+ .v14-gallery-depth .v9-gallery-story,.v14-gallery-depth .v9-vlog-story{min-height:285px}
+ .v9-happenings .v9-tabs{margin-top:14px}
+ .v9-tabs button{padding:8px 17px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.v9-site{scroll-behavior:auto}}

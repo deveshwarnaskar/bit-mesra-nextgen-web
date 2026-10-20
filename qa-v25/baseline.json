@@ -1,0 +1,1842 @@
+{
+  "1534x700": {
+    "height": 6273,
+    "viewport": {
+      "width": 1534,
+      "height": 700
+    },
+    "header": 82,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1258,
+        "padding": "0px"
+      },
+      {
+        "id": "welcome",
+        "height": 479.65625,
+        "padding": "54px 44px"
+      },
+      {
+        "id": "admissions",
+        "height": 560,
+        "padding": "62px"
+      },
+      {
+        "id": "programmes",
+        "height": 592.78125,
+        "padding": "65px 80px"
+      },
+      {
+        "id": "research",
+        "height": 696.59375,
+        "padding": "54px 49px"
+      },
+      {
+        "id": "campuses",
+        "height": 484.046875,
+        "padding": "60px"
+      },
+      {
+        "id": "events",
+        "height": 760.453125,
+        "padding": "65px"
+      },
+      {
+        "id": "happenings",
+        "height": 760.453125,
+        "padding": "65px"
+      }
+    ],
+    "cards": [
+      {
+        "class": "v24-grant-card",
+        "height": 333.100341796875,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 63.2099609375,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.563720703125,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.585693359375,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 62.327880859375,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 331.1982421875,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 62.11767578125,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.222900390625,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.094970703125,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 61.123046875,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 332.69970703125,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 62.985107421875,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.491943359375,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.47802734375,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 62.070068359375,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 334.6181640625,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 64.03564453125,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.835205078125,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 48.014404296875,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 63.32080078125,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      }
+    ]
+  },
+  "1366x650": {
+    "height": 6207,
+    "viewport": {
+      "width": 1366,
+      "height": 650
+    },
+    "header": 82,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1208,
+        "padding": "0px"
+      },
+      {
+        "id": "welcome",
+        "height": 495.65625,
+        "padding": "54px 44px"
+      },
+      {
+        "id": "admissions",
+        "height": 560,
+        "padding": "62px"
+      },
+      {
+        "id": "programmes",
+        "height": 579.140625,
+        "padding": "65px 80px"
+      },
+      {
+        "id": "research",
+        "height": 696.59375,
+        "padding": "54px 49px"
+      },
+      {
+        "id": "campuses",
+        "height": 484.046875,
+        "padding": "60px"
+      },
+      {
+        "id": "events",
+        "height": 751.40625,
+        "padding": "65px"
+      },
+      {
+        "id": "happenings",
+        "height": 751.40625,
+        "padding": "65px"
+      }
+    ],
+    "cards": [
+      {
+        "class": "v24-grant-card",
+        "height": 332.89794921875,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 63.072265625,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.521240234375,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.52587890625,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 62.1787109375,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 331.18359375,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 62.106689453125,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.2197265625,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.090576171875,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 61.111572265625,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 332.523193359375,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 62.8662109375,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.455322265625,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.426513671875,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 61.94189453125,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 334.250732421875,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 63.79345703125,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.758544921875,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.902587890625,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 63.0498046875,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      }
+    ]
+  },
+  "1534x900": {
+    "height": 6473,
+    "viewport": {
+      "width": 1534,
+      "height": 900
+    },
+    "header": 82,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1458,
+        "padding": "0px"
+      },
+      {
+        "id": "welcome",
+        "height": 479.65625,
+        "padding": "54px 44px"
+      },
+      {
+        "id": "admissions",
+        "height": 560,
+        "padding": "62px"
+      },
+      {
+        "id": "programmes",
+        "height": 592.78125,
+        "padding": "65px 80px"
+      },
+      {
+        "id": "research",
+        "height": 696.59375,
+        "padding": "54px 49px"
+      },
+      {
+        "id": "campuses",
+        "height": 484.046875,
+        "padding": "60px"
+      },
+      {
+        "id": "events",
+        "height": 760.453125,
+        "padding": "65px"
+      },
+      {
+        "id": "happenings",
+        "height": 760.453125,
+        "padding": "65px"
+      }
+    ],
+    "cards": [
+      {
+        "class": "v24-grant-card",
+        "height": 333.16455078125,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 63.24560546875,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.575439453125,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.603271484375,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 62.369140625,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 331.204345703125,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 62.12109375,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.224365234375,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.096435546875,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 61.126708984375,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 332.75146484375,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 63.014404296875,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.501220703125,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.49169921875,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 62.103515625,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 334.728759765625,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 64.094482421875,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 67.855224609375,
+            "font": "16px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 48.046875,
+            "font": "10px",
+            "margin": "16px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 63.39404296875,
+            "font": "16px",
+            "margin": "16.7656px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "15px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 16,
+            "font": "10px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "9px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 397,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 180,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 99,
+            "font": "12px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      }
+    ]
+  },
+  "390x844": {
+    "height": 7508,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "header": 72,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1412,
+        "padding": "0px"
+      },
+      {
+        "id": "welcome",
+        "height": 672.34375,
+        "padding": "48px"
+      },
+      {
+        "id": "admissions",
+        "height": 869.34375,
+        "padding": "48px"
+      },
+      {
+        "id": "programmes",
+        "height": 715.140625,
+        "padding": "48px 55px"
+      },
+      {
+        "id": "research",
+        "height": 819.59375,
+        "padding": "48px"
+      },
+      {
+        "id": "campuses",
+        "height": 638,
+        "padding": "48px"
+      },
+      {
+        "id": "events",
+        "height": 743.546875,
+        "padding": "48px"
+      },
+      {
+        "id": "happenings",
+        "height": 775.640625,
+        "padding": "48px"
+      }
+    ],
+    "cards": [
+      {
+        "class": "v24-grant-card",
+        "height": 327.287109375,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 56.171875,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 63.0537109375,
+            "font": "15px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.1025390625,
+            "font": "10px",
+            "margin": "17px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 61.1748046875,
+            "font": "16px",
+            "margin": "24.9531px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 330.64208984375,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 58.03515625,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 63.603515625,
+            "font": "15px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 47.87744140625,
+            "font": "10px",
+            "margin": "17px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 63.33056640625,
+            "font": "16px",
+            "margin": "24.9531px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 331.37158203125,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 58.40478515625,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 63.72412109375,
+            "font": "15px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 48.076171875,
+            "font": "10px",
+            "margin": "17px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 63.82568359375,
+            "font": "16px",
+            "margin": "24.9531px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v24-grant-card",
+        "height": 331.37158203125,
+        "children": [
+          {
+            "tag": "HEADER",
+            "class": "",
+            "height": 58.40478515625,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "A",
+            "class": "v24-project-title",
+            "height": 63.72412109375,
+            "font": "15px",
+            "margin": "19px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "v24-project-funder",
+            "height": 48.076171875,
+            "font": "10px",
+            "margin": "17px 0px"
+          },
+          {
+            "tag": "FOOTER",
+            "class": "",
+            "height": 63.82568359375,
+            "font": "16px",
+            "margin": "24.9531px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 395,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 17.59375,
+            "font": "11px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "10px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 395,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 17.59375,
+            "font": "11px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "10px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 395,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 17.59375,
+            "font": "11px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "10px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-event",
+        "height": 395,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-event-image",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "H3",
+            "class": "",
+            "height": 65,
+            "font": "16px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 17.59375,
+            "font": "11px",
+            "margin": "10px 0px"
+          },
+          {
+            "tag": "DIV",
+            "class": "",
+            "height": 34,
+            "font": "10px",
+            "margin": "18px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 410.5,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 100,
+            "font": "13px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 410.5,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 100,
+            "font": "13px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 410.5,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 100,
+            "font": "13px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      },
+      {
+        "class": "v9-story",
+        "height": 410.5,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "v9-story-photo",
+            "height": 200,
+            "font": "16px",
+            "margin": "0px 17px"
+          },
+          {
+            "tag": "SMALL",
+            "class": "",
+            "height": 13.5,
+            "font": "9px",
+            "margin": "0px"
+          },
+          {
+            "tag": "P",
+            "class": "",
+            "height": 100,
+            "font": "13px",
+            "margin": "9px 0px"
+          },
+          {
+            "tag": "SPAN",
+            "class": "v9-story-more",
+            "height": 29,
+            "font": "10px",
+            "margin": "15px 0px"
+          }
+        ]
+      }
+    ]
+  }
+}

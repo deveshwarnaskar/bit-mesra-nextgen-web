@@ -1,0 +1,435 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "height": 5195,
+      "viewport": {
+        "width": 1366,
+        "height": 650
+      },
+      "header": 82,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1208
+        },
+        {
+          "id": "welcome",
+          "height": 422.875
+        },
+        {
+          "id": "admissions",
+          "height": 430.890625
+        },
+        {
+          "id": "programmes",
+          "height": 391.078125
+        },
+        {
+          "id": "research",
+          "height": 556.78125
+        },
+        {
+          "id": "campuses",
+          "height": 371.046875
+        },
+        {
+          "id": "events",
+          "height": 566.359375
+        },
+        {
+          "id": "happenings",
+          "height": 566.359375
+        }
+      ],
+      "cardOverflows": [
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.178955078125,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.017822265625,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.141357421875,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.306884765625,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -53.9375,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -53.9375,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -53.9375,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        }
+      ],
+      "beforeHeight": 6207,
+      "reduction": 1012
+    },
+    {
+      "height": 5256,
+      "viewport": {
+        "width": 1534,
+        "height": 700
+      },
+      "header": 82,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1258
+        },
+        {
+          "id": "welcome",
+          "height": 386.6875
+        },
+        {
+          "id": "admissions",
+          "height": 434.890625
+        },
+        {
+          "id": "programmes",
+          "height": 404.625
+        },
+        {
+          "id": "research",
+          "height": 560.78125
+        },
+        {
+          "id": "campuses",
+          "height": 375.046875
+        },
+        {
+          "id": "events",
+          "height": 577.625
+        },
+        {
+          "id": "happenings",
+          "height": 577.625
+        }
+      ],
+      "cardOverflows": [
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.19091796875,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.0185546875,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.152587890625,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.32958984375,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -53.9375,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        }
+      ],
+      "beforeHeight": 6273,
+      "reduction": 1017
+    },
+    {
+      "height": 5568,
+      "viewport": {
+        "width": 1534,
+        "height": 900
+      },
+      "header": 82,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1458
+        },
+        {
+          "id": "welcome",
+          "height": 402.6875
+        },
+        {
+          "id": "admissions",
+          "height": 450.890625
+        },
+        {
+          "id": "programmes",
+          "height": 420.625
+        },
+        {
+          "id": "research",
+          "height": 576.78125
+        },
+        {
+          "id": "campuses",
+          "height": 391.046875
+        },
+        {
+          "id": "events",
+          "height": 593.625
+        },
+        {
+          "id": "happenings",
+          "height": 593.625
+        }
+      ],
+      "cardOverflows": [
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.19091796875,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.0185546875,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.152587890625,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.32958984375,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -45,
+          "font": "10px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -53.9375,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -73.125,
+          "font": "12px"
+        }
+      ],
+      "beforeHeight": 6473,
+      "reduction": 905
+    },
+    {
+      "height": 6619,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "header": 72,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1412
+        },
+        {
+          "id": "welcome",
+          "height": 575.765625
+        },
+        {
+          "id": "admissions",
+          "height": 737.734375
+        },
+        {
+          "id": "programmes",
+          "height": 569.921875
+        },
+        {
+          "id": "research",
+          "height": 720.71875
+        },
+        {
+          "id": "campuses",
+          "height": 489.0625
+        },
+        {
+          "id": "events",
+          "height": 624.328125
+        },
+        {
+          "id": "happenings",
+          "height": 626.921875
+        }
+      ],
+      "cardOverflows": [
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.0283203125,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.37353515625,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.4482421875,
+          "font": "10px"
+        },
+        {
+          "class": "v24-grant-card",
+          "overflow": -15.4482421875,
+          "font": "10px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -40.40625,
+          "font": "11px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -40.40625,
+          "font": "11px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -40.40625,
+          "font": "11px"
+        },
+        {
+          "class": "v9-event",
+          "overflow": -40.40625,
+          "font": "11px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -25.3125,
+          "font": "13px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -46.109375,
+          "font": "13px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -25.3125,
+          "font": "13px"
+        },
+        {
+          "class": "v9-story",
+          "overflow": -46.109375,
+          "font": "13px"
+        }
+      ],
+      "beforeHeight": 7508,
+      "reduction": 889
+    }
+  ],
+  "reducedMotion": true,
+  "pass": true
+}
