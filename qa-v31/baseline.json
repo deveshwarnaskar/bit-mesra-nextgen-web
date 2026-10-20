@@ -1,0 +1,104 @@
+{
+  "1366x650": {
+    "height": 4595,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1152
+      },
+      {
+        "id": "welcome",
+        "height": 384
+      },
+      {
+        "id": "admissions",
+        "height": 368
+      },
+      {
+        "id": "programmes",
+        "height": 310
+      },
+      {
+        "id": "research",
+        "height": 458
+      },
+      {
+        "id": "campuses",
+        "height": 319
+      },
+      {
+        "id": "events",
+        "height": 451
+      },
+      {
+        "id": "happenings",
+        "height": 471
+      }
+    ],
+    "notice": {
+      "html": "<div class=\"v12-aurora \" aria-hidden=\"true\" data-variant=\"contour\" data-contained=\"true\" data-quiet=\"true\" data-radial=\"true\" data-active=\"false\"><div class=\"v12-aurora__ribbons\"></div></div><div class=\"v9-notice-title\"><h3 id=\"notice-board-title\">Current Admission Notice</h3><span>06</span></div><div class=\"v9-notice-list\"><a href=\"/search?q=Students%20Induction%20Programme%20MO-2026\"><small>0<!-- -->1</small><div><h4>Students Induction Programme MO-2026</h4><p>Updated on <!-- -->15.09.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates\"><small>0<!-- -->2</small><div><h4>Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates</h4><p>Updated on <!-- -->15.10.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Admission%20Closure%20Notice%20AY%20MO-2024\"><small>0<!-- -->3</small><div><h4>Admission Closure Notice AY MO-2024</h4><p>Updated on <!-- -->14.07.2023</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates\"><small>0<!-- -->4</small><div><h4>List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates</h4><p>Updated on <!-- -->30.07.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF\"><small>0<!-- -->5</small><div><h4>Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF</h4><p>Updated on <!-- -->13.08.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Admission%20Closure%20Notice%20AY%20MO-2022\"><small>0<!-- -->6</small><div><h4>Admission Closure Notice AY MO-2022</h4><p>Updated on <!-- -->12.12.2022</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a></div><a class=\"v9-link\" href=\"/admissions\">More <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z\"></path></svg></a>",
+      "styles": [
+        "rgb(255, 255, 255)",
+        "rgb(0, 48, 73)",
+        "18px 22px 16px",
+        "16px",
+        "594.5px",
+        "331.891px"
+      ]
+    },
+    "film": "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4",
+    "icons": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"29\" cy=\"35\" r=\"21\"></circle><circle cx=\"29\" cy=\"35\" r=\"12\"></circle><circle cx=\"29\" cy=\"35\" r=\"3\"></circle><path d=\"M29 35 53 11M41 11h12v12\"></path></svg>",
+    "firstCardFooterHeight": 53
+  },
+  "390x844": {
+    "height": 6123,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1356
+      },
+      {
+        "id": "welcome",
+        "height": 537
+      },
+      {
+        "id": "admissions",
+        "height": 665
+      },
+      {
+        "id": "programmes",
+        "height": 511
+      },
+      {
+        "id": "research",
+        "height": 662
+      },
+      {
+        "id": "campuses",
+        "height": 442
+      },
+      {
+        "id": "events",
+        "height": 533
+      },
+      {
+        "id": "happenings",
+        "height": 553
+      }
+    ],
+    "notice": {
+      "html": "<div class=\"v12-aurora \" aria-hidden=\"true\" data-variant=\"contour\" data-contained=\"true\" data-quiet=\"true\" data-radial=\"true\" data-active=\"false\"><div class=\"v12-aurora__ribbons\"></div></div><div class=\"v9-notice-title\"><h3 id=\"notice-board-title\">Current Admission Notice</h3><span>06</span></div><div class=\"v9-notice-list\"><a href=\"/search?q=Students%20Induction%20Programme%20MO-2026\"><small>0<!-- -->1</small><div><h4>Students Induction Programme MO-2026</h4><p>Updated on <!-- -->15.09.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates\"><small>0<!-- -->2</small><div><h4>Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates</h4><p>Updated on <!-- -->15.10.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Admission%20Closure%20Notice%20AY%20MO-2024\"><small>0<!-- -->3</small><div><h4>Admission Closure Notice AY MO-2024</h4><p>Updated on <!-- -->14.07.2023</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates\"><small>0<!-- -->4</small><div><h4>List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates</h4><p>Updated on <!-- -->30.07.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF\"><small>0<!-- -->5</small><div><h4>Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF</h4><p>Updated on <!-- -->13.08.2026</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a><a href=\"/search?q=Admission%20Closure%20Notice%20AY%20MO-2022\"><small>0<!-- -->6</small><div><h4>Admission Closure Notice AY MO-2022</h4><p>Updated on <!-- -->12.12.2022</p></div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z\"></path></svg></a></div><a class=\"v9-link\" href=\"/admissions\">More <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" fill=\"currentColor\" viewBox=\"0 0 256 256\"><path d=\"M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z\"></path></svg></a>",
+      "styles": [
+        "rgb(255, 255, 255)",
+        "rgb(0, 48, 73)",
+        "18px 22px 16px",
+        "16px",
+        "354px",
+        "325.344px"
+      ]
+    },
+    "film": "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4",
+    "icons": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"29\" cy=\"35\" r=\"21\"></circle><circle cx=\"29\" cy=\"35\" r=\"12\"></circle><circle cx=\"29\" cy=\"35\" r=\"3\"></circle><path d=\"M29 35 53 11M41 11h12v12\"></path></svg>",
+    "firstCardFooterHeight": 54
+  }
+}

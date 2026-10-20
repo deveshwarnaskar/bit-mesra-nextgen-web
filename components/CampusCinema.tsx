@@ -163,7 +163,11 @@ export function CampusCinema() {
           onPointerLeave={event => { if (event.pointerType === "mouse") setActivePillar(null); }}
           onFocus={event => { if (event.target.matches(":focus-visible")) setActivePillar(index); }}
           onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setActivePillar(null); }}>
-          <svg className="v30-pad-aura" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path ref={node => { auraPaths.current[index] = node; }} d={auraFrames[0].paths[index]} fill="none" vectorEffect="non-scaling-stroke" /></svg>
+          <svg className="v30-pad-aura" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <defs><path id={`campus-aura-edge-${index}`} ref={node => { auraPaths.current[index] = node; }} d={auraFrames[0].paths[index]} vectorEffect="non-scaling-stroke" /></defs>
+            <use className="v31-pad-wave" href={`#campus-aura-edge-${index}`} vectorEffect="non-scaling-stroke" />
+            <use className="v31-pad-wave" href={`#campus-aura-edge-${index}`} vectorEffect="non-scaling-stroke" />
+          </svg>
           <button type="button" className="v10-pad-face" aria-label={pillar.title} aria-expanded={activePillar === index} aria-controls={`campus-pillar-${index}`} tabIndex={-1} onClick={() => setActivePillar(activePillar === index ? null : index)}>
             {index === 1 ? <span className="v16-mission-symbol" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2.7" strokeLinecap="round" strokeLinejoin="round"><circle cx="29" cy="35" r="21" /><circle cx="29" cy="35" r="12" /><circle cx="29" cy="35" r="3" /><path d="M29 35 53 11M41 11h12v12" /></svg></span> : null}
           </button>
