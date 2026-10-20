@@ -1,0 +1,180 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "height": 5103,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1208
+        },
+        {
+          "id": "welcome",
+          "height": 423
+        },
+        {
+          "id": "admissions",
+          "height": 431
+        },
+        {
+          "id": "programmes",
+          "height": 391
+        },
+        {
+          "id": "research",
+          "height": 557
+        },
+        {
+          "id": "campuses",
+          "height": 371
+        },
+        {
+          "id": "events",
+          "height": 520
+        },
+        {
+          "id": "happenings",
+          "height": 520
+        }
+      ],
+      "text": [
+        "Workshop on Computational Oncology (WoCon-2026)",
+        "22nd IASSH Annual International Conference on the th",
+        "Call For Papers International Conference on Communic",
+        "Workshop on Computational Oncology (WoCon-2026)",
+        "Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.",
+        "One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).",
+        "The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.",
+        "Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools."
+      ],
+      "overflow": 0,
+      "before": [
+        {
+          "id": "events",
+          "height": 566
+        },
+        {
+          "id": "happenings",
+          "height": 566
+        }
+      ]
+    },
+    {
+      "height": 5467,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1458
+        },
+        {
+          "id": "welcome",
+          "height": 403
+        },
+        {
+          "id": "admissions",
+          "height": 451
+        },
+        {
+          "id": "programmes",
+          "height": 421
+        },
+        {
+          "id": "research",
+          "height": 577
+        },
+        {
+          "id": "campuses",
+          "height": 391
+        },
+        {
+          "id": "events",
+          "height": 543
+        },
+        {
+          "id": "happenings",
+          "height": 543
+        }
+      ],
+      "text": [
+        "Workshop on Computational Oncology (WoCon-2026)",
+        "22nd IASSH Annual International Conference on the th",
+        "Call For Papers International Conference on Communic",
+        "Workshop on Computational Oncology (WoCon-2026)",
+        "Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.",
+        "One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).",
+        "The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.",
+        "Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools."
+      ],
+      "overflow": 0,
+      "before": [
+        {
+          "id": "events",
+          "height": 594
+        },
+        {
+          "id": "happenings",
+          "height": 594
+        }
+      ]
+    },
+    {
+      "height": 6539,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1412
+        },
+        {
+          "id": "welcome",
+          "height": 576
+        },
+        {
+          "id": "admissions",
+          "height": 738
+        },
+        {
+          "id": "programmes",
+          "height": 570
+        },
+        {
+          "id": "research",
+          "height": 721
+        },
+        {
+          "id": "campuses",
+          "height": 489
+        },
+        {
+          "id": "events",
+          "height": 584
+        },
+        {
+          "id": "happenings",
+          "height": 587
+        }
+      ],
+      "text": [
+        "Workshop on Computational Oncology (WoCon-2026)",
+        "22nd IASSH Annual International Conference on the th",
+        "Call For Papers International Conference on Communic",
+        "Workshop on Computational Oncology (WoCon-2026)",
+        "Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.",
+        "One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).",
+        "The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.",
+        "Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools."
+      ],
+      "overflow": 0,
+      "before": [
+        {
+          "id": "events",
+          "height": 624
+        },
+        {
+          "id": "happenings",
+          "height": 627
+        }
+      ]
+    }
+  ],
+  "pass": true
+}

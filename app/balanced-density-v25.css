@@ -145,3 +145,26 @@
  .v9-tabs button{padding:8px 17px;font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){.v9-site{scroll-behavior:auto}}
+
+/* V26: a further, small spacing adjustment confined to the two editorial rails. */
+.v9-events,.v9-happenings{padding-block:clamp(22px,3.3svh,30px)}
+.v9-events .v9-section-top,.v9-happenings .v9-section-top{margin-bottom:12px}
+:is(.v9-events,.v9-happenings) .v14-gallery-track{padding-bottom:14px}
+:is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-event,
+:is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:312px;padding-bottom:12px}
+:is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-event-image,
+:is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-story-photo,
+.v9-happenings .v14-gallery-depth .v9-gallery-story .v9-story-photo{height:140px;margin-bottom:11px}
+.v9-happenings .v14-gallery-depth .v9-gallery-story,
+.v9-happenings .v14-gallery-depth .v9-vlog-story{min-height:252px}
+@media(max-width:760px){
+ .v9-events,.v9-happenings{padding-block:24px}
+ :is(.v9-events,.v9-happenings) .v14-gallery-track{padding-bottom:14px}
+ :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-event,
+ :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:330px}
+ :is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-event-image,
+ :is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-story-photo,
+ .v9-happenings .v14-gallery-depth .v9-gallery-story .v9-story-photo{height:154px;margin-bottom:12px}
+ .v9-happenings .v14-gallery-depth .v9-gallery-story,
+ .v9-happenings .v14-gallery-depth .v9-vlog-story{min-height:267px}
+}
