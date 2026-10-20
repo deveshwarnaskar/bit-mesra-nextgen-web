@@ -165,7 +165,7 @@ export function CampusCinema() {
         </div>)}
       </div>
       <a className="v9-scroll-hint" href="#welcome">Scroll to discover <ArrowDown /><span><i /></span></a>
-      <a className="v9-skip-film" href="#welcome">Skip to content <ArrowDown /></a>
+      <a className="v9-skip-film" href="#welcome">Skip to main page <ArrowDown /></a>
     </div>
   </section>;
 }

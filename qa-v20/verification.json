@@ -1,0 +1,899 @@
+{
+  "slides": [
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "0",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "1",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "2",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "3",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "4",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "5",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 1534,
+      "height": 700,
+      "slide": "6",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "notice": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 642,
+        "width": 1534,
+        "height": 58,
+        "top": 642,
+        "right": 1534,
+        "bottom": 700,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 15,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 55,
+            "bottom": 465,
+            "left": 15
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 1479,
+            "y": 409,
+            "width": 40,
+            "height": 56,
+            "top": 409,
+            "right": 1519,
+            "bottom": 465,
+            "left": 1479
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "0",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "1",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "2",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "3",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "4",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Students Induction Programme MO-2026",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "5",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    },
+    {
+      "width": 320,
+      "height": 760,
+      "slide": "6",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 48, 73)",
+      "backing": "rgba(255, 255, 255, 0.94)",
+      "fontSize": "11px",
+      "fontWeight": "600",
+      "notice": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "gap": 40,
+      "bar": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "arrows": [
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.86)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 5,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 37,
+            "bottom": 259,
+            "left": 5
+          },
+          "visible": true
+        },
+        {
+          "opacity": "1",
+          "background": "rgba(255, 255, 255, 0.863)",
+          "color": "rgb(0, 48, 73)",
+          "rect": {
+            "x": 283,
+            "y": 213,
+            "width": 32,
+            "height": 46,
+            "top": 213,
+            "right": 315,
+            "bottom": 259,
+            "left": 283
+          },
+          "visible": true
+        }
+      ],
+      "overflow": false,
+      "shades": 0,
+      "worstCaseContrast": 12.098830188575807
+    }
+  ],
+  "errors": [],
+  "pads": {
+    "time": 9.995,
+    "progress": "0.900",
+    "fit": "fill",
+    "pads": [
+      {
+        "label": "Our Vision",
+        "center": {
+          "x": 314.78125,
+          "y": 642.921875
+        },
+        "size": {
+          "width": 316.375,
+          "height": 74.625
+        },
+        "expected": {
+          "x": 313.99062499999997,
+          "y": 642.9259259259259,
+          "width": 317.9854166666667,
+          "height": 74.62962962962963
+        },
+        "error": 0.7906353777980788,
+        "inViewport": true,
+        "hittable": true
+      },
+      {
+        "label": "Our Mission",
+        "center": {
+          "x": 767,
+          "y": 642.3125
+        },
+        "size": {
+          "width": 287.625,
+          "height": 73.421875
+        },
+        "expected": {
+          "x": 767.7989583333333,
+          "y": 642.9259259259259,
+          "width": 286.02708333333334,
+          "height": 74.62962962962963
+        },
+        "error": 1.0072863470735303,
+        "inViewport": true,
+        "hittable": true
+      },
+      {
+        "label": "Our History",
+        "center": {
+          "x": 1220.796875,
+          "y": 642.3125
+        },
+        "size": {
+          "width": 319.578125,
+          "height": 73.421875
+        },
+        "expected": {
+          "x": 1221.6072916666667,
+          "y": 642.9259259259259,
+          "width": 321.18125000000003,
+          "height": 74.62962962962963
+        },
+        "error": 1.0163988096260086,
+        "inViewport": true,
+        "hittable": true
+      }
+    ]
+  },
+  "pass": true
+}
