@@ -1,7 +1,7 @@
 /* Flowing red/white light: no paper folds, line work, or fixed geometric edges. */
 .v12-flow-section,.v13-content-flow,.v13-flow-article,.v13-flow-card{position:relative;isolation:isolate}
 .v12-aurora{
- --light-angle:110deg;--light-speed:18s;
+ --light-angle:110deg;--light-speed:45s;
  position:absolute;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);
  z-index:-1;overflow:hidden;pointer-events:none;contain:paint;
  -webkit-mask-image:linear-gradient(transparent,#000 15%,#000 82%,transparent);
@@ -22,16 +22,16 @@
 .v12-aurora::after{
  background:radial-gradient(ellipse 45% 32% at 26% 54%,#c1121f32,transparent 75%),radial-gradient(ellipse 38% 43% at 77% 57%,#ed879339,transparent 72%);
  filter:blur(38px);mix-blend-mode:multiply;
- animation:v14-light-drift 13s ease-in-out infinite alternate;
+ animation:v14-light-drift 32.5s ease-in-out infinite alternate;
 }
 .v12-aurora__ribbons{
  background:repeating-linear-gradient(calc(var(--light-angle) - 17deg),#fff0 0 16%,#fff9 23%,#c1121f20 27%,#fff0 35% 48%);
  background-size:230% 170%;filter:blur(16px);opacity:.75;
- animation:v14-light-current 24s linear infinite alternate-reverse;
+ animation:v14-light-current 60s linear infinite alternate-reverse;
 }
-.v12-aurora[data-variant="contour"]{--light-angle:72deg;--light-speed:22s}
-.v12-aurora[data-variant="ribbons"]{--light-angle:118deg;--light-speed:16s}
-.v12-aurora[data-variant="petals"]{--light-angle:95deg;--light-speed:20s}
+.v12-aurora[data-variant="contour"]{--light-angle:72deg;--light-speed:55s}
+.v12-aurora[data-variant="ribbons"]{--light-angle:118deg;--light-speed:40s}
+.v12-aurora[data-variant="petals"]{--light-angle:95deg;--light-speed:50s}
 .v12-aurora[data-active="true"]::before,.v12-aurora[data-active="true"]::after,
 .v12-aurora[data-active="true"] .v12-aurora__ribbons{animation-play-state:running!important}
 .v13-flow-article>.v12-aurora{max-height:720px}

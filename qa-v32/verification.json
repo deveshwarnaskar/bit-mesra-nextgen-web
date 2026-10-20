@@ -1,0 +1,1026 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1366,
+      "page": 4527,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1152
+        },
+        {
+          "id": "welcome",
+          "height": 384
+        },
+        {
+          "id": "admissions",
+          "height": 368
+        },
+        {
+          "id": "programmes",
+          "height": 310
+        },
+        {
+          "id": "research",
+          "height": 443
+        },
+        {
+          "id": "campuses",
+          "height": 319
+        },
+        {
+          "id": "events",
+          "height": 429
+        },
+        {
+          "id": "happenings",
+          "height": 439
+        }
+      ],
+      "reductions": [
+        {
+          "id": "research",
+          "before": 458,
+          "after": 443
+        },
+        {
+          "id": "events",
+          "before": 451,
+          "after": 429
+        },
+        {
+          "id": "happenings",
+          "before": 471,
+          "after": 439
+        }
+      ],
+      "pads": {
+        "time": 9.995,
+        "progress": "0.920",
+        "fit": "fill",
+        "pads": [
+          {
+            "label": "Our Vision",
+            "center": {
+              "x": 280.3125,
+              "y": 607.921875
+            },
+            "size": {
+              "width": 281.734375,
+              "height": 74.625
+            },
+            "expected": {
+              "x": 279.603125,
+              "y": 607.9259259259259,
+              "width": 283.16041666666666,
+              "height": 74.62962962962963
+            },
+            "error": 0.7093865664261546,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our Mission",
+            "center": {
+              "x": 683,
+              "y": 607.3125
+            },
+            "size": {
+              "width": 256.125,
+              "height": 73.421875
+            },
+            "expected": {
+              "x": 683.7114583333333,
+              "y": 607.9259259259259,
+              "width": 254.70208333333335,
+              "height": 74.62962962962963
+            },
+            "error": 0.9393957242118153,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our History",
+            "center": {
+              "x": 1087.09375,
+              "y": 607.3125
+            },
+            "size": {
+              "width": 284.578125,
+              "height": 73.421875
+            },
+            "expected": {
+              "x": 1087.8197916666668,
+              "y": 607.9259259259259,
+              "width": 286.00625,
+              "height": 74.62962962962963
+            },
+            "error": 0.950488226299671,
+            "inViewport": true,
+            "hittable": true
+          }
+        ]
+      },
+      "wave": [
+        {
+          "ms": 600,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.01111,
+          "scaleY": 1.03968,
+          "opacity": 0.15873
+        },
+        {
+          "ms": 2100,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.038,
+          "scaleY": 1.1396,
+          "opacity": 0.12
+        },
+        {
+          "ms": 4000,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.07149,
+          "scaleY": 1.26662,
+          "opacity": 0.0113379
+        }
+      ],
+      "lights": {
+        "research": {
+          "before": "55s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        },
+        "events": {
+          "before": "40s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        },
+        "happenings": {
+          "before": "40s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        }
+      },
+      "cards": [
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 276,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 18,
+          "overlaps": [
+            -9,
+            -8,
+            -7
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 276,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 37,
+          "overlaps": [
+            -9,
+            -8,
+            -7
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 276,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 37,
+          "overlaps": [
+            -9,
+            -8,
+            -7
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 276,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 56,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        }
+      ],
+      "area": {
+        "height": 286,
+        "detailsBottom": 268,
+        "detailsHeight": 93
+      }
+    },
+    {
+      "width": 1024,
+      "page": 4820,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1270
+        },
+        {
+          "id": "welcome",
+          "height": 357
+        },
+        {
+          "id": "admissions",
+          "height": 370
+        },
+        {
+          "id": "programmes",
+          "height": 328
+        },
+        {
+          "id": "research",
+          "height": 452
+        },
+        {
+          "id": "campuses",
+          "height": 305
+        },
+        {
+          "id": "events",
+          "height": 425
+        },
+        {
+          "id": "happenings",
+          "height": 451
+        }
+      ],
+      "reductions": [
+        {
+          "id": "research",
+          "before": 480,
+          "after": 452
+        },
+        {
+          "id": "events",
+          "before": 446,
+          "after": 425
+        },
+        {
+          "id": "happenings",
+          "before": 487,
+          "after": 451
+        }
+      ],
+      "pads": {
+        "time": 9.995,
+        "progress": "0.920",
+        "fit": "fill",
+        "pads": [
+          {
+            "label": "Our Vision",
+            "center": {
+              "x": 210.125,
+              "y": 673.984375
+            },
+            "size": {
+              "width": 211.1875,
+              "height": 78.75
+            },
+            "expected": {
+              "x": 209.6,
+              "y": 673.9925925925926,
+              "width": 212.26666666666668,
+              "height": 78.76296296296296
+            },
+            "error": 0.5250643092308062,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our Mission",
+            "center": {
+              "x": 512,
+              "y": 673.34375
+            },
+            "size": {
+              "width": 192,
+              "height": 77.484375
+            },
+            "expected": {
+              "x": 512.5333333333333,
+              "y": 673.9925925925926,
+              "width": 190.93333333333334,
+              "height": 78.76296296296296
+            },
+            "error": 0.8399054437296389,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our History",
+            "center": {
+              "x": 814.921875,
+              "y": 673.34375
+            },
+            "size": {
+              "width": 213.328125,
+              "height": 77.484375
+            },
+            "expected": {
+              "x": 815.4666666666667,
+              "y": 673.9925925925926,
+              "width": 214.4,
+              "height": 78.76296296296296
+            },
+            "error": 0.8472276376699163,
+            "inViewport": true,
+            "hittable": true
+          }
+        ]
+      },
+      "wave": [
+        {
+          "ms": 600,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.01111,
+          "scaleY": 1.03968,
+          "opacity": 0.15873
+        },
+        {
+          "ms": 2100,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.038,
+          "scaleY": 1.1396,
+          "opacity": 0.12
+        },
+        {
+          "ms": 4000,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.07149,
+          "scaleY": 1.26662,
+          "opacity": 0.0113379
+        }
+      ],
+      "lights": {
+        "research": {
+          "before": "55s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        },
+        "events": {
+          "before": "40s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        },
+        "happenings": {
+          "before": "40s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        }
+      },
+      "cards": [
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 233,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -5,
+            -4
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 266,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 23,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 292,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 53,
+          "overlaps": [
+            -9,
+            -8,
+            -7
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 292,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 53,
+          "overlaps": [
+            -9,
+            -8,
+            -7
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 292,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 53,
+          "overlaps": [
+            -9,
+            -8,
+            -7
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 292,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 72,
+          "overlaps": [
+            -9,
+            -8,
+            -8
+          ]
+        }
+      ],
+      "area": {
+        "height": 286,
+        "detailsBottom": 268,
+        "detailsHeight": 93
+      }
+    },
+    {
+      "width": 390,
+      "page": 6220,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1356
+        },
+        {
+          "id": "welcome",
+          "height": 537
+        },
+        {
+          "id": "admissions",
+          "height": 665
+        },
+        {
+          "id": "programmes",
+          "height": 511
+        },
+        {
+          "id": "research",
+          "height": 624
+        },
+        {
+          "id": "campuses",
+          "height": 442
+        },
+        {
+          "id": "events",
+          "height": 509
+        },
+        {
+          "id": "happenings",
+          "height": 523
+        }
+      ],
+      "reductions": [
+        {
+          "id": "research",
+          "before": 662,
+          "after": 624
+        },
+        {
+          "id": "events",
+          "before": 533,
+          "after": 509
+        },
+        {
+          "id": "happenings",
+          "before": 553,
+          "after": 523
+        }
+      ],
+      "pads": {
+        "time": 9.995,
+        "progress": "0.920",
+        "fit": "contain",
+        "pads": [
+          {
+            "label": "Our Vision",
+            "center": {
+              "x": 80.015625,
+              "y": 537.625
+            },
+            "size": {
+              "width": 80.4375,
+              "height": 25.1875
+            },
+            "expected": {
+              "x": 79.828125,
+              "y": 537.625,
+              "width": 80.84375,
+              "height": 25.1875
+            },
+            "error": 0.1875,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our Mission",
+            "center": {
+              "x": 195,
+              "y": 537.40625
+            },
+            "size": {
+              "width": 73.125,
+              "height": 24.78125
+            },
+            "expected": {
+              "x": 195.203125,
+              "y": 537.625,
+              "width": 72.71875,
+              "height": 25.1875
+            },
+            "error": 0.29851520585223124,
+            "inViewport": true,
+            "hittable": true
+          },
+          {
+            "label": "Our History",
+            "center": {
+              "x": 310.359375,
+              "y": 537.40625
+            },
+            "size": {
+              "width": 81.234375,
+              "height": 24.78125
+            },
+            "expected": {
+              "x": 310.578125,
+              "y": 537.625,
+              "width": 81.65625,
+              "height": 25.1875
+            },
+            "error": 0.30935921676911454,
+            "inViewport": true,
+            "hittable": true
+          }
+        ]
+      },
+      "wave": [
+        {
+          "ms": 600,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.01111,
+          "scaleY": 1.03968,
+          "opacity": 0.15873
+        },
+        {
+          "ms": 2100,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.038,
+          "scaleY": 1.1396,
+          "opacity": 0.12
+        },
+        {
+          "ms": 4000,
+          "duration": "4.2s",
+          "stroke": "6px",
+          "blur": "blur(2.5px)",
+          "scaleX": 1.07149,
+          "scaleY": 1.26662,
+          "opacity": 0.0113379
+        }
+      ],
+      "lights": {
+        "research": {
+          "before": "55s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        },
+        "events": {
+          "before": "40s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        },
+        "happenings": {
+          "before": "40s",
+          "after": "32.5s",
+          "ribbons": "60s"
+        }
+      },
+      "cards": [
+        {
+          "class": "v24-grant-card",
+          "height": 265,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -11,
+            -5,
+            -25
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 265,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -11,
+            -5,
+            -25
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 265,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -11,
+            -5,
+            -25
+          ]
+        },
+        {
+          "class": "v24-grant-card",
+          "height": 265,
+          "overflow": 0,
+          "textClipping": [],
+          "bottomSpace": 12,
+          "overlaps": [
+            -11,
+            -5,
+            -25
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 286,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 18,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 286,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 18,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 286,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 18,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-event",
+          "height": 286,
+          "overflow": 0,
+          "textClipping": [
+            0,
+            0
+          ],
+          "bottomSpace": 18,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 300,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 300,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 33,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 300,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 12,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        },
+        {
+          "class": "v9-story",
+          "height": 300,
+          "overflow": 0,
+          "textClipping": [
+            0
+          ],
+          "bottomSpace": 33,
+          "overlaps": [
+            -10,
+            -8,
+            -8
+          ]
+        }
+      ],
+      "area": {
+        "height": 302,
+        "detailsBottom": 284,
+        "detailsHeight": 93
+      }
+    }
+  ],
+  "pass": true
+}

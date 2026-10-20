@@ -36,7 +36,7 @@
 .v24-research-intro{max-width:630px}
 .v24-research-intro>p{line-height:1.6;margin-bottom:8px}
 .v24-research-tabs button{padding:7px 14px}
-.v24-research-stage,.v9-research-accordion{height:304px}
+.v24-research-stage,.v9-research-accordion{height:286px}
 .v24-grants-toolbar{height:32px}
 .v24-grants-toolbar>div:first-child{font-size:13px}
 .v24-grants-rail{padding-block:5px 10px;gap:18px}
@@ -51,7 +51,7 @@
 .v24-project-funder strong{padding:3px 8px}
 .v24-grant-card>footer{padding-top:8px}
 .v24-grant-card footer strong{font-size:22px}
-.v9-research-panel.is-active .v9-research-toggle{padding-bottom:128px}
+.v9-research-panel.is-active .v9-research-toggle{padding-bottom:120px}
 .v9-research-toggle{padding-inline:22px}
 .v9-research-toggle>span{font-size:clamp(22px,1.8vw,26px)}
 .v9-research-panel:not(.is-active) .v9-research-toggle>span{font-size:19px}
@@ -68,13 +68,13 @@
 .v14-gallery .v14-gallery-track{gap:18px;padding-block:8px 12px}
 .v14-gallery-entry{flex-basis:calc((100% - 54px)/3.8)}
 :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-event,
-:is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:292px;padding:8px 9px 12px}
+:is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:276px;padding:8px 9px 12px}
 :is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-event-image,
 :is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-story-photo,
-.v9-happenings .v14-gallery-depth .v9-gallery-story .v9-story-photo{height:118px;margin-bottom:10px}
+.v9-happenings .v14-gallery-depth .v9-gallery-story .v9-story-photo{height:110px;margin-bottom:9px}
 .v14-gallery-depth .v9-event h3{font-size:14px;line-height:1.45;min-height:56px}
-.v14-gallery-depth .v9-event>div:last-child{padding-top:10px;margin-top:10px}
-.v14-gallery-depth .v9-story-more{padding-top:9px;margin-top:10px}
+.v14-gallery-depth .v9-event>div:last-child{padding-top:8px;margin-top:8px}
+.v14-gallery-depth .v9-story-more{padding-top:8px;margin-top:8px}
 .v9-happenings .v14-gallery-depth .v9-gallery-story,
 .v9-happenings .v14-gallery-depth .v9-vlog-story{min-height:230px}
 .v9-tabs button{padding:8px 18px}
@@ -86,7 +86,7 @@
  .v24-grant-slide{flex-basis:calc((100% - 36px)/2.35)}
  .v14-gallery-entry{flex-basis:calc((100% - 36px)/2.5)}
  :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-event,
- :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:312px}
+ :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:292px}
  .v14-campus-stage{height:230px}
  .v14-campus-postcard{height:192px}
 }
@@ -111,8 +111,8 @@
  .v24-research-intro{max-width:none;padding-top:14px}
  .v24-research-intro>p{line-height:1.65;margin-bottom:11px}
  .v24-research-tabs button{padding:8px 12px}
- .v24-research-stage{height:auto;min-height:338px}
- .v24-sponsored{height:338px}
+ .v24-research-stage{height:auto;min-height:322px}
+ .v24-sponsored{height:322px}
  .v24-grants-toolbar{height:36px}
  .v24-grant-slide{flex-basis:88%}
  .v24-grant-card{padding:14px 17px 12px}
@@ -121,7 +121,7 @@
  .v24-grant-card footer strong{font-size:23px}
  .v9-research-accordion{height:auto}
  .v9-research-panel{height:88px}
- .v9-research-panel.is-active{height:318px}
+ .v9-research-panel.is-active{height:302px}
  .v9-research-toggle>span{font-size:24px}
  .v9-research-panel:not(.is-active) .v9-research-toggle>span{font-size:18px}
  .v9-research-panel.is-active .v9-research-toggle{padding-bottom:142px}
@@ -132,10 +132,10 @@
  .v14-gallery .v14-gallery-track{gap:16px}
  .v14-gallery-entry{flex-basis:85%}
  :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-event,
- :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:310px}
+ :is(.v9-events,.v9-happenings) .v14-gallery-depth>.v9-story{min-height:294px}
  :is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-event-image,
  :is(.v9-events,.v9-happenings) .v14-gallery-depth .v9-story-photo,
- .v9-happenings .v14-gallery-depth .v9-gallery-story .v9-story-photo{height:142px;margin-bottom:11px}
+ .v9-happenings .v14-gallery-depth .v9-gallery-story .v9-story-photo{height:132px;margin-bottom:10px}
  .v14-gallery-depth .v9-event h3{font-size:15px;line-height:1.45;min-height:56px}
  .v14-gallery-depth .v9-story>p{font-size:13px;line-height:1.6}
  .v9-happenings .v14-gallery-depth .v9-gallery-story,
@@ -151,11 +151,21 @@
 .v9-events{padding-block:clamp(16px,2.2svh,24px)}
 .v9-events .v9-section-top{margin-bottom:10px}
 .v9-events .v14-gallery-track{padding-bottom:10px}
-.v9-events .v14-gallery-depth>.v9-event{min-height:280px}
+.v9-events .v14-gallery-depth>.v9-event{min-height:266px}
 @media(max-width:760px){
  .v9-events{padding-block:20px}
- .v9-events .v14-gallery-depth>.v9-event{min-height:302px}
+ .v9-events .v14-gallery-depth>.v9-event{min-height:286px}
 }
 @media(max-width:760px) and (prefers-reduced-motion:no-preference){
  .v9-cinema{height:calc(100svh - 72px + 584px)}
+}
+
+/* V32: a small additional trim of the three editorial sections, without scaling text. */
+.v9-research,.v9-events,.v9-happenings{padding-block:clamp(14px,2svh,20px)}
+.v9-research .v9-section-top{min-height:119px}
+.v9-research .v9-section-top,.v9-events .v9-section-top,.v9-happenings .v9-section-top{margin-bottom:10px}
+:is(.v9-events,.v9-happenings) .v14-gallery-track{padding-block:6px 8px}
+@media(max-width:760px){
+ .v9-research,.v9-events,.v9-happenings{padding-block:18px}
+ .v9-research .v9-section-top{min-height:0}
 }

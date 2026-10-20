@@ -19,14 +19,14 @@
 .v30-footer-other a:focus-visible,.v30-map-link:focus-visible{outline:2px solid #a8eaff;outline-offset:4px}
 /* Soft waves expand beyond the film's pad silhouettes; the pads and symbols stay still. */
 .v9-site .v15-cinema .v30-pad-aura{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;opacity:var(--pad-aura-visible,0);z-index:0}
-.v30-pad-aura .v31-pad-wave{fill:none;stroke:#c5f3ff;stroke-width:12px;stroke-linecap:round;stroke-linejoin:round;filter:blur(1.5px);transform-box:view-box;transform-origin:50% 50%;animation:v31-pad-ripple 2.2s linear infinite;animation-play-state:paused;opacity:0}
-.v30-pad-aura .v31-pad-wave:nth-of-type(2){animation-delay:-1.1s}
+.v30-pad-aura .v31-pad-wave{fill:none;stroke:#c5f3ff;stroke-width:6px;stroke-linecap:round;stroke-linejoin:round;filter:blur(2.5px);transform-box:view-box;transform-origin:50% 50%;animation:v31-pad-ripple 4.2s linear infinite;animation-play-state:paused;opacity:0}
+.v30-pad-aura .v31-pad-wave:nth-of-type(2){animation-delay:-2.1s}
 .v15-cinema[data-reveal="true"] .v30-pad-aura .v31-pad-wave{animation-play-state:running}
 @keyframes v31-pad-ripple{
  0%{transform:scale(1,1);opacity:0}
- 12%{transform:scale(1.022,1.078);opacity:.36}
- 55%{transform:scale(1.1,1.36);opacity:.18}
- 100%{transform:scale(1.18,1.65);opacity:0}
+ 18%{transform:scale(1.014,1.05);opacity:.2}
+ 58%{transform:scale(1.044,1.162);opacity:.1}
+ 100%{transform:scale(1.075,1.28);opacity:0}
 }
 @media(max-width:1050px){
  .v9-body .nx-footer-top{grid-template-columns:1fr 1fr!important;gap:22px 24px!important;padding-block:28px!important}
