@@ -1,0 +1,20 @@
+[
+  {
+    "name": "jubilee",
+    "width": 1920,
+    "height": 676,
+    "size": 1177842,
+    "sha256": "d3858fb2f7867ee9c8a8fa778e095d7ccbe7c5c229fad1e1056cbcd75e5917f3",
+    "protectedPhotoPixelsFromX": 706,
+    "maxProtectedPixelChange": 0
+  },
+  {
+    "name": "convocation",
+    "width": 1920,
+    "height": 676,
+    "size": 1603804,
+    "sha256": "14c061de77e6336ad5039cb8477b65a9b24398de1d8bc2484b87f26031158ed7",
+    "protectedPhotoPixelsFromX": 580,
+    "maxProtectedPixelChange": 0
+  }
+]

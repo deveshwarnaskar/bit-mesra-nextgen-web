@@ -49,6 +49,8 @@ export function CampusCinema() {
     const fitScene = () => {
       if (!stage || !scene) return;
       const { width, height } = stage.getBoundingClientRect();
+      const openingTop = element.getBoundingClientRect().top + window.scrollY;
+      element.style.setProperty("--opening-inset", `${Math.max(0, height - (window.innerHeight - openingTop))}px`);
       // Desktop uses the complete section canvas: no colored side gutters and
       // no cropped pad artwork. The control plane shares both scaling axes.
       const contain = width <= 700;
@@ -143,7 +145,6 @@ export function CampusCinema() {
       <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v17-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
         <source src="/media/cinematic/campus-blueprint-v17.mp4" type="video/mp4" />
       </video>
-      <div className="v9-hero-shade" />
       <div className="v9-opening v9-shell">
         <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1 aria-label="BIT Mesra"><span className="v16-hero-bit">BIT</span><span className="v16-hero-mesra">Mesra</span></h1>
         <div className="v9-opening-bottom"><span>RANCHI, JHARKHAND <i /> EST. 1955</span><Link href="/admissions" className="v9-cta">Apply Now <span><ArrowUpRight /></span></Link></div>

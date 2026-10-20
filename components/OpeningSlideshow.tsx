@@ -5,8 +5,8 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 const slides = [
-  { caption: "70 years · Platinum Jubilee Celebration", src: "jubilee.jpg", alt: "BIT Mesra platinum jubilee celebration", position: "center" },
-  { caption: "XXXV Convocation", src: "convocation.jpg", alt: "BIT Mesra convocation ceremony", position: "center" },
+  { caption: "70 years · Platinum Jubilee Celebration", src: "jubilee-clean-v18.png", alt: "BIT Mesra platinum jubilee celebration", position: "center" },
+  { caption: "XXXV Convocation", src: "convocation-clean-v18.png", alt: "BIT Mesra convocation ceremony", position: "center" },
   { src: "workshop.jpg", alt: "Students working in the mechanical engineering workshop", position: "center" },
   { src: "sunset.jpg", alt: "BIT Mesra campus and main building at sunset", position: "center" },
   { src: "students.jpg", alt: "Students walking along the palm-lined campus road", position: "center" },
@@ -50,7 +50,7 @@ export function OpeningSlideshow({notices}: {notices: Array<{title: string; date
   return <><div className="v9-opening-photo v11-opening-slideshow" ref={root} data-slide={active} onKeyDown={handleKeys} tabIndex={0} role="region" aria-label="BIT Mesra campus photographs; hover or focus to pause" aria-roledescription="slideshow">
     {slides.map((slide, index) => <div key={slide.src} className={`v11-opening-slide v16-slide${active === index ? " is-current" : ""}${"caption" in slide ? " v16-event-slide" : ""}`} aria-hidden={active !== index}>
       <Image src={`/media/slideshow-v11/${slide.src}`} alt={slide.alt} fill priority={index === 0} loading={index === 0 ? "eager" : "lazy"} sizes="100vw" quality={85} style={{objectPosition:slide.position}} />
-      {"caption" in slide ? <><div className="v16-event-shade" /><p className="v16-slide-caption">{slide.caption}</p></> : null}
+      {"caption" in slide ? <p className="v16-slide-caption">{slide.caption}</p> : null}
     </div>)}
     <Image src="/media/cinematic/campus-blueprint-v17-poster.jpg" alt="BIT Mesra main building and campus lawns" fill sizes="100vw" unoptimized loading="eager" className="v11-reduced-campus" />
   </div>
@@ -60,8 +60,8 @@ export function OpeningSlideshow({notices}: {notices: Array<{title: string; date
         <button type="button" className="v17-slide-edge v17-slide-next" aria-label="Next photograph" onClick={() => changeSlide(1)}><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg></span></button>
       </div>
       <aside className="v17-hero-notices" aria-label="Latest notices">
-        <span className="v17-notice-label"><i/> Notices</span>
-        <div className="v17-notice-headline"><span>{notices[notice].date}</span><Link href={`/search?q=${encodeURIComponent(notices[notice].title)}`}>{notices[notice].title}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></Link></div>
+        <span className="v17-notice-label">Announcement</span>
+        <div className="v17-notice-headline"><Link aria-label={`${notices[notice].date}: ${notices[notice].title}`} href={`/search?q=${encodeURIComponent(notices[notice].title)}`}>{notices[notice].title}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></Link></div>
         <div className="v17-notice-navigation"><span>{String(notice+1).padStart(2,"0")} / {String(notices.length).padStart(2,"0")}</span><button type="button" aria-label="Next notice" onClick={() => setNotice(value => (value+1)%notices.length)}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
       </aside>
     </>

@@ -1,0 +1,849 @@
+{
+  "layouts": [
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 998,
+        "top": 112,
+        "right": 1920,
+        "bottom": 1110,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1920,
+        "height": 82,
+        "top": 30,
+        "right": 1920,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1920,
+      "height": 1080,
+      "slide": "0",
+      "notice": {
+        "x": 0,
+        "y": 1022,
+        "width": 1920,
+        "height": 58,
+        "top": 1022,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      },
+      "apply": {
+        "x": 1495,
+        "y": 944,
+        "width": 185,
+        "height": 54,
+        "top": 944,
+        "right": 1680,
+        "bottom": 998,
+        "left": 1495
+      },
+      "hint": {
+        "x": 857.5234375,
+        "y": 1003,
+        "width": 204.953125,
+        "height": 15,
+        "top": 1003,
+        "right": 1062.4765625,
+        "bottom": 1018,
+        "left": 857.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(0, 48, 73)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 998,
+        "top": 112,
+        "right": 1920,
+        "bottom": 1110,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1920,
+        "height": 82,
+        "top": 30,
+        "right": 1920,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1920,
+      "height": 1080,
+      "slide": "1",
+      "notice": {
+        "x": 0,
+        "y": 1022,
+        "width": 1920,
+        "height": 58,
+        "top": 1022,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      },
+      "apply": {
+        "x": 1495,
+        "y": 944,
+        "width": 185,
+        "height": 54,
+        "top": 944,
+        "right": 1680,
+        "bottom": 998,
+        "left": 1495
+      },
+      "hint": {
+        "x": 857.5234375,
+        "y": 1003,
+        "width": 204.953125,
+        "height": 15,
+        "top": 1003,
+        "right": 1062.4765625,
+        "bottom": 1018,
+        "left": 857.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconvocation-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(255, 255, 255)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1440,
+        "height": 818,
+        "top": 112,
+        "right": 1440,
+        "bottom": 930,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1440,
+        "height": 82,
+        "top": 30,
+        "right": 1440,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1440,
+      "height": 900,
+      "slide": "0",
+      "notice": {
+        "x": 0,
+        "y": 842,
+        "width": 1440,
+        "height": 58,
+        "top": 842,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "apply": {
+        "x": 1199,
+        "y": 764,
+        "width": 185,
+        "height": 54,
+        "top": 764,
+        "right": 1384,
+        "bottom": 818,
+        "left": 1199
+      },
+      "hint": {
+        "x": 617.5234375,
+        "y": 823,
+        "width": 204.953125,
+        "height": 15,
+        "top": 823,
+        "right": 822.4765625,
+        "bottom": 838,
+        "left": 617.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(0, 48, 73)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1440,
+        "height": 818,
+        "top": 112,
+        "right": 1440,
+        "bottom": 930,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1440,
+        "height": 82,
+        "top": 30,
+        "right": 1440,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1440,
+      "height": 900,
+      "slide": "1",
+      "notice": {
+        "x": 0,
+        "y": 842,
+        "width": 1440,
+        "height": 58,
+        "top": 842,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "apply": {
+        "x": 1199,
+        "y": 764,
+        "width": 185,
+        "height": 54,
+        "top": 764,
+        "right": 1384,
+        "bottom": 818,
+        "left": 1199
+      },
+      "hint": {
+        "x": 617.5234375,
+        "y": 823,
+        "width": 204.953125,
+        "height": 15,
+        "top": 823,
+        "right": 822.4765625,
+        "bottom": 838,
+        "left": 617.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconvocation-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(255, 255, 255)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1100,
+        "height": 818,
+        "top": 112,
+        "right": 1100,
+        "bottom": 930,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1100,
+        "height": 82,
+        "top": 30,
+        "right": 1100,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1100,
+      "height": 900,
+      "slide": "0",
+      "notice": {
+        "x": 0,
+        "y": 842,
+        "width": 1100,
+        "height": 58,
+        "top": 842,
+        "right": 1100,
+        "bottom": 900,
+        "left": 0
+      },
+      "apply": {
+        "x": 879,
+        "y": 764,
+        "width": 185,
+        "height": 54,
+        "top": 764,
+        "right": 1064,
+        "bottom": 818,
+        "left": 879
+      },
+      "hint": {
+        "x": 447.5234375,
+        "y": 823,
+        "width": 204.953125,
+        "height": 15,
+        "top": 823,
+        "right": 652.4765625,
+        "bottom": 838,
+        "left": 447.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(0, 48, 73)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1100,
+        "height": 818,
+        "top": 112,
+        "right": 1100,
+        "bottom": 930,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1100,
+        "height": 82,
+        "top": 30,
+        "right": 1100,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1100,
+      "height": 900,
+      "slide": "1",
+      "notice": {
+        "x": 0,
+        "y": 842,
+        "width": 1100,
+        "height": 58,
+        "top": 842,
+        "right": 1100,
+        "bottom": 900,
+        "left": 0
+      },
+      "apply": {
+        "x": 879,
+        "y": 764,
+        "width": 185,
+        "height": 54,
+        "top": 764,
+        "right": 1064,
+        "bottom": 818,
+        "left": 879
+      },
+      "hint": {
+        "x": 447.5234375,
+        "y": 823,
+        "width": 204.953125,
+        "height": 15,
+        "top": 823,
+        "right": 652.4765625,
+        "bottom": 838,
+        "left": 447.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconvocation-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(255, 255, 255)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 390,
+        "height": 772,
+        "top": 72,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 72,
+        "top": 0,
+        "right": 390,
+        "bottom": 72,
+        "left": 0
+      },
+      "inset": "0px",
+      "width": 390,
+      "height": 844,
+      "slide": "0",
+      "notice": {
+        "x": 0,
+        "y": 776,
+        "width": 390,
+        "height": 68,
+        "top": 776,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "apply": {
+        "x": 18,
+        "y": 691,
+        "width": 175,
+        "height": 53,
+        "top": 691,
+        "right": 193,
+        "bottom": 744,
+        "left": 18
+      },
+      "hint": {
+        "x": 109.0234375,
+        "y": 757,
+        "width": 171.953125,
+        "height": 15,
+        "top": 757,
+        "right": 280.9765625,
+        "bottom": 772,
+        "left": 109.0234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(0, 48, 73)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 390,
+        "height": 772,
+        "top": 72,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 72,
+        "top": 0,
+        "right": 390,
+        "bottom": 72,
+        "left": 0
+      },
+      "inset": "0px",
+      "width": 390,
+      "height": 844,
+      "slide": "1",
+      "notice": {
+        "x": 0,
+        "y": 776,
+        "width": 390,
+        "height": 68,
+        "top": 776,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "apply": {
+        "x": 18,
+        "y": 691,
+        "width": 175,
+        "height": 53,
+        "top": 691,
+        "right": 193,
+        "bottom": 744,
+        "left": 18
+      },
+      "hint": {
+        "x": 109.0234375,
+        "y": 757,
+        "width": 171.953125,
+        "height": 15,
+        "top": 757,
+        "right": 280.9765625,
+        "bottom": 772,
+        "left": 109.0234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconvocation-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(255, 255, 255)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 320,
+        "height": 700,
+        "top": 72,
+        "right": 320,
+        "bottom": 772,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 72,
+        "top": 0,
+        "right": 320,
+        "bottom": 72,
+        "left": 0
+      },
+      "inset": "12px",
+      "width": 320,
+      "height": 760,
+      "slide": "0",
+      "notice": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "apply": {
+        "x": 18,
+        "y": 619,
+        "width": 175,
+        "height": 53,
+        "top": 619,
+        "right": 193,
+        "bottom": 672,
+        "left": 18
+      },
+      "hint": {
+        "x": 74.0234375,
+        "y": 673,
+        "width": 171.953125,
+        "height": 15,
+        "top": 673,
+        "right": 245.9765625,
+        "bottom": 688,
+        "left": 74.0234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(0, 48, 73)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 320,
+        "height": 700,
+        "top": 72,
+        "right": 320,
+        "bottom": 772,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 72,
+        "top": 0,
+        "right": 320,
+        "bottom": 72,
+        "left": 0
+      },
+      "inset": "12px",
+      "width": 320,
+      "height": 760,
+      "slide": "1",
+      "notice": {
+        "x": 0,
+        "y": 692,
+        "width": 320,
+        "height": 68,
+        "top": 692,
+        "right": 320,
+        "bottom": 760,
+        "left": 0
+      },
+      "apply": {
+        "x": 18,
+        "y": 619,
+        "width": 175,
+        "height": 53,
+        "top": 619,
+        "right": 193,
+        "bottom": 672,
+        "left": 18
+      },
+      "hint": {
+        "x": 74.0234375,
+        "y": 673,
+        "width": 171.953125,
+        "height": 15,
+        "top": 673,
+        "right": 245.9765625,
+        "bottom": 688,
+        "left": 74.0234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fconvocation-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(255, 255, 255)"
+    },
+    {
+      "stage": {
+        "x": 0,
+        "y": 112,
+        "width": 1440,
+        "height": 818,
+        "top": 112,
+        "right": 1440,
+        "bottom": 930,
+        "left": 0
+      },
+      "header": {
+        "x": 0,
+        "y": 30,
+        "width": 1440,
+        "height": 82,
+        "top": 30,
+        "right": 1440,
+        "bottom": 112,
+        "left": 0
+      },
+      "inset": "30px",
+      "width": 1440,
+      "height": 900,
+      "slide": "0",
+      "notice": {
+        "x": 0,
+        "y": 842,
+        "width": 1440,
+        "height": 58,
+        "top": 842,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      },
+      "apply": {
+        "x": 1199,
+        "y": 764,
+        "width": 185,
+        "height": 54,
+        "top": 764,
+        "right": 1384,
+        "bottom": 818,
+        "left": 1199
+      },
+      "hint": {
+        "x": 617.5234375,
+        "y": 823,
+        "width": 204.953125,
+        "height": 15,
+        "top": 823,
+        "right": 822.4765625,
+        "bottom": 838,
+        "left": 617.5234375
+      },
+      "overflow": false,
+      "shadeElements": 0,
+      "imageFilter": "none",
+      "imageOpacity": "1",
+      "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+      "headingColor": "rgb(0, 48, 73)"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Students Induction Programme MO-2026",
+      "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+      "label": "15.09.2026: Students Induction Programme MO-2026"
+    },
+    {
+      "title": "Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates",
+      "href": "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+      "label": "15.10.2026: Special Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates"
+    },
+    {
+      "title": "Admission Closure Notice AY MO-2024",
+      "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+      "label": "14.07.2023: Admission Closure Notice AY MO-2024"
+    },
+    {
+      "title": "List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates",
+      "href": "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+      "label": "30.07.2026: List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates"
+    },
+    {
+      "title": "Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF",
+      "href": "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+      "label": "13.08.2026: Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF"
+    },
+    {
+      "title": "Admission Closure Notice AY MO-2022",
+      "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+      "label": "12.12.2022: Admission Closure Notice AY MO-2022"
+    }
+  ],
+  "errors": [],
+  "lastLayout": {
+    "stage": {
+      "x": 0,
+      "y": 112,
+      "width": 1440,
+      "height": 818,
+      "top": 112,
+      "right": 1440,
+      "bottom": 930,
+      "left": 0
+    },
+    "header": {
+      "x": 0,
+      "y": 30,
+      "width": 1440,
+      "height": 82,
+      "top": 30,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "inset": "30px",
+    "width": 1440,
+    "height": 900,
+    "slide": "0",
+    "notice": {
+      "x": 0,
+      "y": 842,
+      "width": 1440,
+      "height": 58,
+      "top": 842,
+      "right": 1440,
+      "bottom": 900,
+      "left": 0
+    },
+    "apply": {
+      "x": 1199,
+      "y": 764,
+      "width": 185,
+      "height": 54,
+      "top": 764,
+      "right": 1384,
+      "bottom": 818,
+      "left": 1199
+    },
+    "hint": {
+      "x": 617.5234375,
+      "y": 823,
+      "width": 204.953125,
+      "height": 15,
+      "top": 823,
+      "right": 822.4765625,
+      "bottom": 838,
+      "left": 617.5234375
+    },
+    "overflow": false,
+    "shadeElements": 0,
+    "imageFilter": "none",
+    "imageOpacity": "1",
+    "src": "/_next/image?url=%2Fmedia%2Fslideshow-v11%2Fjubilee-clean-v18.png&w=3840&q=75",
+    "headingColor": "rgb(0, 48, 73)"
+  },
+  "pads": {
+    "time": 9.995,
+    "progress": "0.900",
+    "fit": "fill",
+    "pads": [
+      {
+        "label": "Our Vision",
+        "center": {
+          "x": 393.984375,
+          "y": 943.234375
+        },
+        "size": {
+          "width": 396,
+          "height": 114.578125
+        },
+        "expected": {
+          "x": 393,
+          "y": 943.237037037037,
+          "width": 398,
+          "height": 114.58518518518518
+        },
+        "error": 0.9843785994556089,
+        "inViewport": true,
+        "hittable": true
+      },
+      {
+        "label": "Our Mission",
+        "center": {
+          "x": 960,
+          "y": 942.3125
+        },
+        "size": {
+          "width": 360,
+          "height": 112.734375
+        },
+        "expected": {
+          "x": 961,
+          "y": 943.237037037037,
+          "width": 358,
+          "height": 114.58518518518518
+        },
+        "error": 1.3618989437007256,
+        "inViewport": true,
+        "hittable": true
+      },
+      {
+        "label": "Our History",
+        "center": {
+          "x": 1527.984375,
+          "y": 942.3125
+        },
+        "size": {
+          "width": 399.984375,
+          "height": 112.734375
+        },
+        "expected": {
+          "x": 1529,
+          "y": 943.237037037037,
+          "width": 402,
+          "height": 114.58518518518518
+        },
+        "error": 1.3734128561645809,
+        "inViewport": true,
+        "hittable": true
+      }
+    ]
+  },
+  "pass": true
+}
