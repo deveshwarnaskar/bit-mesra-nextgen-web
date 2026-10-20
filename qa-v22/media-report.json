@@ -1,0 +1,23 @@
+{
+  "frames": 240,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "missionChangedRegion": {
+    "x": 906,
+    "y": 786,
+    "width": 113,
+    "height": 120
+  },
+  "missionFirstChangedTime": 7.375,
+  "original": "public/media/cinematic/campus-blueprint-v15.mp4",
+  "output": "public/media/cinematic/campus-blueprint-v22.mp4",
+  "watermark": {
+    "x": 1699,
+    "y": 859,
+    "width": 84,
+    "height": 82,
+    "changedPixelsPerFrame": 2339,
+    "method": "Inverse compositing with temporally consistent narrow-edge texture restoration; no blur filter"
+  }
+}
