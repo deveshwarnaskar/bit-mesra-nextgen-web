@@ -1,0 +1,416 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "height": 864,
+      "states": [
+        {
+          "sectionBottom": 463.953125,
+          "cardBottom": 449.8484802246094,
+          "right": 1514.2861328125,
+          "selected": "Mesra",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 463.953125,
+          "cardBottom": 449.8484802246094,
+          "right": 1514.2861328125,
+          "selected": "Patna",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 463.953125,
+          "cardBottom": 449.8484802246094,
+          "right": 1514.2861328125,
+          "selected": "Jaipur",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 463.953125,
+          "cardBottom": 449.8484802246094,
+          "right": 1514.2861328125,
+          "selected": "Deoghar",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 463.953125,
+          "cardBottom": 449.8484802246094,
+          "right": 1514.2861328125,
+          "selected": "Noida",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 463.953125,
+          "cardBottom": 449.8484802246094,
+          "right": 1514.2861328125,
+          "selected": "Kolkata",
+          "overflow": 0
+        }
+      ],
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1102
+        },
+        {
+          "id": "welcome",
+          "height": 349
+        },
+        {
+          "id": "admissions",
+          "height": 375
+        },
+        {
+          "id": "programmes",
+          "height": 327
+        },
+        {
+          "id": "research",
+          "height": 450
+        },
+        {
+          "id": "campuses",
+          "height": 362
+        },
+        {
+          "id": "events",
+          "height": 443
+        },
+        {
+          "id": "happenings",
+          "height": 453
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 650,
+      "states": [
+        {
+          "sectionBottom": 457.03125,
+          "cardBottom": 435.65228271484375,
+          "right": 1344.738525390625,
+          "selected": "Mesra",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 457.03125,
+          "cardBottom": 435.65228271484375,
+          "right": 1344.738525390625,
+          "selected": "Patna",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 457.03125,
+          "cardBottom": 435.65228271484375,
+          "right": 1344.738525390625,
+          "selected": "Jaipur",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 457.03125,
+          "cardBottom": 435.65228271484375,
+          "right": 1344.738525390625,
+          "selected": "Deoghar",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 457.03125,
+          "cardBottom": 435.65228271484375,
+          "right": 1344.738525390625,
+          "selected": "Noida",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 457.03125,
+          "cardBottom": 435.65228271484375,
+          "right": 1344.738525390625,
+          "selected": "Kolkata",
+          "overflow": 0
+        }
+      ],
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 888
+        },
+        {
+          "id": "welcome",
+          "height": 384
+        },
+        {
+          "id": "admissions",
+          "height": 368
+        },
+        {
+          "id": "programmes",
+          "height": 310
+        },
+        {
+          "id": "research",
+          "height": 443
+        },
+        {
+          "id": "campuses",
+          "height": 355
+        },
+        {
+          "id": "events",
+          "height": 429
+        },
+        {
+          "id": "happenings",
+          "height": 439
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "states": [
+        {
+          "sectionBottom": 423.046875,
+          "cardBottom": 404.267822265625,
+          "right": 1016.3638305664062,
+          "selected": "Mesra",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 423.046875,
+          "cardBottom": 404.267822265625,
+          "right": 1016.3638305664062,
+          "selected": "Patna",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 423.046875,
+          "cardBottom": 404.267822265625,
+          "right": 1016.3638305664062,
+          "selected": "Jaipur",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 423.046875,
+          "cardBottom": 404.267822265625,
+          "right": 1016.3638305664062,
+          "selected": "Deoghar",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 423.046875,
+          "cardBottom": 404.267822265625,
+          "right": 1016.3638305664062,
+          "selected": "Noida",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 423.046875,
+          "cardBottom": 404.267822265625,
+          "right": 1016.3638305664062,
+          "selected": "Kolkata",
+          "overflow": 0
+        }
+      ],
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1006
+        },
+        {
+          "id": "welcome",
+          "height": 357
+        },
+        {
+          "id": "admissions",
+          "height": 370
+        },
+        {
+          "id": "programmes",
+          "height": 328
+        },
+        {
+          "id": "research",
+          "height": 452
+        },
+        {
+          "id": "campuses",
+          "height": 321
+        },
+        {
+          "id": "events",
+          "height": 425
+        },
+        {
+          "id": "happenings",
+          "height": 451
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "states": [
+        {
+          "sectionBottom": 472.671875,
+          "cardBottom": 458.67181396484375,
+          "right": 1752.952392578125,
+          "selected": "Mesra",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 472.671875,
+          "cardBottom": 458.67181396484375,
+          "right": 1752.952392578125,
+          "selected": "Patna",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 472.671875,
+          "cardBottom": 458.67181396484375,
+          "right": 1752.952392578125,
+          "selected": "Jaipur",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 472.671875,
+          "cardBottom": 458.67181396484375,
+          "right": 1752.952392578125,
+          "selected": "Deoghar",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 472.671875,
+          "cardBottom": 458.67181396484375,
+          "right": 1752.952392578125,
+          "selected": "Noida",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 472.671875,
+          "cardBottom": 458.67181396484375,
+          "right": 1752.952392578125,
+          "selected": "Kolkata",
+          "overflow": 0
+        }
+      ],
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1318
+        },
+        {
+          "id": "welcome",
+          "height": 358
+        },
+        {
+          "id": "admissions",
+          "height": 384
+        },
+        {
+          "id": "programmes",
+          "height": 336
+        },
+        {
+          "id": "research",
+          "height": 455
+        },
+        {
+          "id": "campuses",
+          "height": 371
+        },
+        {
+          "id": "events",
+          "height": 449
+        },
+        {
+          "id": "happenings",
+          "height": 459
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "states": [
+        {
+          "sectionBottom": 530.453125,
+          "cardBottom": 465.2292785644531,
+          "right": 381.8365478515625,
+          "selected": "Mesra",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 530.453125,
+          "cardBottom": 465.2292785644531,
+          "right": 381.8365478515625,
+          "selected": "Patna",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 530.453125,
+          "cardBottom": 465.2292785644531,
+          "right": 381.8365478515625,
+          "selected": "Jaipur",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 530.453125,
+          "cardBottom": 465.2292785644531,
+          "right": 381.8365478515625,
+          "selected": "Deoghar",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 530.453125,
+          "cardBottom": 465.2292785644531,
+          "right": 381.8365478515625,
+          "selected": "Noida",
+          "overflow": 0
+        },
+        {
+          "sectionBottom": 530.453125,
+          "cardBottom": 465.2292785644531,
+          "right": 381.8365478515625,
+          "selected": "Kolkata",
+          "overflow": 0
+        }
+      ],
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1092
+        },
+        {
+          "id": "welcome",
+          "height": 537
+        },
+        {
+          "id": "admissions",
+          "height": 665
+        },
+        {
+          "id": "programmes",
+          "height": 511
+        },
+        {
+          "id": "research",
+          "height": 624
+        },
+        {
+          "id": "campuses",
+          "height": 442
+        },
+        {
+          "id": "events",
+          "height": 509
+        },
+        {
+          "id": "happenings",
+          "height": 523
+        }
+      ]
+    }
+  ],
+  "pass": true
+}

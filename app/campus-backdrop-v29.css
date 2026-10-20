@@ -14,3 +14,14 @@
 .v9-campuses .v14-campus-postcard[data-selected="true"]:hover{box-shadow:0 25px 35px #001b2b55}
 .v9-campuses .v14-campus-selectors button[aria-pressed="true"]{color:var(--v9-blue);box-shadow:0 3px 15px #00162426}
 .v9-campuses .v14-campus-arrow{color:var(--v9-blue);box-shadow:0 3px 12px #00162426}
+
+/* Leave room for the outer postcard's rotated lower edge. */
+@media(min-width:1101px){
+ .v9-campuses .v14-campus-stage{height:282px}
+}
+@media(min-width:761px) and (max-width:1100px){
+ .v9-campuses .v14-campus-stage{height:246px}
+}
+@media(min-width:761px) and (max-width:1600px){
+ .v9-campuses .v14-campus-stage{margin-right:36px}
+}
