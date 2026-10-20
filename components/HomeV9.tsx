@@ -49,7 +49,7 @@ function EnquiryDialog(){
 export function HomeV9(){
  const root=useRef<HTMLDivElement>(null);
  const [researchView,setResearchView]=useState<"grants"|"areas">("grants");
- const [research,setResearch]=useState(0),[tab,setTab]=useState<"Blog"|"Vlog"|"Gallery">("Blog");
+ const [research,setResearch]=useState(0);
  useGSAP(()=>{
   const mm=gsap.matchMedia();
   mm.add("(prefers-reduced-motion: no-preference)",()=>{
@@ -73,10 +73,27 @@ export function HomeV9(){
 
   <section className="v9-events v9-shell v12-flow-section" id="events" aria-labelledby="v9-events-title"><AuroraBackground variant="ribbons" /><div className="v9-section-top v9-reveal"><h2 id="v9-events-title"><small>Upcoming</small>Events<span>.</span></h2><Link href="/search?q=events" className="v9-link">More <ArrowUpRight/></Link></div><MotionGallery label="events" className="v9-event-grid">{source.events.map((e,i)=><Link href={"/search?q="+encodeURIComponent(e.title)} key={i} className="v9-event"><div className="v9-event-image"><Image src={e.image} alt="" fill sizes="25vw"/><div className="v9-event-date"><strong>{e.day}</strong><span>{e.month}</span></div></div><h3>{e.title}</h3><p>{e.date}</p><div><span>BIT Mesra, Ranchi</span><ArrowUpRight/></div></Link>)}</MotionGallery></section>
 
-  <section className="v9-happenings v12-flow-section" id="happenings" aria-labelledby="v9-happenings-title"><AuroraBackground variant="ribbons" /><div className="v9-shell"><div className="v9-section-top v9-reveal"><h2 id="v9-happenings-title"><small>Whats Happening at</small>BIT Mesra<span>.</span></h2><div className="v9-tabs" role="tablist" aria-label="Happenings categories" onKeyDown={e=>{const options=["Blog","Vlog","Gallery"] as const;let n=options.indexOf(tab);if(e.key==="ArrowRight")n=(n+1)%3;else if(e.key==="ArrowLeft")n=(n+2)%3;else if(e.key==="Home")n=0;else if(e.key==="End")n=2;else return;e.preventDefault();setTab(options[n]);document.getElementById("tab-"+options[n])?.focus();}}>{(["Blog","Vlog","Gallery"] as const).map(t=><button key={t} role="tab" id={"tab-"+t} tabIndex={tab===t?0:-1} aria-selected={tab===t} aria-controls="v9-happenings-panel" onClick={()=>setTab(t)}>{t}<span/></button>)}</div></div><MotionGallery panelId="v9-happenings-panel" labelledBy={"tab-"+tab} label="happenings" className="v9-happening-grid" key={tab}>
-   {tab==="Blog"?source.blogs.map(b=><Link className="v9-story" href={b.href} key={b.href}><div className="v9-story-photo"><Image src={b.image} alt="" fill sizes="25vw"/><span><ArrowUpRight/></span></div><small>{b.date} · Mesra, Ranchi (India)</small><p>{b.copy}</p><span className="v9-story-more">Know More <ArrowUpRight/></span></Link>):null}
-   {tab==="Gallery"?source.gallery.map(g=><Link className="v9-story v9-gallery-story" href={g.href} key={g.href}><div className="v9-story-photo"><Image src={g.image} alt={g.title} fill sizes="25vw"/><span><ArrowUpRight/></span></div><h3>{g.title}</h3></Link>):null}
-   {tab==="Vlog"?source.vlogs.map(v=><a className="v9-story v9-vlog-story" href={v.href} target="_blank" rel="noreferrer" key={v.id}><div className="v9-story-photo"><Image src={"/media/prototype/vlog-"+v.id+".jpg"} alt="" fill sizes="25vw"/><span><Play weight="fill"/></span></div><h3>{v.title}</h3></a>):null}
-  </MotionGallery></div></section>
+  <section className="v9-happenings v12-flow-section" id="happenings" aria-labelledby="v9-happenings-title"><AuroraBackground variant="ribbons" /><div className="v9-shell"><div className="v9-section-top v9-reveal"><h2 id="v9-happenings-title"><small>Whats Happening at</small>BIT Mesra<span>.</span></h2></div>
+   <div className="v36-happening-rows">
+    <section className="v36-happening-group" aria-labelledby="happenings-blog-title">
+     <h3 className="v36-happening-heading" id="happenings-blog-title">Blog</h3>
+     <MotionGallery labelledBy="happenings-blog-title" label="blog posts" className="v9-happening-grid">
+      {source.blogs.map(b=><Link className="v9-story" href={b.href} key={b.href}><div className="v9-story-photo"><Image src={b.image} alt="" fill sizes="25vw"/><span><ArrowUpRight/></span></div><small>{b.date} · Mesra, Ranchi (India)</small><p>{b.copy}</p><span className="v9-story-more">Know More <ArrowUpRight/></span></Link>)}
+     </MotionGallery>
+    </section>
+    <section className="v36-happening-group" aria-labelledby="happenings-vlog-title">
+     <h3 className="v36-happening-heading" id="happenings-vlog-title">Vlog</h3>
+     <MotionGallery labelledBy="happenings-vlog-title" label="vlogs" className="v9-happening-grid">
+      {source.vlogs.map(v=><a className="v9-story v9-vlog-story" href={v.href} target="_blank" rel="noreferrer" key={v.id}><div className="v9-story-photo"><Image src={"/media/prototype/vlog-"+v.id+".jpg"} alt="" fill sizes="25vw"/><span><Play weight="fill"/></span></div><h3>{v.title}</h3></a>)}
+     </MotionGallery>
+    </section>
+    <section className="v36-happening-group" aria-labelledby="happenings-gallery-title">
+     <h3 className="v36-happening-heading" id="happenings-gallery-title">Gallery</h3>
+     <MotionGallery labelledBy="happenings-gallery-title" label="gallery photos" className="v9-happening-grid">
+      {source.gallery.map(g=><Link className="v9-story v9-gallery-story" href={g.href} key={g.href}><div className="v9-story-photo"><Image src={g.image} alt={g.title} fill sizes="25vw"/><span><ArrowUpRight/></span></div><h3>{g.title}</h3></Link>)}
+     </MotionGallery>
+    </section>
+   </div>
+  </div></section>
  </div>;
 }

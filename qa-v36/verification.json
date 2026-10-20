@@ -1,0 +1,975 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1366,
+      "height": 650,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 888
+        },
+        {
+          "id": "welcome",
+          "height": 384
+        },
+        {
+          "id": "admissions",
+          "height": 368
+        },
+        {
+          "id": "programmes",
+          "height": 310
+        },
+        {
+          "id": "research",
+          "height": 443
+        },
+        {
+          "id": "campuses",
+          "height": 355
+        },
+        {
+          "id": "events",
+          "height": 415
+        },
+        {
+          "id": "happenings",
+          "height": 1134
+        }
+      ],
+      "equippedLink": {
+        "label": "Know More ",
+        "href": "/student-life",
+        "visibility": "visible",
+        "bottom": 307.34375,
+        "containerBottom": 307.34375
+      },
+      "eventFit": [
+        {
+          "text": "11DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "07JAN22nd IASSH Annual International Conference on",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECCall For Papers International Conference on C",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 258
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd Interna",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on worksho",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 220
+        },
+        {
+          "text": "Platinum Jubilee Celebration Year | Highlights of ",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 197
+        },
+        {
+          "text": "Life at BIT Mesra: Breath-taking moments at BIT Me",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "Cutting-Edge Research at BIT Mesra.",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Watch Live! XXXIV Convocation of BIT Mesra  | Nove",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "World Earth Day 2026",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "RACEE 2026",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "XXXIV Convocation",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Platinum Jubilee Celebration",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        }
+      ],
+      "groups": [
+        {
+          "label": "Blog",
+          "top": 181.34375,
+          "bottom": 541.734375,
+          "width": 1254,
+          "cards": 4,
+          "cardWidth": 315,
+          "headingId": "happenings-blog-title",
+          "regionLabel": "happenings-blog-title",
+          "hrefs": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48"
+          ]
+        },
+        {
+          "label": "Vlog",
+          "top": 557.734375,
+          "bottom": 872.125,
+          "width": 1254,
+          "cards": 4,
+          "cardWidth": 315,
+          "headingId": "happenings-vlog-title",
+          "regionLabel": "happenings-vlog-title",
+          "hrefs": [
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          ]
+        },
+        {
+          "label": "Gallery",
+          "top": 888.125,
+          "bottom": 1202.515625,
+          "width": 1254,
+          "cards": 4,
+          "cardWidth": 315,
+          "headingId": "happenings-gallery-title",
+          "regionLabel": "happenings-gallery-title",
+          "hrefs": [
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ],
+      "cardFit": [
+        {
+          "text": "11DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "07JAN22nd IASSH Annual International Conference on",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECCall For Papers International Conference on C",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 258
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd Interna",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on worksho",
+          "height": 276,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 220
+        },
+        {
+          "text": "Platinum Jubilee Celebration Year | Highlights of ",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 197
+        },
+        {
+          "text": "Life at BIT Mesra: Breath-taking moments at BIT Me",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "Cutting-Edge Research at BIT Mesra.",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Watch Live! XXXIV Convocation of BIT Mesra  | Nove",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "World Earth Day 2026",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "RACEE 2026",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "XXXIV Convocation",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Platinum Jubilee Celebration",
+          "height": 230,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1006
+        },
+        {
+          "id": "welcome",
+          "height": 357
+        },
+        {
+          "id": "admissions",
+          "height": 370
+        },
+        {
+          "id": "programmes",
+          "height": 328
+        },
+        {
+          "id": "research",
+          "height": 452
+        },
+        {
+          "id": "campuses",
+          "height": 321
+        },
+        {
+          "id": "events",
+          "height": 411
+        },
+        {
+          "id": "happenings",
+          "height": 1270
+        }
+      ],
+      "equippedLink": {
+        "label": "Know More ",
+        "href": "/student-life",
+        "visibility": "visible",
+        "bottom": 320.75,
+        "containerBottom": 323.53125
+      },
+      "eventFit": [
+        {
+          "text": "11DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "07JAN22nd IASSH Annual International Conference on",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECCall For Papers International Conference on C",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd Interna",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on worksho",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 220
+        },
+        {
+          "text": "Platinum Jubilee Celebration Year | Highlights of ",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "Life at BIT Mesra: Breath-taking moments at BIT Me",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "Cutting-Edge Research at BIT Mesra.",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Watch Live! XXXIV Convocation of BIT Mesra  | Nove",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "World Earth Day 2026",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "RACEE 2026",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "XXXIV Convocation",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Platinum Jubilee Celebration",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        }
+      ],
+      "groups": [
+        {
+          "label": "Blog",
+          "top": 175.6875,
+          "bottom": 552.078125,
+          "width": 952,
+          "cards": 4,
+          "cardWidth": 365,
+          "headingId": "happenings-blog-title",
+          "regionLabel": "happenings-blog-title",
+          "hrefs": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48"
+          ]
+        },
+        {
+          "label": "Vlog",
+          "top": 568.078125,
+          "bottom": 944.46875,
+          "width": 952,
+          "cards": 4,
+          "cardWidth": 365,
+          "headingId": "happenings-vlog-title",
+          "regionLabel": "happenings-vlog-title",
+          "hrefs": [
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          ]
+        },
+        {
+          "label": "Gallery",
+          "top": 960.46875,
+          "bottom": 1336.859375,
+          "width": 952,
+          "cards": 4,
+          "cardWidth": 365,
+          "headingId": "happenings-gallery-title",
+          "regionLabel": "happenings-gallery-title",
+          "hrefs": [
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ],
+      "cardFit": [
+        {
+          "text": "11DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "07JAN22nd IASSH Annual International Conference on",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECCall For Papers International Conference on C",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "17DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 252,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 229
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd Interna",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 239
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on worksho",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 220
+        },
+        {
+          "text": "Platinum Jubilee Celebration Year | Highlights of ",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "Life at BIT Mesra: Breath-taking moments at BIT Me",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "Cutting-Edge Research at BIT Mesra.",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Watch Live! XXXIV Convocation of BIT Mesra  | Nove",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 174
+        },
+        {
+          "text": "World Earth Day 2026",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "RACEE 2026",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "XXXIV Convocation",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        },
+        {
+          "text": "Platinum Jubilee Celebration",
+          "height": 292,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 150
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1092
+        },
+        {
+          "id": "welcome",
+          "height": 537
+        },
+        {
+          "id": "admissions",
+          "height": 665
+        },
+        {
+          "id": "programmes",
+          "height": 511
+        },
+        {
+          "id": "research",
+          "height": 624
+        },
+        {
+          "id": "campuses",
+          "height": 442
+        },
+        {
+          "id": "events",
+          "height": 495
+        },
+        {
+          "id": "happenings",
+          "height": 1202
+        }
+      ],
+      "equippedLink": {
+        "label": "Know More ",
+        "href": "/student-life",
+        "visibility": "visible",
+        "bottom": 440.171875,
+        "containerBottom": 486.171875
+      },
+      "eventFit": [
+        {
+          "text": "11DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "07JAN22nd IASSH Annual International Conference on",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "17DECCall For Papers International Conference on C",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "17DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 288
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 267
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd Interna",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 288
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on worksho",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 267
+        },
+        {
+          "text": "Platinum Jubilee Celebration Year | Highlights of ",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 220
+        },
+        {
+          "text": "Life at BIT Mesra: Breath-taking moments at BIT Me",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 197
+        },
+        {
+          "text": "Cutting-Edge Research at BIT Mesra.",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "Watch Live! XXXIV Convocation of BIT Mesra  | Nove",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 197
+        },
+        {
+          "text": "World Earth Day 2026",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "RACEE 2026",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "XXXIV Convocation",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "Platinum Jubilee Celebration",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        }
+      ],
+      "groups": [
+        {
+          "label": "Blog",
+          "top": 170.796875,
+          "bottom": 554.875,
+          "width": 354,
+          "cards": 4,
+          "cardWidth": 299,
+          "headingId": "happenings-blog-title",
+          "regionLabel": "happenings-blog-title",
+          "hrefs": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48"
+          ]
+        },
+        {
+          "label": "Vlog",
+          "top": 570.875,
+          "bottom": 905.265625,
+          "width": 354,
+          "cards": 4,
+          "cardWidth": 299,
+          "headingId": "happenings-vlog-title",
+          "regionLabel": "happenings-vlog-title",
+          "hrefs": [
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          ]
+        },
+        {
+          "label": "Gallery",
+          "top": 921.265625,
+          "bottom": 1255.65625,
+          "width": 354,
+          "cards": 4,
+          "cardWidth": 299,
+          "headingId": "happenings-gallery-title",
+          "regionLabel": "happenings-gallery-title",
+          "hrefs": [
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ],
+      "cardFit": [
+        {
+          "text": "11DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "07JAN22nd IASSH Annual International Conference on",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "17DECCall For Papers International Conference on C",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "17DECWorkshop on Computational Oncology (WoCon-202",
+          "height": 272,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 254
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 288
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 267
+        },
+        {
+          "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd Interna",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 288
+        },
+        {
+          "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on worksho",
+          "height": 300,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 267
+        },
+        {
+          "text": "Platinum Jubilee Celebration Year | Highlights of ",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 220
+        },
+        {
+          "text": "Life at BIT Mesra: Breath-taking moments at BIT Me",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 197
+        },
+        {
+          "text": "Cutting-Edge Research at BIT Mesra.",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "Watch Live! XXXIV Convocation of BIT Mesra  | Nove",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 197
+        },
+        {
+          "text": "World Earth Day 2026",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "RACEE 2026",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "XXXIV Convocation",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        },
+        {
+          "text": "Platinum Jubilee Celebration",
+          "height": 250,
+          "overflow": 0,
+          "clipped": false,
+          "lastBottom": 173
+        }
+      ]
+    }
+  ],
+  "pass": true
+}

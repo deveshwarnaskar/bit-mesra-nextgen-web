@@ -15,6 +15,7 @@ import "./balanced-density-v25.css";
 import "./compact-scale-v27.css";
 import "./campus-backdrop-v29.css";
 import "./blue-sections-aura-v30.css";
+import "./open-happenings-v36.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 

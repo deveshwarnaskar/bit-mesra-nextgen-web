@@ -1,0 +1,15 @@
+/* Keep the original full-width rails and cards; expose all three categories as rows. */
+#happenings .v36-happening-rows{display:grid;gap:16px}
+#happenings .v36-happening-group{min-width:0}
+#happenings .v36-happening-heading{display:table;margin:0 auto 2px;padding:5px 18px;border-radius:999px;background:var(--v9-red);color:#fff;font-family:var(--v9-display);font-size:16px;font-weight:500;line-height:1.4;letter-spacing:-.02em}
+#happenings .v36-happening-group .v14-gallery-controls{margin-top:0}
+/* Match the existing Welcome link, without changing its copy or typography. */
+.v24-equipped>.v9-link{margin-top:15px}
+/* Trim only the information area below Upcoming Events images. */
+#events .v14-gallery-depth>.v9-event{min-height:252px}
+#events .v14-gallery-depth .v9-event h3{min-height:48px}
+#events .v14-gallery-depth .v9-event>p{margin-top:6px}
+#events .v14-gallery-depth .v9-event>div:last-child{padding-top:6px;margin-top:6px}
+@media(max-width:760px){
+ #events .v14-gallery-depth>.v9-event{min-height:272px}
+}

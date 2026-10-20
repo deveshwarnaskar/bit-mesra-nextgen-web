@@ -17,7 +17,7 @@ export function WelcomeInfo({ welcome }: { welcome: string }) {
     </div>
     <aside id="welcome-equipped" aria-labelledby="welcome-equipped-title" className={"v24-equipped v9-reveal " + (panel === "equipped" ? "is-current" : "")}>
       <div className="v24-equipped-heading"><span><Sparkle weight="duotone" aria-hidden="true" /></span><h3 id="welcome-equipped-title">{grants.equipped.title}</h3></div>
-      <p>{grants.equipped.copy}</p>
+      <p>{grants.equipped.copy}</p><Link href="/student-life" className="v9-link" aria-label="Know more about campus facilities">Know More <ArrowUpRight aria-hidden="true" /></Link>
     </aside>
   </div>;
 }
