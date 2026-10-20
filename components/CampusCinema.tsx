@@ -142,8 +142,8 @@ export function CampusCinema() {
   return <section className="v9-cinema v15-cinema v16-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
     <div className="v9-cinema-stage">
       <OpeningSlideshow notices={source.notices} />
-      <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v22-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
-        <source src="/media/cinematic/campus-blueprint-v22.mp4" type="video/mp4" />
+      <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v23-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
+        <source src="/media/cinematic/campus-blueprint-v23.mp4" type="video/mp4" />
       </video>
       <div className="v9-opening v9-shell">
         <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1 aria-label="BIT Mesra"><span className="v16-hero-bit">BIT</span><span className="v16-hero-mesra">Mesra</span></h1>

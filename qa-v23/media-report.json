@@ -1,0 +1,23 @@
+{
+    "frames":  240,
+    "width":  1920,
+    "height":  1080,
+    "fps":  24,
+    "missionChangedRegion":  {
+                                 "x":  906,
+                                 "y":  786,
+                                 "width":  113,
+                                 "height":  120
+                             },
+    "missionFirstChangedTime":  7.375,
+    "original":  "public/media/cinematic/campus-blueprint-v15.mp4",
+    "output":  "public/media/cinematic/campus-blueprint-v23.mp4",
+    "watermark":  {
+                      "x":  1696,
+                      "y":  856,
+                      "width":  90,
+                      "height":  88,
+                      "changedPixelsPerFrame":  2968,
+                      "method":  "Complete watermark footprint replaced using fixed clean-texture source maps; harmonic canvas fill and stage crossfades; no blur filter"
+                  }
+}
