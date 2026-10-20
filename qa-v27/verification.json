@@ -1,0 +1,132 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "height": 4671,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1208
+        },
+        {
+          "id": "welcome",
+          "height": 384
+        },
+        {
+          "id": "admissions",
+          "height": 368
+        },
+        {
+          "id": "programmes",
+          "height": 310
+        },
+        {
+          "id": "research",
+          "height": 458
+        },
+        {
+          "id": "campuses",
+          "height": 319
+        },
+        {
+          "id": "events",
+          "height": 471
+        },
+        {
+          "id": "happenings",
+          "height": 471
+        }
+      ],
+      "headingFont": "46.444px",
+      "bodyFont": "12px",
+      "before": 5103,
+      "reduction": 432
+    },
+    {
+      "height": 4966,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1458
+        },
+        {
+          "id": "welcome",
+          "height": 351
+        },
+        {
+          "id": "admissions",
+          "height": 377
+        },
+        {
+          "id": "programmes",
+          "height": 329
+        },
+        {
+          "id": "research",
+          "height": 467
+        },
+        {
+          "id": "campuses",
+          "height": 328
+        },
+        {
+          "id": "events",
+          "height": 488
+        },
+        {
+          "id": "happenings",
+          "height": 488
+        }
+      ],
+      "headingFont": "52px",
+      "bodyFont": "12px",
+      "before": 5467,
+      "reduction": 501
+    },
+    {
+      "height": 6195,
+      "overflow": 0,
+      "sections": [
+        {
+          "id": "campus-film",
+          "height": 1412
+        },
+        {
+          "id": "welcome",
+          "height": 537
+        },
+        {
+          "id": "admissions",
+          "height": 665
+        },
+        {
+          "id": "programmes",
+          "height": 511
+        },
+        {
+          "id": "research",
+          "height": 662
+        },
+        {
+          "id": "campuses",
+          "height": 442
+        },
+        {
+          "id": "events",
+          "height": 549
+        },
+        {
+          "id": "happenings",
+          "height": 553
+        }
+      ],
+      "headingFont": "44.46px",
+      "bodyFont": "13px",
+      "before": 6539,
+      "reduction": 344
+    }
+  ],
+  "pass": true
+}

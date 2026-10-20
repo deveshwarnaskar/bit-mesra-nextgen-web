@@ -12,6 +12,7 @@ import "./campus-video-v15.css";
 import "./hero-nav-v16.css";
 import "./compact-research-v24.css";
 import "./balanced-density-v25.css";
+import "./compact-scale-v27.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
