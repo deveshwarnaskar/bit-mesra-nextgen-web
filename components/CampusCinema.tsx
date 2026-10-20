@@ -7,6 +7,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import source from "@/data/home-reference-v9.json";
 import padFrames from "@/data/campus-pad-track-v15.json";
+import auraFrames from "@/data/campus-pad-aura-v30.json";
 import { OpeningSlideshow } from "./OpeningSlideshow";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -33,6 +34,7 @@ export function CampusCinema() {
   const root = useRef<HTMLElement>(null);
   const film = useRef<HTMLVideoElement>(null);
   const controls = useRef<Array<HTMLDivElement | null>>([]);
+  const auraPaths = useRef<Array<SVGPathElement | null>>([]);
   const [activePillar, setActivePillar] = useState<number | null>(null);
 
   useEffect(() => {
@@ -66,6 +68,8 @@ export function CampusCinema() {
 
     const positionPads = (time: number) => {
       const displayedTime = Math.floor(time * 24 + 0.0001) / 24;
+      const auraIndex = Math.max(0, Math.min(auraFrames.length - 1, Math.round(displayedTime * 24) - 133));
+      element.style.setProperty("--pad-aura-visible", String(clamp((time - 6) / 0.7)));
       padsAt(displayedTime).forEach((pad, index) => {
         const control = controls.current[index];
         if (!control) return;
@@ -73,6 +77,9 @@ export function CampusCinema() {
         control.style.setProperty("--pad-y", `${pad.y}%`);
         control.style.setProperty("--pad-width", `${pad.width}%`);
         control.style.setProperty("--pad-height", `${pad.height}%`);
+        const outline = auraPaths.current[index];
+        const path = auraFrames[auraIndex].paths[index];
+        if (outline && outline.getAttribute("d") !== path) outline.setAttribute("d", path);
       });
       // Use the displayed video's time, not the scroll target, so an in-flight
       // seek cannot leave the live controls ahead of the visible blue pads.
@@ -156,6 +163,7 @@ export function CampusCinema() {
           onPointerLeave={event => { if (event.pointerType === "mouse") setActivePillar(null); }}
           onFocus={event => { if (event.target.matches(":focus-visible")) setActivePillar(index); }}
           onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setActivePillar(null); }}>
+          <svg className="v30-pad-aura" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path ref={node => { auraPaths.current[index] = node; }} d={auraFrames[0].paths[index]} fill="none" vectorEffect="non-scaling-stroke" /></svg>
           <button type="button" className="v10-pad-face" aria-label={pillar.title} aria-expanded={activePillar === index} aria-controls={`campus-pillar-${index}`} tabIndex={-1} onClick={() => setActivePillar(activePillar === index ? null : index)}>
             {index === 1 ? <span className="v16-mission-symbol" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2.7" strokeLinecap="round" strokeLinejoin="round"><circle cx="29" cy="35" r="21" /><circle cx="29" cy="35" r="12" /><circle cx="29" cy="35" r="3" /><path d="M29 35 53 11M41 11h12v12" /></svg></span> : null}
           </button>
