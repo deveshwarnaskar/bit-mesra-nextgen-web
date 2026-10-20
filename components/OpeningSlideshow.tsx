@@ -4,8 +4,8 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 const slides = [
-  { src: "jubilee.jpg", alt: "BIT Mesra platinum jubilee celebration", position: "center" },
-  { src: "convocation.jpg", alt: "BIT Mesra convocation ceremony", position: "center" },
+  { caption: "70 years · Platinum Jubilee Celebration", src: "jubilee.jpg", alt: "BIT Mesra platinum jubilee celebration", position: "center" },
+  { caption: "XXXV Convocation", src: "convocation.jpg", alt: "BIT Mesra convocation ceremony", position: "center" },
   { src: "workshop.jpg", alt: "Students working in the mechanical engineering workshop", position: "center" },
   { src: "sunset.jpg", alt: "BIT Mesra campus and main building at sunset", position: "center" },
   { src: "students.jpg", alt: "Students walking along the palm-lined campus road", position: "center" },
@@ -29,7 +29,10 @@ export function OpeningSlideshow() {
   }, []);
 
   return <div className="v9-opening-photo v11-opening-slideshow" ref={root} data-slide={active} tabIndex={0} role="region" aria-label="BIT Mesra campus photographs; hover or focus to pause" aria-roledescription="slideshow">
-    {slides.map((slide, index) => <Image key={slide.src} src={`/media/slideshow-v11/${slide.src}`} alt={slide.alt} fill priority={index === 0} loading={index === 0 ? "eager" : "lazy"} sizes="100vw" quality={85} className={`v11-opening-slide${active === index ? " is-current" : ""}`} style={{objectPosition:slide.position}} aria-hidden={active !== index} />)}
+    {slides.map((slide, index) => <div key={slide.src} className={`v11-opening-slide v16-slide${active === index ? " is-current" : ""}${"caption" in slide ? " v16-event-slide" : ""}`} aria-hidden={active !== index}>
+      <Image src={`/media/slideshow-v11/${slide.src}`} alt={slide.alt} fill priority={index === 0} loading={index === 0 ? "eager" : "lazy"} sizes="100vw" quality={85} style={{objectPosition:slide.position}} />
+      {"caption" in slide ? <><div className="v16-event-shade" /><p className="v16-slide-caption">{slide.caption}</p></> : null}
+    </div>)}
     <Image src="/media/cinematic/campus-blueprint-v15-poster.jpg" alt="BIT Mesra main building and campus lawns" fill sizes="100vw" unoptimized loading="eager" className="v11-reduced-campus" />
   </div>;
 }

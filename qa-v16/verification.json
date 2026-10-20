@@ -1,0 +1,429 @@
+{
+  "menus": [
+    {
+      "label": "About",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 421,
+        "top": 112,
+        "right": 1920,
+        "bottom": 533,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 420,
+        "top": 113,
+        "right": 1920,
+        "bottom": 533,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 420,
+        "top": 113,
+        "right": 1344,
+        "bottom": 533,
+        "left": 0
+      },
+      "title": "About BIT Mesra",
+      "description": "A 71+ year legacy of engineering education, research and institution-building from Mesra to a national network of campuses.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 14
+    },
+    {
+      "label": "Admissions",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 421,
+        "top": 112,
+        "right": 1920,
+        "bottom": 533,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 420,
+        "top": 113,
+        "right": 1920,
+        "bottom": 533,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 420,
+        "top": 113,
+        "right": 1344,
+        "bottom": 533,
+        "left": 0
+      },
+      "title": "Admissions",
+      "description": "Discover programmes, eligibility, deadlines, fees and application pathways without hunting through disconnected pages.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 12
+    },
+    {
+      "label": "Academics",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 421,
+        "top": 112,
+        "right": 1920,
+        "bottom": 533,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 420,
+        "top": 113,
+        "right": 1920,
+        "bottom": 533,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 420,
+        "top": 113,
+        "right": 1344,
+        "bottom": 533,
+        "left": 0
+      },
+      "title": "Academics",
+      "description": "Programmes, departments, faculty, calendars and learning resources brought into one clear academic system.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 10
+    },
+    {
+      "label": "Research",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 421,
+        "top": 112,
+        "right": 1920,
+        "bottom": 533,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 420,
+        "top": 113,
+        "right": 1920,
+        "bottom": 533,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 420,
+        "top": 113,
+        "right": 1344,
+        "bottom": 533,
+        "left": 0
+      },
+      "title": "Research & Innovation",
+      "description": "Interdisciplinary research in AI, cyber security, sustainable mobility, space engineering and more—connected to facilities, projects and entrepreneurship.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 10
+    },
+    {
+      "label": "Student Life",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 421,
+        "top": 112,
+        "right": 1920,
+        "bottom": 533,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 420,
+        "top": 113,
+        "right": 1920,
+        "bottom": 533,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 420,
+        "top": 113,
+        "right": 1344,
+        "bottom": 533,
+        "left": 0
+      },
+      "title": "Student Life",
+      "description": "A residential campus experience with hostels, sports, health services, clubs, NCC, NSS and student support systems.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 11
+    },
+    {
+      "label": "Placements",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 421,
+        "top": 112,
+        "right": 1920,
+        "bottom": 533,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 420,
+        "top": 113,
+        "right": 1920,
+        "bottom": 533,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 420,
+        "top": 113,
+        "right": 1344,
+        "bottom": 533,
+        "left": 0
+      },
+      "title": "Placements & Career",
+      "description": "Placement data, recruitment guidance, internships and career support presented as a single student-to-employer journey.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 9
+    },
+    {
+      "label": "More",
+      "rect": {
+        "x": 0,
+        "y": 112,
+        "width": 1920,
+        "height": 572.9375,
+        "top": 112,
+        "right": 1920,
+        "bottom": 684.9375,
+        "left": 0
+      },
+      "red": {
+        "x": 1344,
+        "y": 113,
+        "width": 576,
+        "height": 571.9375,
+        "top": 113,
+        "right": 1920,
+        "bottom": 684.9375,
+        "left": 1344
+      },
+      "white": {
+        "x": 0,
+        "y": 113,
+        "width": 1344,
+        "height": 571.9375,
+        "top": 113,
+        "right": 1344,
+        "bottom": 684.9375,
+        "left": 0
+      },
+      "title": "More at BIT",
+      "description": "Administration, examinations, alumni and institutional directories remain first-class destinations without crowding the primary journey.",
+      "display": "grid",
+      "transform": "none",
+      "background": "linear-gradient(135deg, rgba(193, 18, 31, 0.93), rgba(182, 15, 31, 0.91)), url(\"http://127.0.0.1:3500/media/main-building-hero.png\")",
+      "headerBottom": 112,
+      "links": 24
+    }
+  ],
+  "hero": [
+    {
+      "slide": "0",
+      "caption": "70 years · Platinum Jubilee Celebration",
+      "title": "BIT\nMesra.",
+      "titleRect": {
+        "x": 240,
+        "y": 608.703125,
+        "width": 518.390625,
+        "height": 307.296875,
+        "top": 608.703125,
+        "right": 758.390625,
+        "bottom": 916,
+        "left": 240
+      }
+    },
+    {
+      "slide": "1",
+      "caption": "XXXV Convocation"
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": false
+    },
+    {
+      "width": 1100,
+      "height": 900,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "stillTitle": {
+    "animation": "none",
+    "caption": {
+      "x": 240,
+      "y": 180,
+      "width": 197.71875,
+      "height": 29.4375,
+      "top": 180,
+      "right": 437.71875,
+      "bottom": 209.4375,
+      "left": 240
+    },
+    "title": {
+      "x": 240,
+      "y": 608.703125,
+      "width": 518.390625,
+      "height": 307.296875,
+      "top": 608.703125,
+      "right": 758.390625,
+      "bottom": 916,
+      "left": 240
+    }
+  },
+  "missionTarget": {
+    "count": 1,
+    "circles": 3,
+    "opacity": "1",
+    "rect": {
+      "x": 895.203125,
+      "y": 809.2890625,
+      "width": 129.59375,
+      "height": 112.734375,
+      "top": 809.2890625,
+      "right": 1024.796875,
+      "bottom": 922.0234375,
+      "left": 895.203125
+    }
+  },
+  "mobilePads": {
+    "time": 9.995,
+    "progress": "0.900",
+    "fit": "contain",
+    "pads": [
+      {
+        "label": "Our Vision",
+        "center": {
+          "x": 80.015625,
+          "y": 537.625
+        },
+        "size": {
+          "width": 80.4375,
+          "height": 25.1875
+        },
+        "expected": {
+          "x": 79.828125,
+          "y": 537.625,
+          "width": 80.84375,
+          "height": 25.1875
+        },
+        "error": 0.1875,
+        "inViewport": true,
+        "hittable": true
+      },
+      {
+        "label": "Our Mission",
+        "center": {
+          "x": 195,
+          "y": 537.40625
+        },
+        "size": {
+          "width": 73.125,
+          "height": 24.78125
+        },
+        "expected": {
+          "x": 195.203125,
+          "y": 537.625,
+          "width": 72.71875,
+          "height": 25.1875
+        },
+        "error": 0.29851520585223124,
+        "inViewport": true,
+        "hittable": true
+      },
+      {
+        "label": "Our History",
+        "center": {
+          "x": 310.359375,
+          "y": 537.40625
+        },
+        "size": {
+          "width": 81.234375,
+          "height": 24.78125
+        },
+        "expected": {
+          "x": 310.375,
+          "y": 537.421875,
+          "width": 81.25,
+          "height": 24.78125
+        },
+        "error": 0.02209708691207961,
+        "inViewport": true,
+        "hittable": true
+      }
+    ]
+  },
+  "pass": true
+}

@@ -78,6 +78,7 @@ export function CampusCinema() {
       element.style.setProperty("--dock", String(media.matches ? 1 : clamp((time - 5.7) / 0.3)));
       element.dataset.reveal = String(visible);
       element.dataset.filmTime = time.toFixed(3);
+      element.style.setProperty("--mission-symbol", String(clamp((time - 7.15) / 0.2)));
       buttons.forEach(button => { button.tabIndex = visible ? 0 : -1; });
       if (scene) scene.inert = !visible;
     };
@@ -136,7 +137,7 @@ export function CampusCinema() {
     };
   }, []);
 
-  return <section className="v9-cinema v15-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
+  return <section className="v9-cinema v15-cinema v16-cinema" ref={root} aria-label="BIT Mesra campus" id="campus-film">
     <div className="v9-cinema-stage">
       <OpeningSlideshow />
       <video ref={film} className="v9-film v9-film-architecture" poster="/media/cinematic/campus-blueprint-v15-poster.jpg" muted playsInline preload="auto" aria-hidden="true" tabIndex={-1}>
@@ -144,7 +145,7 @@ export function CampusCinema() {
       </video>
       <div className="v9-hero-shade" />
       <div className="v9-opening v9-shell">
-        <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1>BIT <span>MESRA</span></h1>
+        <p>BIRLA INSTITUTE OF TECHNOLOGY</p><h1 aria-label="BIT Mesra"><span className="v16-hero-bit">BIT</span><span className="v16-hero-mesra">Mesra<span className="v16-hero-period">.</span></span></h1>
         <div className="v9-opening-bottom"><span>RANCHI, JHARKHAND <i /> EST. 1955</span><Link href="/admissions" className="v9-cta">Apply Now <span><ArrowUpRight /></span></Link></div>
       </div>
       <div className="v9-film-caption"><span>Birla Institute of Technology, Mesra</span><span>1955 — 2026</span></div>
@@ -154,7 +155,9 @@ export function CampusCinema() {
           onPointerLeave={event => { if (event.pointerType === "mouse") setActivePillar(null); }}
           onFocus={event => { if (event.target.matches(":focus-visible")) setActivePillar(index); }}
           onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) setActivePillar(null); }}>
-          <button type="button" className="v10-pad-face" aria-label={pillar.title} aria-expanded={activePillar === index} aria-controls={`campus-pillar-${index}`} tabIndex={-1} onClick={() => setActivePillar(activePillar === index ? null : index)} />
+          <button type="button" className="v10-pad-face" aria-label={pillar.title} aria-expanded={activePillar === index} aria-controls={`campus-pillar-${index}`} tabIndex={-1} onClick={() => setActivePillar(activePillar === index ? null : index)}>
+            {index === 1 ? <span className="v16-mission-symbol" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="2.7" strokeLinecap="round" strokeLinejoin="round"><circle cx="29" cy="35" r="21" /><circle cx="29" cy="35" r="12" /><circle cx="29" cy="35" r="3" /><path d="M29 35 53 11M41 11h12v12" /></svg></span> : null}
+          </button>
           <div className="v10-pad-description" id={`campus-pillar-${index}`} inert={activePillar !== index}>
             <h2>{pillar.title}</h2><p>{pillar.copy.replace("leadershipEstablished", "leadership. Established")}</p><Link href={pillar.href} tabIndex={activePillar === index ? 0 : -1}>Read more <ArrowUpRight aria-hidden="true" /></Link>
           </div>
