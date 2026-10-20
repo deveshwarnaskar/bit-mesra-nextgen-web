@@ -1,0 +1,35 @@
+{
+  "source": "https://bitmesra.ac.in/",
+  "verifiedOn": "2026-10-20",
+  "grantStatistic": { "value": "₹30 Cr", "label": "Sanctioned Grant", "href": "https://bitmesra.ac.in/", "rupees": 300000000 },
+  "equipped": {
+    "title": "Equipped for innovators",
+    "copy": "Our state-of the-art facilities are at the intersection of learning and hands-on-experience, which equip students to deep dive into real-life work situations. From advanced labs with high-end servers to a wide gamut of print and digital learning resources in the library, students have the wherewithal at their disposal to engage in quality learning."
+  },
+  "projects": [
+    {
+      "name": "Dr. Ashoke Sharon", "department": "Chemistry",
+      "title": "Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogs",
+      "agency": "ANRF-ARG", "amount": "₹42,58,080", "status": "Ongoing",
+      "image": "/media/research-grants-v24/ashoke-sharon.jpg", "href": "https://bitmesra.ac.in/"
+    },
+    {
+      "name": "Abhimanyu Dev", "department": "Pharmaceutical Sciences and Tech",
+      "title": "Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarction",
+      "agency": "ANRF-ARG", "amount": "₹60,00,000", "status": "Ongoing",
+      "image": "/media/research-grants-v24/abhimanyu-dev.jpg", "href": "https://bitmesra.ac.in/"
+    },
+    {
+      "name": "Dr. Anindita Bera", "department": "Mathematics",
+      "title": "Engineering Quantum Network for Scalable Quantum Technology",
+      "agency": "ANRF-ARG", "amount": "₹28,44,480", "status": "Ongoing",
+      "image": "/media/research-grants-v24/anindita-bera.jpg", "href": "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf"
+    },
+    {
+      "name": "Dr. G T Mohanraj", "department": "Chemical Engineering",
+      "title": "Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arrays",
+      "agency": "ANRF-IRG", "amount": "₹50,00,000", "status": "Ongoing",
+      "image": "/media/research-grants-v24/gt-mohanraj.jpg", "href": "https://bitmesra.ac.in/"
+    }
+  ]
+}

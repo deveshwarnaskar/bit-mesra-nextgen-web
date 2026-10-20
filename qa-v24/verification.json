@@ -1,0 +1,88 @@
+{
+  "errors": [],
+  "initialStats": [
+    "0+",
+    "0+",
+    "0",
+    "0",
+    "₹0 Cr"
+  ],
+  "finalStats": [
+    "71+",
+    "50000+",
+    "780",
+    "79",
+    "₹30 Cr"
+  ],
+  "layout": {
+    "height": 6473,
+    "overflow": 0,
+    "sections": [
+      {
+        "id": "campus-film",
+        "height": 1458
+      },
+      {
+        "id": "welcome",
+        "height": 479.65625
+      },
+      {
+        "id": "admissions",
+        "height": 560
+      },
+      {
+        "id": "programmes",
+        "height": 592.78125
+      },
+      {
+        "id": "research",
+        "height": 696.59375
+      },
+      {
+        "id": "campuses",
+        "height": 484.046875
+      },
+      {
+        "id": "events",
+        "height": 760.453125
+      },
+      {
+        "id": "happenings",
+        "height": 760.453125
+      }
+    ]
+  },
+  "originalHeight": 6481,
+  "cards": [
+    {
+      "name": "Dr. Ashoke Sharon",
+      "amount": "₹42,58,080",
+      "image": 72,
+      "cardHeight": 333.1651306152344
+    },
+    {
+      "name": "Abhimanyu Dev",
+      "amount": "₹60,00,000",
+      "image": 72,
+      "cardHeight": 331.2043762207031
+    },
+    {
+      "name": "Dr. Anindita Bera",
+      "amount": "₹28,44,480",
+      "image": 72,
+      "cardHeight": 332.75189208984375
+    },
+    {
+      "name": "Dr. G T Mohanraj",
+      "amount": "₹50,00,000",
+      "image": 72,
+      "cardHeight": 334.7297668457031
+    }
+  ],
+  "mobileScroll": 319,
+  "reduced": {
+    "animation": "none",
+    "transform": "none"
+  },
+  "pass": true
+}

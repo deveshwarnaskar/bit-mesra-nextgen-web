@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-type Statistic = { value: string; label: string };
+type Statistic = { value: string; label: string; href?: string };
 
 export function WelcomeStats({ stats }: { stats: Statistic[] }) {
   const root = useRef<HTMLDivElement>(null);
@@ -12,8 +12,8 @@ export function WelcomeStats({ stats }: { stats: Statistic[] }) {
     const numbers = Array.from(element.querySelectorAll<HTMLElement>("strong"));
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const parsed = stats.map(stat => {
-      const parts = stat.value.match(/^([\d,]+)(.*)$/);
-      return { target: Number(parts?.[1].replaceAll(",", "") ?? 0), suffix: parts?.[2] ?? "", commas: Boolean(parts?.[1].includes(",")) };
+      const parts = stat.value.match(/^(\D*?)([\d,]+)(.*)$/);
+      return { prefix: parts?.[1] ?? "", target: Number(parts?.[2].replaceAll(",", "") ?? 0), suffix: parts?.[3] ?? "", commas: Boolean(parts?.[2].includes(",")) };
     });
     let frame = 0;
     let started = false;
@@ -36,7 +36,7 @@ export function WelcomeStats({ stats }: { stats: Statistic[] }) {
         numbers.forEach((number, index) => {
           const item = parsed[index];
           const value = Math.floor(item.target * eased);
-          number.textContent = (item.commas ? value.toLocaleString("en-US") : String(value)) + item.suffix;
+          number.textContent = item.prefix + (item.commas ? value.toLocaleString("en-US") : String(value)) + item.suffix;
         });
         if (progress < 1) frame = requestAnimationFrame(tick); else finish();
       };
@@ -45,7 +45,7 @@ export function WelcomeStats({ stats }: { stats: Statistic[] }) {
     const onMedia = () => { if (media.matches) finish(); };
     media.addEventListener("change", onMedia);
     if (media.matches) finish();
-    else numbers.forEach((number, index) => { number.textContent = "0" + parsed[index].suffix; });
+    else numbers.forEach((number, index) => { number.textContent = parsed[index].prefix + "0" + parsed[index].suffix; });
     const observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) { start(); observer.disconnect(); }
     }, { threshold: 0.35, rootMargin: "0px 0px -5% 0px" });
@@ -53,7 +53,7 @@ export function WelcomeStats({ stats }: { stats: Statistic[] }) {
     return () => { observer.disconnect(); cancelAnimationFrame(frame); media.removeEventListener("change", onMedia); };
   }, [stats]);
 
-  return <div className="v9-stats" ref={root}>
-    {stats.map(stat => <div key={stat.label}><strong aria-label={stat.value}>{stat.value}</strong><span>{stat.label}</span></div>)}
+  return <div className="v9-stats" ref={root} tabIndex={0} role="region" aria-label="BIT Mesra in numbers">
+    {stats.map(stat => <div key={stat.label}><strong aria-label={stat.value}>{stat.value}</strong><span>{stat.href ? <a href={stat.href} target="_blank" rel="noreferrer" title="View BIT Mesra’s published grant figure">{stat.label} ↗</a> : stat.label}</span></div>)}
   </div>;
 }

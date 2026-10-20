@@ -1,0 +1,46 @@
+{
+  "height": 6481,
+  "sections": [
+    {
+      "id": "campus-film",
+      "height": 1458,
+      "top": 112
+    },
+    {
+      "id": "welcome",
+      "height": 489.09375,
+      "top": 1628
+    },
+    {
+      "id": "admissions",
+      "height": 560,
+      "top": 2117.09375
+    },
+    {
+      "id": "programmes",
+      "height": 592.78125,
+      "top": 2677.09375
+    },
+    {
+      "id": "research",
+      "height": 695.453125,
+      "top": 3269.875
+    },
+    {
+      "id": "campuses",
+      "height": 484.046875,
+      "top": 3965.328125
+    },
+    {
+      "id": "events",
+      "height": 760.453125,
+      "top": 4449.375
+    },
+    {
+      "id": "happenings",
+      "height": 760.453125,
+      "top": 5209.828125
+    }
+  ],
+  "welcome": ""
+}
