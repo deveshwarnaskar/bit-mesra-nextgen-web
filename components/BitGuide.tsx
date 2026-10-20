@@ -20,6 +20,7 @@ export function BitGuide() {
   const [busy, setBusy] = useState(false);
   const [positionStatus, setPositionStatus] = useState("");
   const [messages, setMessages] = useState<Message[]>([greeting]);
+  const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const log = useRef<HTMLDivElement>(null);
@@ -27,6 +28,38 @@ export function BitGuide() {
   const request = useRef<AbortController | null>(null);
   const suppressClick = useRef(false);
   const drag = useRef({ x: 0, y: 0, dx: 0, dy: 0, left: 0, top: 0, width: 0, height: 0, active: false, moved: false });
+
+
+  useEffect(() => {
+    const element = root.current;
+    const apply = document.querySelector<HTMLElement>(".v9-opening-bottom .v9-cta");
+    if (!element || !apply) return;
+    const header = document.querySelector("header");
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const button = apply.getBoundingClientRect();
+      element.style.setProperty("--guide-intro-right", `${Math.max(16, innerWidth - button.right)}px`);
+      element.style.setProperty("--guide-intro-bottom", `${innerHeight - button.top + 10}px`);
+      element.style.setProperty("--guide-intro-header", `${header?.getBoundingClientRect().bottom ?? 82}px`);
+      element.dataset.introAnchor = "true";
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(measure); };
+    const resize = new ResizeObserver(schedule);
+    resize.observe(apply);
+    if (header) resize.observe(header);
+    const stage = apply.closest(".v9-cinema-stage");
+    if (stage) resize.observe(stage);
+    window.addEventListener("resize", schedule);
+    window.addEventListener("scroll", schedule, { passive: true });
+    measure();
+    return () => {
+      cancelAnimationFrame(frame);
+      resize.disconnect();
+      window.removeEventListener("resize", schedule);
+      window.removeEventListener("scroll", schedule);
+    };
+  }, []);
 
   useEffect(() => () => { request.current?.abort(); }, []);
   useEffect(() => {
@@ -102,13 +135,13 @@ export function BitGuide() {
   };
   const submit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); void ask(draft); };
 
-  return <div className="bit-guide" data-corner={corner}>
+  return <div ref={root} className="bit-guide" data-corner={corner}>
     <span className="bit-guide-sr" role="status">{positionStatus}</span>
     {open ? <section id="bit-guide-panel" className="bit-guide-panel" role="dialog" aria-modal="false" aria-labelledby="bit-guide-title">
       <header className="bit-guide-header">
         <div><h2 id="bit-guide-title">BIT Guide</h2><p>Public website assistant</p></div>
         <div className="bit-guide-tools">
-          <button type="button" aria-label="Move chat to the next corner" title="Move to another corner" onClick={() => dock(corners[(corners.indexOf(corner) + 1) % corners.length])}><ArrowsOutCardinal aria-hidden="true" /></button>
+          <button type="button" aria-label="Move chat to the next corner" onClick={() => dock(corners[(corners.indexOf(corner) + 1) % corners.length])}><ArrowsOutCardinal aria-hidden="true" /></button>
           <button type="button" aria-label="Close chat" onClick={() => { setOpen(false); trigger.current?.focus({ preventScroll: true }); }}><X aria-hidden="true" /></button>
         </div>
       </header>
@@ -126,7 +159,7 @@ export function BitGuide() {
         <p>Replies use this site’s public information.</p>
       </form>
     </section> : null}
-    <button ref={trigger} type="button" className="bit-guide-trigger" draggable={false} onDragStart={event => event.preventDefault()} aria-label={open ? "Close BIT Guide chat" : "Open BIT Guide chat"} aria-expanded={open} aria-controls={open ? "bit-guide-panel" : undefined} title="Ask BIT Guide · drag to another corner" onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={event => endDrag(event)} onPointerCancel={event => endDrag(event, true)} onClick={() => { if (suppressClick.current) { suppressClick.current = false; return; } setOpen(value => !value); }}>
+    <button ref={trigger} type="button" className="bit-guide-trigger" draggable={false} onDragStart={event => event.preventDefault()} aria-label={open ? "Close BIT Guide chat" : "Open BIT Guide chat"} aria-expanded={open} aria-controls={open ? "bit-guide-panel" : undefined} onPointerDown={startDrag} onPointerMove={moveDrag} onPointerUp={event => endDrag(event)} onPointerCancel={event => endDrag(event, true)} onClick={() => { if (suppressClick.current) { suppressClick.current = false; return; } setOpen(value => !value); }}>
       <picture><source media="(prefers-reduced-motion: reduce)" srcSet="/media/chatbot/bit-robot-poster.png" /><Image src="/media/chatbot/bit-robot-wave.webp" alt="" width={176} height={176} unoptimized draggable={false} /></picture>
     </button>
   </div>;

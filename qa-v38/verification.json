@@ -1,0 +1,278 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "height": 750,
+      "initial": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1402,
+          "y": 512,
+          "width": 76,
+          "height": 76,
+          "right": 1478,
+          "bottom": 588
+        },
+        "panel": null,
+        "headerBottom": 112,
+        "overflow": 0
+      },
+      "introPanel": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1402,
+          "y": 512,
+          "width": 76,
+          "height": 76,
+          "right": 1478,
+          "bottom": 588
+        },
+        "panel": {
+          "x": 1126,
+          "y": 124,
+          "width": 352,
+          "height": 380,
+          "right": 1478,
+          "bottom": 504
+        },
+        "headerBottom": 112,
+        "overflow": 0
+      },
+      "transition": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1442,
+          "y": 660,
+          "width": 76,
+          "height": 76,
+          "right": 1518,
+          "bottom": 736
+        },
+        "panel": null,
+        "headerBottom": 82,
+        "overflow": 0
+      },
+      "campus": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1442,
+          "y": 660,
+          "width": 76,
+          "height": 76,
+          "right": 1518,
+          "bottom": 736
+        },
+        "panel": null,
+        "headerBottom": 82,
+        "overflow": 0
+      },
+      "grant": "₹30 Cr+"
+    },
+    {
+      "width": 1366,
+      "height": 650,
+      "initial": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1234,
+          "y": 412,
+          "width": 76,
+          "height": 76,
+          "right": 1310,
+          "bottom": 488
+        },
+        "panel": null,
+        "headerBottom": 112,
+        "overflow": 0
+      },
+      "introPanel": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1234,
+          "y": 412,
+          "width": 76,
+          "height": 76,
+          "right": 1310,
+          "bottom": 488
+        },
+        "panel": {
+          "x": 958,
+          "y": 124,
+          "width": 352,
+          "height": 280,
+          "right": 1310,
+          "bottom": 404
+        },
+        "headerBottom": 112,
+        "overflow": 0
+      },
+      "transition": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1274,
+          "y": 560,
+          "width": 76,
+          "height": 76,
+          "right": 1350,
+          "bottom": 636
+        },
+        "panel": null,
+        "headerBottom": 82,
+        "overflow": 0
+      },
+      "campus": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 1274,
+          "y": 560,
+          "width": 76,
+          "height": 76,
+          "right": 1350,
+          "bottom": 636
+        },
+        "panel": null,
+        "headerBottom": 82,
+        "overflow": 0
+      },
+      "grant": "₹30 Cr+"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "initial": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 125,
+          "y": 605,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 673
+        },
+        "panel": null,
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "introPanel": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 125,
+          "y": 605,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 673
+        },
+        "panel": {
+          "x": 16,
+          "y": 167,
+          "width": 352,
+          "height": 430,
+          "right": 368,
+          "bottom": 597
+        },
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "transition": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 306,
+          "y": 762,
+          "width": 68,
+          "height": 68,
+          "right": 374,
+          "bottom": 830
+        },
+        "panel": null,
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "campus": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 306,
+          "y": 762,
+          "width": 68,
+          "height": 68,
+          "right": 374,
+          "bottom": 830
+        },
+        "panel": null,
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "grant": "₹30 Cr+"
+    },
+    {
+      "width": 390,
+      "height": 460,
+      "initial": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 125,
+          "y": 221,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 289
+        },
+        "panel": null,
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "introPanel": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 125,
+          "y": 221,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 289
+        },
+        "panel": {
+          "x": 16,
+          "y": 84,
+          "width": 352,
+          "height": 366,
+          "right": 368,
+          "bottom": 450
+        },
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "transition": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 306,
+          "y": 378,
+          "width": 68,
+          "height": 68,
+          "right": 374,
+          "bottom": 446
+        },
+        "panel": null,
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "campus": {
+        "corner": "bottom-right",
+        "robot": {
+          "x": 306,
+          "y": 378,
+          "width": 68,
+          "height": 68,
+          "right": 374,
+          "bottom": 446
+        },
+        "panel": null,
+        "headerBottom": 72,
+        "overflow": 0
+      },
+      "grant": "₹30 Cr+"
+    }
+  ],
+  "pass": true
+}
