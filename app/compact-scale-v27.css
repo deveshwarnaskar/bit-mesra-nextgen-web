@@ -144,9 +144,9 @@
  .v9-tabs button{padding:8px 16px}
 }
 
-/* V28: one small wheel-step less travel, with the full original film canvas. */
+/* V33: a shorter scroll transition, with the full original film canvas. */
 @media(prefers-reduced-motion:no-preference){
- .v9-cinema{height:calc(100svh - 82px + 584px)}
+ .v9-cinema{height:calc(100svh - 82px + 536px)}
 }
 .v9-events{padding-block:clamp(16px,2.2svh,24px)}
 .v9-events .v9-section-top{margin-bottom:10px}
@@ -157,7 +157,7 @@
  .v9-events .v14-gallery-depth>.v9-event{min-height:286px}
 }
 @media(max-width:760px) and (prefers-reduced-motion:no-preference){
- .v9-cinema{height:calc(100svh - 72px + 584px)}
+ .v9-cinema{height:calc(100svh - 72px + 536px)}
 }
 
 /* V32: a small additional trim of the three editorial sections, without scaling text. */
