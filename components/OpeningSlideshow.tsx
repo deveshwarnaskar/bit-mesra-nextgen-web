@@ -62,7 +62,7 @@ export function OpeningSlideshow({notices}: {notices: Array<{title: string; date
       <aside className="v17-hero-notices" aria-label="Latest notices">
         <span className="v17-notice-label">Announcement</span>
         <div className="v17-notice-headline"><Link aria-label={`${notices[notice].date}: ${notices[notice].title}`} href={`/search?q=${encodeURIComponent(notices[notice].title)}`}>{notices[notice].title}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></Link></div>
-        <div className="v17-notice-navigation"><span>{String(notice+1).padStart(2,"0")} / {String(notices.length).padStart(2,"0")}</span><button type="button" aria-label="Next notice" onClick={() => setNotice(value => (value+1)%notices.length)}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+        <div className="v17-notice-navigation"><span>{String(notice+1).padStart(2,"0")} / {String(notices.length).padStart(2,"0")}</span><a href="#notice-board" aria-label="Go to notice board"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
       </aside>
     </>
   </>;
