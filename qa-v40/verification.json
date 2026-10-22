@@ -1,0 +1,681 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "overflow": 0,
+      "sections": {
+        "welcome": {
+          "height": 344,
+          "paddingTop": "18.75px",
+          "paddingBottom": "18.75px"
+        },
+        "admissions": {
+          "height": 446,
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        "programmes": {
+          "height": 464,
+          "paddingTop": "34px",
+          "paddingBottom": "34px"
+        },
+        "research": {
+          "height": 491,
+          "paddingTop": "24px",
+          "paddingBottom": "24px"
+        },
+        "campuses": {
+          "height": 440,
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        "events": {
+          "height": 425,
+          "paddingTop": "15px",
+          "paddingBottom": "15px"
+        },
+        "happenings": {
+          "height": 1144,
+          "paddingTop": "15px",
+          "paddingBottom": "15px"
+        }
+      },
+      "programmeImage": {
+        "height": 220,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "increase": {
+        "admissions": 77,
+        "programmes": 143,
+        "research": 46,
+        "campuses": 82
+      },
+      "mosaic": {
+        "gap": "0px",
+        "frames": [
+          {
+            "rect": {
+              "x": 714.703125,
+              "y": 236.171875,
+              "right": 904.703125,
+              "bottom": 426.171875,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Mesra"
+          },
+          {
+            "rect": {
+              "x": 904.703125,
+              "y": 236.171875,
+              "right": 1094.703125,
+              "bottom": 426.171875,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Patna"
+          },
+          {
+            "rect": {
+              "x": 1094.703125,
+              "y": 236.171875,
+              "right": 1284.703125,
+              "bottom": 426.171875,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Jaipur"
+          },
+          {
+            "rect": {
+              "x": 714.703125,
+              "y": 426.171875,
+              "right": 904.703125,
+              "bottom": 616.171875,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Deoghar"
+          },
+          {
+            "rect": {
+              "x": 904.703125,
+              "y": 426.171875,
+              "right": 1094.703125,
+              "bottom": 616.171875,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Noida"
+          },
+          {
+            "rect": {
+              "x": 1094.703125,
+              "y": 426.171875,
+              "right": 1284.703125,
+              "bottom": 616.171875,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Kolkata"
+          }
+        ]
+      }
+    },
+    {
+      "width": 1366,
+      "overflow": 0,
+      "sections": {
+        "welcome": {
+          "height": 384,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "admissions": {
+          "height": 446,
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        "programmes": {
+          "height": 452,
+          "paddingTop": "34px",
+          "paddingBottom": "34px"
+        },
+        "research": {
+          "height": 491,
+          "paddingTop": "24px",
+          "paddingBottom": "24px"
+        },
+        "campuses": {
+          "height": 440,
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        "events": {
+          "height": 415,
+          "paddingTop": "14px",
+          "paddingBottom": "14px"
+        },
+        "happenings": {
+          "height": 1134,
+          "paddingTop": "14px",
+          "paddingBottom": "14px"
+        }
+      },
+      "programmeImage": {
+        "height": 219,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "increase": {
+        "admissions": 78,
+        "programmes": 142,
+        "research": 48,
+        "campuses": 84
+      },
+      "mosaic": {
+        "gap": "0px",
+        "frames": [
+          {
+            "rect": {
+              "x": 605.1875,
+              "y": 185.578125,
+              "right": 795.1875,
+              "bottom": 375.578125,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Mesra"
+          },
+          {
+            "rect": {
+              "x": 795.1875,
+              "y": 185.578125,
+              "right": 985.1875,
+              "bottom": 375.578125,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Patna"
+          },
+          {
+            "rect": {
+              "x": 985.1875,
+              "y": 185.578125,
+              "right": 1175.1875,
+              "bottom": 375.578125,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Jaipur"
+          },
+          {
+            "rect": {
+              "x": 605.1875,
+              "y": 375.578125,
+              "right": 795.1875,
+              "bottom": 565.578125,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Deoghar"
+          },
+          {
+            "rect": {
+              "x": 795.1875,
+              "y": 375.578125,
+              "right": 985.1875,
+              "bottom": 565.578125,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Noida"
+          },
+          {
+            "rect": {
+              "x": 985.1875,
+              "y": 375.578125,
+              "right": 1175.1875,
+              "bottom": 565.578125,
+              "width": 190,
+              "height": 190
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Kolkata"
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "sections": {
+        "welcome": {
+          "height": 357,
+          "paddingTop": "19.2px",
+          "paddingBottom": "19.2px"
+        },
+        "admissions": {
+          "height": 446,
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        "programmes": {
+          "height": 436,
+          "paddingTop": "34px",
+          "paddingBottom": "34px"
+        },
+        "research": {
+          "height": 497,
+          "paddingTop": "24px",
+          "paddingBottom": "24px"
+        },
+        "campuses": {
+          "height": 380,
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        "events": {
+          "height": 411,
+          "paddingTop": "15.36px",
+          "paddingBottom": "15.36px"
+        },
+        "happenings": {
+          "height": 1270,
+          "paddingTop": "15.36px",
+          "paddingBottom": "15.36px"
+        }
+      },
+      "programmeImage": {
+        "height": 186,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "increase": {
+        "admissions": 76,
+        "programmes": 108,
+        "research": 45,
+        "campuses": 58
+      },
+      "mosaic": {
+        "gap": "0px",
+        "frames": [
+          {
+            "rect": {
+              "x": 434.796875,
+              "y": 275.203125,
+              "right": 594.796875,
+              "bottom": 435.203125,
+              "width": 160,
+              "height": 160
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Mesra"
+          },
+          {
+            "rect": {
+              "x": 594.796875,
+              "y": 275.203125,
+              "right": 754.796875,
+              "bottom": 435.203125,
+              "width": 160,
+              "height": 160
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Patna"
+          },
+          {
+            "rect": {
+              "x": 754.796875,
+              "y": 275.203125,
+              "right": 914.796875,
+              "bottom": 435.203125,
+              "width": 160,
+              "height": 160
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Jaipur"
+          },
+          {
+            "rect": {
+              "x": 434.796875,
+              "y": 435.203125,
+              "right": 594.796875,
+              "bottom": 595.203125,
+              "width": 160,
+              "height": 160
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Deoghar"
+          },
+          {
+            "rect": {
+              "x": 594.796875,
+              "y": 435.203125,
+              "right": 754.796875,
+              "bottom": 595.203125,
+              "width": 160,
+              "height": 160
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Noida"
+          },
+          {
+            "rect": {
+              "x": 754.796875,
+              "y": 435.203125,
+              "right": 914.796875,
+              "bottom": 595.203125,
+              "width": 160,
+              "height": 160
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Kolkata"
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "sections": {
+        "welcome": {
+          "height": 537,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "admissions": {
+          "height": 736,
+          "paddingTop": "28px",
+          "paddingBottom": "28px"
+        },
+        "programmes": {
+          "height": 631,
+          "paddingTop": "28px",
+          "paddingBottom": "28px"
+        },
+        "research": {
+          "height": 662,
+          "paddingTop": "24px",
+          "paddingBottom": "24px"
+        },
+        "campuses": {
+          "height": 405,
+          "paddingTop": "28px",
+          "paddingBottom": "28px"
+        },
+        "events": {
+          "height": 495,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "happenings": {
+          "height": 1202,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        }
+      },
+      "programmeImage": {
+        "height": 144,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "increase": {
+        "admissions": 71,
+        "programmes": 120,
+        "research": 38,
+        "campuses": 14
+      },
+      "mosaic": {
+        "gap": "0px",
+        "frames": [
+          {
+            "rect": {
+              "x": 18,
+              "y": 404.453125,
+              "right": 136,
+              "bottom": 522.453125,
+              "width": 118,
+              "height": 118
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Mesra"
+          },
+          {
+            "rect": {
+              "x": 136,
+              "y": 404.453125,
+              "right": 254,
+              "bottom": 522.453125,
+              "width": 118,
+              "height": 118
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Patna"
+          },
+          {
+            "rect": {
+              "x": 254,
+              "y": 404.453125,
+              "right": 372,
+              "bottom": 522.453125,
+              "width": 118,
+              "height": 118
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Jaipur"
+          },
+          {
+            "rect": {
+              "x": 18,
+              "y": 522.453125,
+              "right": 136,
+              "bottom": 640.453125,
+              "width": 118,
+              "height": 118
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Deoghar"
+          },
+          {
+            "rect": {
+              "x": 136,
+              "y": 522.453125,
+              "right": 254,
+              "bottom": 640.453125,
+              "width": 118,
+              "height": 118
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Noida"
+          },
+          {
+            "rect": {
+              "x": 254,
+              "y": 522.453125,
+              "right": 372,
+              "bottom": 640.453125,
+              "width": 118,
+              "height": 118
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Kolkata"
+          }
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "overflow": 0,
+      "sections": {
+        "welcome": {
+          "height": 595,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "admissions": {
+          "height": 751,
+          "paddingTop": "28px",
+          "paddingBottom": "28px"
+        },
+        "programmes": {
+          "height": 625,
+          "paddingTop": "28px",
+          "paddingBottom": "28px"
+        },
+        "research": {
+          "height": 676,
+          "paddingTop": "24px",
+          "paddingBottom": "24px"
+        },
+        "campuses": {
+          "height": 337,
+          "paddingTop": "28px",
+          "paddingBottom": "28px"
+        },
+        "events": {
+          "height": 500,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "happenings": {
+          "height": 1243,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        }
+      },
+      "programmeImage": {
+        "height": 144,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "increase": {
+        "admissions": 71,
+        "programmes": 120,
+        "research": 38,
+        "campuses": 15
+      },
+      "mosaic": {
+        "gap": "0px",
+        "frames": [
+          {
+            "rect": {
+              "x": 18,
+              "y": 344.734375,
+              "right": 112.65625,
+              "bottom": 439.390625,
+              "width": 94.65625,
+              "height": 94.65625
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Mesra"
+          },
+          {
+            "rect": {
+              "x": 112.65625,
+              "y": 344.734375,
+              "right": 207.328125,
+              "bottom": 439.40625,
+              "width": 94.671875,
+              "height": 94.671875
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Patna"
+          },
+          {
+            "rect": {
+              "x": 207.328125,
+              "y": 344.734375,
+              "right": 301.984375,
+              "bottom": 439.390625,
+              "width": 94.65625,
+              "height": 94.65625
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Jaipur"
+          },
+          {
+            "rect": {
+              "x": 18,
+              "y": 439.40625,
+              "right": 112.65625,
+              "bottom": 534.0625,
+              "width": 94.65625,
+              "height": 94.65625
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Deoghar"
+          },
+          {
+            "rect": {
+              "x": 112.65625,
+              "y": 439.40625,
+              "right": 207.328125,
+              "bottom": 534.078125,
+              "width": 94.671875,
+              "height": 94.671875
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Noida"
+          },
+          {
+            "rect": {
+              "x": 207.328125,
+              "y": 439.40625,
+              "right": 301.984375,
+              "bottom": 534.0625,
+              "width": 94.65625,
+              "height": 94.65625
+            },
+            "border": "0px",
+            "visible": true,
+            "text": "BIT Kolkata"
+          }
+        ]
+      }
+    }
+  ],
+  "pass": true
+}

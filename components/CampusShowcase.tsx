@@ -9,7 +9,7 @@ export function CampusShowcase() {
       className="v39-campus-frame" aria-label={"Explore BIT " + campus.name}>
       <Image src={index === 0 ? "/media/cinematic/campus-opening.jpg" : campus.image}
         alt={"BIT " + campus.name + " campus"}
-        fill sizes="(max-width: 760px) 32vw, 162px" />
+        fill sizes="(max-width: 760px) 33vw, (max-width: 1100px) 160px, 190px" />
       <span className="v39-campus-name">BIT {campus.name}<ArrowUpRight aria-hidden="true" /></span>
     </Link>)}
   </div>;

@@ -18,6 +18,7 @@ import "./blue-sections-aura-v30.css";
 import "./open-happenings-v36.css";
 import "./bit-guide.css";
 import "./campus-grid-v39.css";
+import "./section-balance-v40.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BitGuide } from "@/components/BitGuide";

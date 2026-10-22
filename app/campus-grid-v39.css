@@ -1,9 +1,9 @@
-/* Six campuses stay visible together in the existing compact section. */
+/* Six square photographs meet edge to edge as one campus mosaic. */
 .v9-campuses .v39-campus-grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:12px;
-  width:min(100%,486px);
+  gap:0;
+  width:min(100%,570px);
   min-width:0;
   justify-self:center;
 }
@@ -13,8 +13,8 @@
   aspect-ratio:1;
   min-width:0;
   overflow:hidden;
-  border:3px solid #f5fafde6;
-  border-radius:2px;
+  border:0;
+  border-radius:0;
   background:#123b50;
   color:#fff;
   text-decoration:none;
@@ -29,7 +29,7 @@
 .v39-campus-name{
   position:absolute;z-index:2;inset:auto 10px 10px;
   display:flex;align-items:center;justify-content:space-between;gap:5px;
-  color:#fff;font-size:11px;font-weight:600;line-height:1.3;
+  color:#fff;font-size:12px;font-weight:600;line-height:1.3;
   letter-spacing:.055em;white-space:nowrap;
 }
 .v39-campus-name::before{content:"";position:absolute;left:0;bottom:calc(100% + 7px);width:18px;height:2px;background:#fff9}
@@ -38,15 +38,14 @@
   .v39-campus-frame:hover img{transform:scale(1.045)}
   .v39-campus-frame:hover .v39-campus-name svg{transform:translate(2px,-2px)}
 }
-.v39-campus-frame:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.v39-campus-frame:focus-visible{outline:2px solid #fff;outline-offset:-3px}
 @media(min-width:761px) and (max-width:1100px){
-  .v9-campuses .v39-campus-grid{width:min(100%,432px)}
+  .v9-campuses .v39-campus-grid{width:min(100%,480px)}
 }
 @media(max-width:760px){
   .v9-campuses .v9-campus-layout{grid-template-columns:minmax(0,1fr)}
   .v9-campuses .v9-campus-heading{min-width:0}
-  .v9-campuses .v39-campus-grid{width:min(100%,390px);gap:8px}
-  .v39-campus-frame{border-width:2px}
+  .v9-campuses .v39-campus-grid{width:min(100%,480px);gap:0}
   .v39-campus-name{inset:auto 7px 8px;font-size:10px;letter-spacing:.025em}
   .v39-campus-name svg{width:12px;height:12px}
 }

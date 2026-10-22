@@ -1,0 +1,42 @@
+/* Restore breathing room through native spacing and image proportions. */
+.v9-programmes{padding-block:34px}
+.v9-programmes .v9-section-top{margin-bottom:22px}
+.v9-programme-photo{height:clamp(186px,16vw,220px)}
+.v9-programme-label{margin-top:16px;padding-bottom:16px}
+.v9-admissions{padding-block:30px}
+.v9-admissions-lead .v9-eyebrow{margin-bottom:13px}
+.v9-admissions-lead>p:not(.v9-eyebrow){margin-top:18px}
+.v9-admission-actions{margin-top:22px;gap:17px}
+.v9-admission-image{height:166px;width:198px;bottom:-30px}
+.v9-notice-panel{padding:24px 26px 22px}
+.v9-notice-title{padding-bottom:13px}
+.v9-notice-list{max-height:250px}
+.v9-notice-list>a{padding-block:13px}
+.v9-notice-panel>.v9-link{margin-top:16px}
+.v9-research{padding-block:24px}
+.v9-research .v9-section-top{margin-bottom:16px}
+.v24-research-stage,.v9-research-accordion{height:308px}
+.v24-grant-card{padding-top:16px;padding-bottom:15px}
+.v24-grant-card>footer{padding-top:10px}
+.v9-campuses{padding-block:30px}
+.v9-campus-heading>.v9-cta{margin-top:24px}
+@media(max-width:760px){
+  .v9-programmes{padding-block:28px}
+  .v9-programmes .v9-section-top{margin-bottom:20px}
+  .v9-programme-photo{height:144px}
+  .v9-programme-label{margin-top:14px;padding-bottom:14px}
+  .v9-admissions{padding-block:28px}
+  .v9-admissions-grid{gap:26px}
+  .v9-admissions-lead>p:not(.v9-eyebrow){margin-top:16px}
+  .v9-admission-actions{margin-top:20px;gap:16px}
+  .v9-notice-panel{padding:22px 22px 20px}
+  .v9-notice-list{max-height:238px}
+  .v9-notice-list>a{padding-block:12px}
+  .v9-notice-panel>.v9-link{margin-top:15px}
+  .v9-research{padding-block:24px}
+  .v24-research-stage{height:auto;min-height:342px}
+  .v24-sponsored{height:342px}
+  .v9-research-accordion{height:auto}
+  .v9-campuses{padding-block:28px}
+  .v9-campus-heading>.v9-cta{margin:0}
+}

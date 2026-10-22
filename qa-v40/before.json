@@ -1,0 +1,334 @@
+{
+  "viewports": [
+    {
+      "width": 1534,
+      "sections": {
+        "welcome": {
+          "height": 344,
+          "paddingTop": "18.75px",
+          "paddingBottom": "18.75px"
+        },
+        "admissions": {
+          "height": 369,
+          "paddingTop": "18.75px",
+          "paddingBottom": "18.75px"
+        },
+        "programmes": {
+          "height": 321,
+          "paddingTop": "18.75px",
+          "paddingBottom": "18.75px"
+        },
+        "research": {
+          "height": 445,
+          "paddingTop": "15px",
+          "paddingBottom": "15px"
+        },
+        "campuses": {
+          "height": 358,
+          "paddingTop": "18.75px",
+          "paddingBottom": "18.75px"
+        },
+        "events": {
+          "height": 425,
+          "paddingTop": "15px",
+          "paddingBottom": "15px"
+        },
+        "happenings": {
+          "height": 1144,
+          "paddingTop": "15px",
+          "paddingBottom": "15px"
+        }
+      },
+      "programmeImage": {
+        "height": 128,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "noticeList": {
+        "height": 215,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "grant": {
+        "height": 233,
+        "paddingTop": "13px",
+        "paddingBottom": "12px"
+      },
+      "grid": {
+        "height": 320,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "copy": [
+        "BIRLA INSTITUTE OF TECHNOLOGYAdmissions.One of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...Admission Enquiry BIRLA INSTITUTE OF TECHNOLOGY, MESRAAdmission EnquiryProgram- None -MBAIMBAPh.D.Diploma in EngineeringDiploma in Engineering (Lateral Entry)M.TechM.ScMaster of PlanningM.PharmMCAMA Liberal ArtsM.Sc. Animation DesignBBABCAB.Sc AI and Data ScienceB.Sc. Visual CommunicationB.Com. (Hons./Hons. with Research)B.Sc. in Animation & MultimediaIntegrated Bachelor of Science - Master of ScienceBachelor of ArchitectureBachelor of Hotel ManagementBMLTB.Sc. Business AnalyticsB.Tech. Lateral EntryB.Tech. Integrated MScB.Tech. Jaipur Off CampusNameEmailPhoneYour EnquiryI agree to receive Information about Birla Institute of Technology, MesraPrepare enquiry Download Brochure 2026-2027 Current Admission Notice0601Students Induction Programme MO-2026Updated on 15.09.202602Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.202603Admission Closure Notice AY MO-2024Updated on 14.07.202304List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.202605Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.202606Admission Closure Notice AY MO-2022Updated on 12.12.2022More ",
+        "Our AcademicPrograms.01UGUG Programs02PGPG Programs03PhDPh.D. Programs04ONLINEOnline Programs",
+        "Research atBIT Mesra.Research at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...Sponsored ResearchResearch AreasRecent Grants 04 projects01 / 04Dr. Ashoke SharonChemistry01Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogsFunding AgencyANRF-ARGProject Amount₹42,58,080OngoingAbhimanyu DevPharmaceutical Sciences and Tech02Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarctionFunding AgencyANRF-ARGProject Amount₹60,00,000OngoingDr. Anindita BeraMathematics03Engineering Quantum Network for Scalable Quantum TechnologyFunding AgencyANRF-ARGProject Amount₹28,44,480OngoingDr. G T MohanrajChemical Engineering04Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arraysFunding AgencyANRF-IRGProject Amount₹50,00,000Ongoing01AI, Cybersecurity & Data ScienceResearch in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…Know More 02Sustainable Energy & Electric MobilityResearch in Sustainable Energy & Electric Mobility focuses on renewable energy technologies, electric…Know More 03Space Engineering & RocketryResearch in Space Engineering & Rocketry focuses on advanced propulsion systems, aerospace technologies,…Know More ",
+        "BIRLA INSTITUTE OF TECHNOLOGYOurCampuses.Virtual Tour BIT MesraBIT PatnaBIT JaipurBIT DeogharBIT NoidaBIT Kolkata"
+      ]
+    },
+    {
+      "width": 1366,
+      "sections": {
+        "welcome": {
+          "height": 384,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "admissions": {
+          "height": 368,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "programmes": {
+          "height": 310,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "research": {
+          "height": 443,
+          "paddingTop": "14px",
+          "paddingBottom": "14px"
+        },
+        "campuses": {
+          "height": 356,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "events": {
+          "height": 415,
+          "paddingTop": "14px",
+          "paddingBottom": "14px"
+        },
+        "happenings": {
+          "height": 1134,
+          "paddingTop": "14px",
+          "paddingBottom": "14px"
+        }
+      },
+      "programmeImage": {
+        "height": 128,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "noticeList": {
+        "height": 215,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "grant": {
+        "height": 233,
+        "paddingTop": "13px",
+        "paddingBottom": "12px"
+      },
+      "grid": {
+        "height": 320,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "copy": [
+        "BIRLA INSTITUTE OF TECHNOLOGYAdmissions.One of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...Admission Enquiry BIRLA INSTITUTE OF TECHNOLOGY, MESRAAdmission EnquiryProgram- None -MBAIMBAPh.D.Diploma in EngineeringDiploma in Engineering (Lateral Entry)M.TechM.ScMaster of PlanningM.PharmMCAMA Liberal ArtsM.Sc. Animation DesignBBABCAB.Sc AI and Data ScienceB.Sc. Visual CommunicationB.Com. (Hons./Hons. with Research)B.Sc. in Animation & MultimediaIntegrated Bachelor of Science - Master of ScienceBachelor of ArchitectureBachelor of Hotel ManagementBMLTB.Sc. Business AnalyticsB.Tech. Lateral EntryB.Tech. Integrated MScB.Tech. Jaipur Off CampusNameEmailPhoneYour EnquiryI agree to receive Information about Birla Institute of Technology, MesraPrepare enquiry Download Brochure 2026-2027 Current Admission Notice0601Students Induction Programme MO-2026Updated on 15.09.202602Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.202603Admission Closure Notice AY MO-2024Updated on 14.07.202304List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.202605Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.202606Admission Closure Notice AY MO-2022Updated on 12.12.2022More ",
+        "Our AcademicPrograms.01UGUG Programs02PGPG Programs03PhDPh.D. Programs04ONLINEOnline Programs",
+        "Research atBIT Mesra.Research at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...Sponsored ResearchResearch AreasRecent Grants 04 projects01 / 04Dr. Ashoke SharonChemistry01Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogsFunding AgencyANRF-ARGProject Amount₹42,58,080OngoingAbhimanyu DevPharmaceutical Sciences and Tech02Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarctionFunding AgencyANRF-ARGProject Amount₹60,00,000OngoingDr. Anindita BeraMathematics03Engineering Quantum Network for Scalable Quantum TechnologyFunding AgencyANRF-ARGProject Amount₹28,44,480OngoingDr. G T MohanrajChemical Engineering04Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arraysFunding AgencyANRF-IRGProject Amount₹50,00,000Ongoing01AI, Cybersecurity & Data ScienceResearch in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…Know More 02Sustainable Energy & Electric MobilityResearch in Sustainable Energy & Electric Mobility focuses on renewable energy technologies, electric…Know More 03Space Engineering & RocketryResearch in Space Engineering & Rocketry focuses on advanced propulsion systems, aerospace technologies,…Know More ",
+        "BIRLA INSTITUTE OF TECHNOLOGYOurCampuses.Virtual Tour BIT MesraBIT PatnaBIT JaipurBIT DeogharBIT NoidaBIT Kolkata"
+      ]
+    },
+    {
+      "width": 1024,
+      "sections": {
+        "welcome": {
+          "height": 357,
+          "paddingTop": "19.2px",
+          "paddingBottom": "19.2px"
+        },
+        "admissions": {
+          "height": 370,
+          "paddingTop": "19.2px",
+          "paddingBottom": "19.2px"
+        },
+        "programmes": {
+          "height": 328,
+          "paddingTop": "19.2px",
+          "paddingBottom": "19.2px"
+        },
+        "research": {
+          "height": 452,
+          "paddingTop": "15.36px",
+          "paddingBottom": "15.36px"
+        },
+        "campuses": {
+          "height": 322,
+          "paddingTop": "19.2px",
+          "paddingBottom": "19.2px"
+        },
+        "events": {
+          "height": 411,
+          "paddingTop": "15.36px",
+          "paddingBottom": "15.36px"
+        },
+        "happenings": {
+          "height": 1270,
+          "paddingTop": "15.36px",
+          "paddingBottom": "15.36px"
+        }
+      },
+      "programmeImage": {
+        "height": 128,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "noticeList": {
+        "height": 215,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "grant": {
+        "height": 233,
+        "paddingTop": "13px",
+        "paddingBottom": "12px"
+      },
+      "grid": {
+        "height": 284,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "copy": [
+        "BIRLA INSTITUTE OF TECHNOLOGYAdmissions.One of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...Admission Enquiry BIRLA INSTITUTE OF TECHNOLOGY, MESRAAdmission EnquiryProgram- None -MBAIMBAPh.D.Diploma in EngineeringDiploma in Engineering (Lateral Entry)M.TechM.ScMaster of PlanningM.PharmMCAMA Liberal ArtsM.Sc. Animation DesignBBABCAB.Sc AI and Data ScienceB.Sc. Visual CommunicationB.Com. (Hons./Hons. with Research)B.Sc. in Animation & MultimediaIntegrated Bachelor of Science - Master of ScienceBachelor of ArchitectureBachelor of Hotel ManagementBMLTB.Sc. Business AnalyticsB.Tech. Lateral EntryB.Tech. Integrated MScB.Tech. Jaipur Off CampusNameEmailPhoneYour EnquiryI agree to receive Information about Birla Institute of Technology, MesraPrepare enquiry Download Brochure 2026-2027 Current Admission Notice0601Students Induction Programme MO-2026Updated on 15.09.202602Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.202603Admission Closure Notice AY MO-2024Updated on 14.07.202304List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.202605Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.202606Admission Closure Notice AY MO-2022Updated on 12.12.2022More ",
+        "Our AcademicPrograms.01UGUG Programs02PGPG Programs03PhDPh.D. Programs04ONLINEOnline Programs",
+        "Research atBIT Mesra.Research at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...Sponsored ResearchResearch AreasRecent Grants 04 projects01 / 04Dr. Ashoke SharonChemistry01Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogsFunding AgencyANRF-ARGProject Amount₹42,58,080OngoingAbhimanyu DevPharmaceutical Sciences and Tech02Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarctionFunding AgencyANRF-ARGProject Amount₹60,00,000OngoingDr. Anindita BeraMathematics03Engineering Quantum Network for Scalable Quantum TechnologyFunding AgencyANRF-ARGProject Amount₹28,44,480OngoingDr. G T MohanrajChemical Engineering04Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arraysFunding AgencyANRF-IRGProject Amount₹50,00,000Ongoing01AI, Cybersecurity & Data ScienceResearch in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…Know More 02Sustainable Energy & Electric MobilityResearch in Sustainable Energy & Electric Mobility focuses on renewable energy technologies, electric…Know More 03Space Engineering & RocketryResearch in Space Engineering & Rocketry focuses on advanced propulsion systems, aerospace technologies,…Know More ",
+        "BIRLA INSTITUTE OF TECHNOLOGYOurCampuses.Virtual Tour BIT MesraBIT PatnaBIT JaipurBIT DeogharBIT NoidaBIT Kolkata"
+      ]
+    },
+    {
+      "width": 390,
+      "sections": {
+        "welcome": {
+          "height": 537,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "admissions": {
+          "height": 665,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "programmes": {
+          "height": 511,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "research": {
+          "height": 624,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "campuses": {
+          "height": 391,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "events": {
+          "height": 495,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "happenings": {
+          "height": 1202,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        }
+      },
+      "programmeImage": {
+        "height": 100,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "noticeList": {
+        "height": 210,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "grant": {
+        "height": 265,
+        "paddingTop": "14px",
+        "paddingBottom": "12px"
+      },
+      "grid": {
+        "height": 233,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "copy": [
+        "BIRLA INSTITUTE OF TECHNOLOGYAdmissions.One of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...Admission Enquiry BIRLA INSTITUTE OF TECHNOLOGY, MESRAAdmission EnquiryProgram- None -MBAIMBAPh.D.Diploma in EngineeringDiploma in Engineering (Lateral Entry)M.TechM.ScMaster of PlanningM.PharmMCAMA Liberal ArtsM.Sc. Animation DesignBBABCAB.Sc AI and Data ScienceB.Sc. Visual CommunicationB.Com. (Hons./Hons. with Research)B.Sc. in Animation & MultimediaIntegrated Bachelor of Science - Master of ScienceBachelor of ArchitectureBachelor of Hotel ManagementBMLTB.Sc. Business AnalyticsB.Tech. Lateral EntryB.Tech. Integrated MScB.Tech. Jaipur Off CampusNameEmailPhoneYour EnquiryI agree to receive Information about Birla Institute of Technology, MesraPrepare enquiry Download Brochure 2026-2027 Current Admission Notice0601Students Induction Programme MO-2026Updated on 15.09.202602Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.202603Admission Closure Notice AY MO-2024Updated on 14.07.202304List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.202605Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.202606Admission Closure Notice AY MO-2022Updated on 12.12.2022More ",
+        "Our AcademicPrograms.01UGUG Programs02PGPG Programs03PhDPh.D. Programs04ONLINEOnline Programs",
+        "Research atBIT Mesra.Research at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...Sponsored ResearchResearch AreasRecent Grants 04 projects01 / 04Dr. Ashoke SharonChemistry01Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogsFunding AgencyANRF-ARGProject Amount₹42,58,080OngoingAbhimanyu DevPharmaceutical Sciences and Tech02Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarctionFunding AgencyANRF-ARGProject Amount₹60,00,000OngoingDr. Anindita BeraMathematics03Engineering Quantum Network for Scalable Quantum TechnologyFunding AgencyANRF-ARGProject Amount₹28,44,480OngoingDr. G T MohanrajChemical Engineering04Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arraysFunding AgencyANRF-IRGProject Amount₹50,00,000Ongoing01AI, Cybersecurity & Data ScienceResearch in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…Know More 02Sustainable Energy & Electric MobilityResearch in Sustainable Energy & Electric Mobility focuses on renewable energy technologies, electric…Know More 03Space Engineering & RocketryResearch in Space Engineering & Rocketry focuses on advanced propulsion systems, aerospace technologies,…Know More ",
+        "BIRLA INSTITUTE OF TECHNOLOGYOurCampuses.Virtual Tour BIT MesraBIT PatnaBIT JaipurBIT DeogharBIT NoidaBIT Kolkata"
+      ]
+    },
+    {
+      "width": 320,
+      "sections": {
+        "welcome": {
+          "height": 595,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "admissions": {
+          "height": 680,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "programmes": {
+          "height": 505,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "research": {
+          "height": 638,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "campuses": {
+          "height": 322,
+          "paddingTop": "22px",
+          "paddingBottom": "22px"
+        },
+        "events": {
+          "height": 500,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        },
+        "happenings": {
+          "height": 1243,
+          "paddingTop": "18px",
+          "paddingBottom": "18px"
+        }
+      },
+      "programmeImage": {
+        "height": 100,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "noticeList": {
+        "height": 210,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "grant": {
+        "height": 265,
+        "paddingTop": "14px",
+        "paddingBottom": "12px"
+      },
+      "grid": {
+        "height": 187,
+        "paddingTop": "0px",
+        "paddingBottom": "0px"
+      },
+      "copy": [
+        "BIRLA INSTITUTE OF TECHNOLOGYAdmissions.One of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...Admission Enquiry BIRLA INSTITUTE OF TECHNOLOGY, MESRAAdmission EnquiryProgram- None -MBAIMBAPh.D.Diploma in EngineeringDiploma in Engineering (Lateral Entry)M.TechM.ScMaster of PlanningM.PharmMCAMA Liberal ArtsM.Sc. Animation DesignBBABCAB.Sc AI and Data ScienceB.Sc. Visual CommunicationB.Com. (Hons./Hons. with Research)B.Sc. in Animation & MultimediaIntegrated Bachelor of Science - Master of ScienceBachelor of ArchitectureBachelor of Hotel ManagementBMLTB.Sc. Business AnalyticsB.Tech. Lateral EntryB.Tech. Integrated MScB.Tech. Jaipur Off CampusNameEmailPhoneYour EnquiryI agree to receive Information about Birla Institute of Technology, MesraPrepare enquiry Download Brochure 2026-2027 Current Admission Notice0601Students Induction Programme MO-2026Updated on 15.09.202602Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.202603Admission Closure Notice AY MO-2024Updated on 14.07.202304List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.202605Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.202606Admission Closure Notice AY MO-2022Updated on 12.12.2022More ",
+        "Our AcademicPrograms.01UGUG Programs02PGPG Programs03PhDPh.D. Programs04ONLINEOnline Programs",
+        "Research atBIT Mesra.Research at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...Sponsored ResearchResearch AreasRecent Grants 04 projects01 / 04Dr. Ashoke SharonChemistry01Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogsFunding AgencyANRF-ARGProject Amount₹42,58,080OngoingAbhimanyu DevPharmaceutical Sciences and Tech02Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarctionFunding AgencyANRF-ARGProject Amount₹60,00,000OngoingDr. Anindita BeraMathematics03Engineering Quantum Network for Scalable Quantum TechnologyFunding AgencyANRF-ARGProject Amount₹28,44,480OngoingDr. G T MohanrajChemical Engineering04Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arraysFunding AgencyANRF-IRGProject Amount₹50,00,000Ongoing01AI, Cybersecurity & Data ScienceResearch in Artificial Intelligence, Cybersecurity, and Data Science focuses on developing intelligent…Know More 02Sustainable Energy & Electric MobilityResearch in Sustainable Energy & Electric Mobility focuses on renewable energy technologies, electric…Know More 03Space Engineering & RocketryResearch in Space Engineering & Rocketry focuses on advanced propulsion systems, aerospace technologies,…Know More ",
+        "BIRLA INSTITUTE OF TECHNOLOGYOurCampuses.Virtual Tour BIT MesraBIT PatnaBIT JaipurBIT DeogharBIT NoidaBIT Kolkata"
+      ]
+    }
+  ]
+}
