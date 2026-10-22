@@ -1,0 +1,1134 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "section": {
+        "x": 0,
+        "y": 404.671875,
+        "width": 1920,
+        "height": 372,
+        "right": 1920,
+        "bottom": 776.671875
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 952.4375,
+            "y": 430.671875,
+            "width": 154,
+            "height": 154,
+            "right": 1106.4375,
+            "bottom": 584.671875
+          },
+          "nameRect": {
+            "x": 965.4375,
+            "y": 557.375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1093.4375,
+            "bottom": 571.671875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 1118.4375,
+            "y": 430.671875,
+            "width": 154,
+            "height": 154,
+            "right": 1272.4375,
+            "bottom": 584.671875
+          },
+          "nameRect": {
+            "x": 1131.4375,
+            "y": 557.375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1259.4375,
+            "bottom": 571.671875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 1284.4375,
+            "y": 430.671875,
+            "width": 154,
+            "height": 154,
+            "right": 1438.4375,
+            "bottom": 584.671875
+          },
+          "nameRect": {
+            "x": 1297.4375,
+            "y": 557.375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1425.4375,
+            "bottom": 571.671875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 952.4375,
+            "y": 596.671875,
+            "width": 154,
+            "height": 154,
+            "right": 1106.4375,
+            "bottom": 750.671875
+          },
+          "nameRect": {
+            "x": 965.4375,
+            "y": 723.375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1093.4375,
+            "bottom": 737.671875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 1118.4375,
+            "y": 596.671875,
+            "width": 154,
+            "height": 154,
+            "right": 1272.4375,
+            "bottom": 750.671875
+          },
+          "nameRect": {
+            "x": 1131.4375,
+            "y": 723.375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1259.4375,
+            "bottom": 737.671875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 1284.4375,
+            "y": 596.671875,
+            "width": 154,
+            "height": 154,
+            "right": 1438.4375,
+            "bottom": 750.671875
+          },
+          "nameRect": {
+            "x": 1297.4375,
+            "y": 723.375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1425.4375,
+            "bottom": 737.671875
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 1534,
+      "height": 750,
+      "section": {
+        "x": 0,
+        "y": 247.171875,
+        "width": 1534,
+        "height": 357.5,
+        "right": 1534,
+        "bottom": 604.671875
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 756.703125,
+            "y": 265.921875,
+            "width": 154,
+            "height": 154,
+            "right": 910.703125,
+            "bottom": 419.921875
+          },
+          "nameRect": {
+            "x": 769.703125,
+            "y": 392.625,
+            "width": 128,
+            "height": 14.296875,
+            "right": 897.703125,
+            "bottom": 406.921875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 922.703125,
+            "y": 265.921875,
+            "width": 154,
+            "height": 154,
+            "right": 1076.703125,
+            "bottom": 419.921875
+          },
+          "nameRect": {
+            "x": 935.703125,
+            "y": 392.625,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1063.703125,
+            "bottom": 406.921875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 1088.703125,
+            "y": 265.921875,
+            "width": 154,
+            "height": 154,
+            "right": 1242.703125,
+            "bottom": 419.921875
+          },
+          "nameRect": {
+            "x": 1101.703125,
+            "y": 392.625,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1229.703125,
+            "bottom": 406.921875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 756.703125,
+            "y": 431.921875,
+            "width": 154,
+            "height": 154,
+            "right": 910.703125,
+            "bottom": 585.921875
+          },
+          "nameRect": {
+            "x": 769.703125,
+            "y": 558.625,
+            "width": 128,
+            "height": 14.296875,
+            "right": 897.703125,
+            "bottom": 572.921875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 922.703125,
+            "y": 431.921875,
+            "width": 154,
+            "height": 154,
+            "right": 1076.703125,
+            "bottom": 585.921875
+          },
+          "nameRect": {
+            "x": 935.703125,
+            "y": 558.625,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1063.703125,
+            "bottom": 572.921875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 1088.703125,
+            "y": 431.921875,
+            "width": 154,
+            "height": 154,
+            "right": 1242.703125,
+            "bottom": 585.921875
+          },
+          "nameRect": {
+            "x": 1101.703125,
+            "y": 558.625,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1229.703125,
+            "bottom": 572.921875
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 650,
+      "section": {
+        "x": 0,
+        "y": 198.03125,
+        "width": 1366,
+        "height": 356,
+        "right": 1366,
+        "bottom": 554.03125
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 647.1875,
+            "y": 216.03125,
+            "width": 154,
+            "height": 154,
+            "right": 801.1875,
+            "bottom": 370.03125
+          },
+          "nameRect": {
+            "x": 660.1875,
+            "y": 342.734375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 788.1875,
+            "bottom": 357.03125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 813.1875,
+            "y": 216.03125,
+            "width": 154,
+            "height": 154,
+            "right": 967.1875,
+            "bottom": 370.03125
+          },
+          "nameRect": {
+            "x": 826.1875,
+            "y": 342.734375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 954.1875,
+            "bottom": 357.03125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 979.1875,
+            "y": 216.03125,
+            "width": 154,
+            "height": 154,
+            "right": 1133.1875,
+            "bottom": 370.03125
+          },
+          "nameRect": {
+            "x": 992.1875,
+            "y": 342.734375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1120.1875,
+            "bottom": 357.03125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 647.1875,
+            "y": 382.03125,
+            "width": 154,
+            "height": 154,
+            "right": 801.1875,
+            "bottom": 536.03125
+          },
+          "nameRect": {
+            "x": 660.1875,
+            "y": 508.734375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 788.1875,
+            "bottom": 523.03125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 813.1875,
+            "y": 382.03125,
+            "width": 154,
+            "height": 154,
+            "right": 967.1875,
+            "bottom": 536.03125
+          },
+          "nameRect": {
+            "x": 826.1875,
+            "y": 508.734375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 954.1875,
+            "bottom": 523.03125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 979.1875,
+            "y": 382.03125,
+            "width": 154,
+            "height": 154,
+            "right": 1133.1875,
+            "bottom": 536.03125
+          },
+          "nameRect": {
+            "x": 992.1875,
+            "y": 508.734375,
+            "width": 128,
+            "height": 14.296875,
+            "right": 1120.1875,
+            "bottom": 523.03125
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "section": {
+        "x": 0,
+        "y": 273.671875,
+        "width": 1024,
+        "height": 322.375,
+        "right": 1024,
+        "bottom": 596.046875
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 458.796875,
+            "y": 292.859375,
+            "width": 136,
+            "height": 136,
+            "right": 594.796875,
+            "bottom": 428.859375
+          },
+          "nameRect": {
+            "x": 471.796875,
+            "y": 401.5625,
+            "width": 110,
+            "height": 14.296875,
+            "right": 581.796875,
+            "bottom": 415.859375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 606.796875,
+            "y": 292.859375,
+            "width": 136,
+            "height": 136,
+            "right": 742.796875,
+            "bottom": 428.859375
+          },
+          "nameRect": {
+            "x": 619.796875,
+            "y": 401.5625,
+            "width": 110,
+            "height": 14.296875,
+            "right": 729.796875,
+            "bottom": 415.859375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 754.796875,
+            "y": 292.859375,
+            "width": 136,
+            "height": 136,
+            "right": 890.796875,
+            "bottom": 428.859375
+          },
+          "nameRect": {
+            "x": 767.796875,
+            "y": 401.5625,
+            "width": 110,
+            "height": 14.296875,
+            "right": 877.796875,
+            "bottom": 415.859375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 458.796875,
+            "y": 440.859375,
+            "width": 136,
+            "height": 136,
+            "right": 594.796875,
+            "bottom": 576.859375
+          },
+          "nameRect": {
+            "x": 471.796875,
+            "y": 549.5625,
+            "width": 110,
+            "height": 14.296875,
+            "right": 581.796875,
+            "bottom": 563.859375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 606.796875,
+            "y": 440.859375,
+            "width": 136,
+            "height": 136,
+            "right": 742.796875,
+            "bottom": 576.859375
+          },
+          "nameRect": {
+            "x": 619.796875,
+            "y": 549.5625,
+            "width": 110,
+            "height": 14.296875,
+            "right": 729.796875,
+            "bottom": 563.859375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 754.796875,
+            "y": 440.859375,
+            "width": 136,
+            "height": 136,
+            "right": 890.796875,
+            "bottom": 576.859375
+          },
+          "nameRect": {
+            "x": 767.796875,
+            "y": 549.5625,
+            "width": 110,
+            "height": 14.296875,
+            "right": 877.796875,
+            "bottom": 563.859375
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "height": 800,
+      "section": {
+        "x": 0,
+        "y": 242.265625,
+        "width": 760,
+        "height": 417.9375,
+        "right": 760,
+        "bottom": 660.203125
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 185,
+            "y": 380.859375,
+            "width": 124.65625,
+            "height": 124.65625,
+            "right": 309.65625,
+            "bottom": 505.515625
+          },
+          "nameRect": {
+            "x": 194,
+            "y": 482.515625,
+            "width": 106.65625,
+            "height": 13,
+            "right": 300.65625,
+            "bottom": 495.515625
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 317.65625,
+            "y": 380.859375,
+            "width": 124.671875,
+            "height": 124.671875,
+            "right": 442.328125,
+            "bottom": 505.53125
+          },
+          "nameRect": {
+            "x": 326.65625,
+            "y": 482.53125,
+            "width": 106.671875,
+            "height": 13,
+            "right": 433.328125,
+            "bottom": 495.53125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 450.328125,
+            "y": 380.859375,
+            "width": 124.65625,
+            "height": 124.65625,
+            "right": 574.984375,
+            "bottom": 505.515625
+          },
+          "nameRect": {
+            "x": 459.328125,
+            "y": 482.515625,
+            "width": 106.65625,
+            "height": 13,
+            "right": 565.984375,
+            "bottom": 495.515625
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 185,
+            "y": 513.53125,
+            "width": 124.65625,
+            "height": 124.65625,
+            "right": 309.65625,
+            "bottom": 638.1875
+          },
+          "nameRect": {
+            "x": 194,
+            "y": 615.1875,
+            "width": 106.65625,
+            "height": 13,
+            "right": 300.65625,
+            "bottom": 628.1875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 317.65625,
+            "y": 513.53125,
+            "width": 124.671875,
+            "height": 124.671875,
+            "right": 442.328125,
+            "bottom": 638.203125
+          },
+          "nameRect": {
+            "x": 326.65625,
+            "y": 615.203125,
+            "width": 106.671875,
+            "height": 13,
+            "right": 433.328125,
+            "bottom": 628.203125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 450.328125,
+            "y": 513.53125,
+            "width": 124.65625,
+            "height": 124.65625,
+            "right": 574.984375,
+            "bottom": 638.1875
+          },
+          "nameRect": {
+            "x": 459.328125,
+            "y": 615.1875,
+            "width": 106.65625,
+            "height": 13,
+            "right": 565.984375,
+            "bottom": 628.1875
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "section": {
+        "x": 0,
+        "y": 271.109375,
+        "width": 390,
+        "height": 390.6875,
+        "right": 390,
+        "bottom": 661.796875
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 18,
+            "y": 406.453125,
+            "width": 112.65625,
+            "height": 112.65625,
+            "right": 130.65625,
+            "bottom": 519.109375
+          },
+          "nameRect": {
+            "x": 27,
+            "y": 496.109375,
+            "width": 94.65625,
+            "height": 13,
+            "right": 121.65625,
+            "bottom": 509.109375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 138.65625,
+            "y": 406.453125,
+            "width": 112.671875,
+            "height": 112.671875,
+            "right": 251.328125,
+            "bottom": 519.125
+          },
+          "nameRect": {
+            "x": 147.65625,
+            "y": 496.125,
+            "width": 94.671875,
+            "height": 13,
+            "right": 242.328125,
+            "bottom": 509.125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 259.328125,
+            "y": 406.453125,
+            "width": 112.65625,
+            "height": 112.65625,
+            "right": 371.984375,
+            "bottom": 519.109375
+          },
+          "nameRect": {
+            "x": 268.328125,
+            "y": 496.109375,
+            "width": 94.65625,
+            "height": 13,
+            "right": 362.984375,
+            "bottom": 509.109375
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 18,
+            "y": 527.125,
+            "width": 112.65625,
+            "height": 112.65625,
+            "right": 130.65625,
+            "bottom": 639.78125
+          },
+          "nameRect": {
+            "x": 27,
+            "y": 616.78125,
+            "width": 94.65625,
+            "height": 13,
+            "right": 121.65625,
+            "bottom": 629.78125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 138.65625,
+            "y": 527.125,
+            "width": 112.671875,
+            "height": 112.671875,
+            "right": 251.328125,
+            "bottom": 639.796875
+          },
+          "nameRect": {
+            "x": 147.65625,
+            "y": 616.796875,
+            "width": 94.671875,
+            "height": 13,
+            "right": 242.328125,
+            "bottom": 629.796875
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 259.328125,
+            "y": 527.125,
+            "width": 112.65625,
+            "height": 112.65625,
+            "right": 371.984375,
+            "bottom": 639.78125
+          },
+          "nameRect": {
+            "x": 268.328125,
+            "y": 616.78125,
+            "width": 94.65625,
+            "height": 13,
+            "right": 362.984375,
+            "bottom": 629.78125
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 700,
+      "section": {
+        "x": 0,
+        "y": 233.359375,
+        "width": 320,
+        "height": 322.0625,
+        "right": 320,
+        "bottom": 555.421875
+      },
+      "background": "fixed, fixed",
+      "overflow": 0,
+      "buttons": 0,
+      "frames": [
+        {
+          "name": "Explore BIT Mesra",
+          "text": "BIT Mesra",
+          "href": "/content/groups-1",
+          "src": "/_next/image?url=%2Fmedia%2Fcinematic%2Fcampus-opening.jpg&w=3840&q=75",
+          "rect": {
+            "x": 18,
+            "y": 346.734375,
+            "width": 89.328125,
+            "height": 89.328125,
+            "right": 107.328125,
+            "bottom": 436.0625
+          },
+          "nameRect": {
+            "x": 25,
+            "y": 415.0625,
+            "width": 75.328125,
+            "height": 12,
+            "right": 100.328125,
+            "bottom": 427.0625
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Patna",
+          "text": "BIT Patna",
+          "href": "/content/groups-2",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-patna.png&w=3840&q=75",
+          "rect": {
+            "x": 115.328125,
+            "y": 346.734375,
+            "width": 89.328125,
+            "height": 89.328125,
+            "right": 204.65625,
+            "bottom": 436.0625
+          },
+          "nameRect": {
+            "x": 122.328125,
+            "y": 415.0625,
+            "width": 75.328125,
+            "height": 12,
+            "right": 197.65625,
+            "bottom": 427.0625
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Jaipur",
+          "text": "BIT Jaipur",
+          "href": "/content/groups-3",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-jaipur.png&w=3840&q=75",
+          "rect": {
+            "x": 212.65625,
+            "y": 346.734375,
+            "width": 89.34375,
+            "height": 89.34375,
+            "right": 302,
+            "bottom": 436.078125
+          },
+          "nameRect": {
+            "x": 219.65625,
+            "y": 415.078125,
+            "width": 75.34375,
+            "height": 12,
+            "right": 295,
+            "bottom": 427.078125
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Deoghar",
+          "text": "BIT Deoghar",
+          "href": "/content/groups-4",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-deoghar.png&w=3840&q=75",
+          "rect": {
+            "x": 18,
+            "y": 444.078125,
+            "width": 89.328125,
+            "height": 89.328125,
+            "right": 107.328125,
+            "bottom": 533.40625
+          },
+          "nameRect": {
+            "x": 25,
+            "y": 512.40625,
+            "width": 75.328125,
+            "height": 12,
+            "right": 100.328125,
+            "bottom": 524.40625
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Noida",
+          "text": "BIT Noida",
+          "href": "/content/groups-5",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-noida.png&w=3840&q=75",
+          "rect": {
+            "x": 115.328125,
+            "y": 444.078125,
+            "width": 89.328125,
+            "height": 89.328125,
+            "right": 204.65625,
+            "bottom": 533.40625
+          },
+          "nameRect": {
+            "x": 122.328125,
+            "y": 512.40625,
+            "width": 75.328125,
+            "height": 12,
+            "right": 197.65625,
+            "bottom": 524.40625
+          },
+          "visible": true,
+          "hittable": true
+        },
+        {
+          "name": "Explore BIT Kolkata",
+          "text": "BIT Kolkata",
+          "href": "/content/groups-14",
+          "src": "/_next/image?url=%2Fmedia%2Fcampus-kolkata.png&w=3840&q=75",
+          "rect": {
+            "x": 212.65625,
+            "y": 444.078125,
+            "width": 89.34375,
+            "height": 89.34375,
+            "right": 302,
+            "bottom": 533.421875
+          },
+          "nameRect": {
+            "x": 219.65625,
+            "y": 512.421875,
+            "width": 75.34375,
+            "height": 12,
+            "right": 295,
+            "bottom": 524.421875
+          },
+          "visible": true,
+          "hittable": true
+        }
+      ]
+    }
+  ],
+  "reducedTransition": "0s",
+  "pass": true
+}
