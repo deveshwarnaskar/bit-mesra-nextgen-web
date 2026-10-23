@@ -18,7 +18,7 @@
 .v41-site-new .v9-programmes{padding-block:50px}
 .v41-site-new .v9-programmes .v9-section-top{margin-bottom:26px}
 .v41-site-new .v9-programmes h2{font-size:clamp(46px,3.8vw,58px)}
-.v41-site-new .v9-programme-photo{height:clamp(220px,17.6vw,270px)}
+.v41-site-new .v9-programme-photo{height:auto;aspect-ratio:2/1}
 .v41-site-new .v9-programme-label{margin-top:17px;padding-bottom:17px}
 .v41-site-new .v9-admissions{padding-block:38px}
 .v41-site-new .v9-admission-actions{margin-top:23px}
@@ -33,7 +33,6 @@
  .v41-site-new .v9-programmes{padding-block:36px}
  .v41-site-new .v9-programmes .v9-section-top{margin-bottom:23px}
  .v41-site-new .v9-programmes h2{font-size:clamp(40px,11.6vw,48px)}
- .v41-site-new .v9-programme-photo{height:170px}
  .v41-site-new .v9-programme-label{margin-top:15px;padding-bottom:15px}
  .v41-site-new .v9-admissions{padding-block:32px}
  .v41-site-new .v9-admissions-grid{gap:29px}

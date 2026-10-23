@@ -1,0 +1,87 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "overflow": 0,
+      "frames": [
+        {
+          "width": 340.5,
+          "height": 170.25,
+          "loaded": true
+        },
+        {
+          "width": 340.5,
+          "height": 170.25,
+          "loaded": true
+        },
+        {
+          "width": 340.5,
+          "height": 170.25,
+          "loaded": true
+        },
+        {
+          "width": 340.5,
+          "height": 170.25,
+          "loaded": true
+        }
+      ],
+      "sectionHeight": 458
+    },
+    {
+      "width": 1366,
+      "overflow": 0,
+      "frames": [
+        {
+          "width": 298.5,
+          "height": 149.25,
+          "loaded": true
+        },
+        {
+          "width": 298.5,
+          "height": 149.25,
+          "loaded": true
+        },
+        {
+          "width": 298.5,
+          "height": 149.25,
+          "loaded": true
+        },
+        {
+          "width": 298.5,
+          "height": 149.25,
+          "loaded": true
+        }
+      ],
+      "sectionHeight": 427
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "frames": [
+        {
+          "width": 169,
+          "height": 84.5,
+          "loaded": true
+        },
+        {
+          "width": 169,
+          "height": 84.5,
+          "loaded": true
+        },
+        {
+          "width": 169,
+          "height": 84.5,
+          "loaded": true
+        },
+        {
+          "width": 169,
+          "height": 84.5,
+          "loaded": true
+        }
+      ],
+      "sectionHeight": 536
+    }
+  ],
+  "pass": true
+}
