@@ -1,0 +1,2534 @@
+{
+  "errors": [],
+  "steps": [
+    {
+      "step": 1,
+      "name": "01-first-impression-desktop",
+      "selector": null,
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "text": "Skip to main content\nMandatory Disclosure\nCareer\nInformation Corner\nVirtual tour ↗\n0651 2276052\nregistrar@bitmesra.ac.in\nAbout\nAdmissions\nAcademics\nResearch\nStudent Life\nPlacements\nMore\nERP\n↗\n\n70 years · Platinum Jubilee Celebration\n\nAnnouncement\nStudents Induction Programme MO-2026\n01 / 06\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nBIT\nMesra\nRANCHI, JHARKHAND\nEST. 1955\nApply Now\nBirla Institute of Technology, Mesra\n1955 — 2026\nScroll to discover\nSkip to main page\nAnnouncement\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\nWelcome to\nBIT Mesra.\n\nFounded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.\n\nKnow More\nEquipped for innovators\n\nOur state-of the-art facilities are at the intersection of learning and hands-on-experience, which equip students to deep dive into real-life work situations. From advanced labs with high-end servers to a wide gamut of print and digital learning resources in the library, students have the wherewithal at their disposal to engage in quality learning.\n\nKnow More\n0+\nYears of Legacy\n0+\nAlumni\n0\nAcres of Campus\n0\nPrograms Offered\n₹0 Cr+\nSanctioned Grant ↗\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nAdmissions.\n\nOne of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...\n\nAdmission Enquiry\nDownload Brochure 2026-2027\nCurrent Admission Notice\n06\n01\nStudents Induction Programme MO-2026\n\nUpdated on 15.09.2026\n\n02\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\n\nUpdated on 15.10.2026\n\n03\nAdmission Closure Notice AY MO-2024\n\nUpdated on 14.07.2023\n\n04\nList 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates\n\nUpdated on 30.07.2026\n\n05\nPh.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF\n\nUpdated on 13.08.2026\n\n06\nAdmission Closure Notice AY MO-2022\n\nUpdated on 12.12.2022\n\nMore\nOur Academic\nPrograms.\n01\nUG\nUG Programs\n02\nPG\nPG Programs\n03\nPhD\nPh.D. Programs\n04\nONLINE\nOnline Programs\nResearch at\nBIT Mesra.\n\nResearch at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...\n\nSponsored Research\nResearch Areas\nRecent Grants\n04 projects\n01 / 04\nDr. Ashoke Sharon\n\nChemistry\n\n01\nDevelopment of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogs\nFunding Agency\nANRF-ARG\nProject Amount\n₹42,58,080\nOngoing\nAbhimanyu Dev\n\nPharmaceutical Sciences and Tech\n\n02\nFully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarction\nFunding Agency\nANRF-ARG\nProject Amount\n₹60,00,000\nOngoing\nDr. Anindita Bera\n\nMathematics\n\n03\nEngineering Quantum Network for Scalable Quantum Technology\nFunding Agency\nANRF-ARG\nProject Amount\n₹28,44,480\nOngoing\nDr. G T Mohanraj\n\nChemical Engineering\n\n04\nDevelopment of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arrays\nFunding Agency\nANRF-IRG\nProject Amount\n₹50,00,000\nOngoing\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nOur\nCampuses.\nVirtual Tour\nBIT Mesra\nBIT Patna\nBIT Jaipur\nBIT Deoghar\nBIT Noida\nBIT Kolkata\nUpcoming\nEvents.\nMore\n11\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n11-Dec-2026 → 12-Dec-2026\n\nBIT Mesra, Ranchi\n07\nJAN\n22nd IASSH Annual International Conference on the th\n\n07-Jan-2027 → 09-Jan-2027\n\nBIT Mesra, Ranchi\n17\nDEC\nCall For Papers International Conference on Communic\n\n17-Dec-2026 → 18-Dec-2026\n\nBIT Mesra, Ranchi\n17\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n17-Dec-2026 → 18-Dec-2026\n\nBIT Mesra, Ranchi\nWhats Happening at\nBIT Mesra.\nBlog\n24-Sep-2026 · Mesra, Ranchi (India)\n\nSpecial Lectur",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "Mandatory Disclosure",
+            "href": "/search?q=Mandatory%20Disclosure",
+            "font": "10px",
+            "rect": {
+              "x": 93,
+              "y": 9.25,
+              "width": 100.921875,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Career",
+            "href": "/placements",
+            "font": "10px",
+            "rect": {
+              "x": 213.921875,
+              "y": 9.25,
+              "width": 31.1875,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Information Corner",
+            "href": "/search?q=Information%20Corner",
+            "font": "10px",
+            "rect": {
+              "x": 265.109375,
+              "y": 9.25,
+              "width": 87.703125,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Virtual tour ↗",
+            "href": "https://bitmesra.ac.in/virtual-tour/",
+            "font": "10px",
+            "rect": {
+              "x": 372.8125,
+              "y": 9.25,
+              "width": 61.890625,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "0651 2276052",
+            "href": "tel:+916512276052",
+            "font": "10px",
+            "rect": {
+              "x": 1073.609375,
+              "y": 9.25,
+              "width": 66.046875,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "registrar@bitmesra.ac.in",
+            "href": "mailto:registrar@bitmesra.ac.in",
+            "font": "10px",
+            "rect": {
+              "x": 1159.65625,
+              "y": 9.25,
+              "width": 113.34375,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "BIT Mesra home",
+            "href": "/",
+            "font": "16px",
+            "rect": {
+              "x": 32,
+              "y": 46.390625,
+              "width": 245,
+              "height": 49.203125
+            }
+          },
+          {
+            "tag": "A",
+            "name": "About",
+            "href": "/about",
+            "font": "12px",
+            "rect": {
+              "x": 556.59375,
+              "y": 30,
+              "width": 73.25,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Admissions",
+            "href": "/admissions",
+            "font": "12px",
+            "rect": {
+              "x": 629.84375,
+              "y": 30,
+              "width": 102.796875,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academics",
+            "href": "/academics",
+            "font": "12px",
+            "rect": {
+              "x": 732.640625,
+              "y": 30,
+              "width": 101.046875,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Research",
+            "href": "/research",
+            "font": "12px",
+            "rect": {
+              "x": 833.6875,
+              "y": 30,
+              "width": 90.125,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Student Life",
+            "href": "/student-life",
+            "font": "12px",
+            "rect": {
+              "x": 923.8125,
+              "y": 30,
+              "width": 106.453125,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Placements",
+            "href": "/placements",
+            "font": "12px",
+            "rect": {
+              "x": 1030.265625,
+              "y": 30,
+              "width": 104.25,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "More",
+            "href": "/source-map",
+            "font": "12px",
+            "rect": {
+              "x": 1134.515625,
+              "y": 30,
+              "width": 67.3125,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Search",
+            "href": "/search",
+            "font": "16px",
+            "rect": {
+              "x": 1221.828125,
+              "y": 52.5,
+              "width": 37,
+              "height": 37
+            }
+          },
+          {
+            "tag": "A",
+            "name": "ERP ↗",
+            "href": "https://erpportal.bitmesra.ac.in/",
+            "font": "11px",
+            "rect": {
+              "x": 1267.828125,
+              "y": 52,
+              "width": 66.171875,
+              "height": 38
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Previous photograph",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 0,
+              "y": 283.5,
+              "width": 70,
+              "height": 343
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Next photograph",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 1296,
+              "y": 283.5,
+              "width": 70,
+              "height": 343
+            }
+          },
+          {
+            "tag": "A",
+            "name": "15.09.2026: Students Induction Programme MO-2026",
+            "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "font": "14px",
+            "rect": {
+              "x": 185.765625,
+              "y": 722,
+              "width": 337,
+              "height": 35
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Go to notice board",
+            "href": "#notice-board",
+            "font": "16px",
+            "rect": {
+              "x": 1288,
+              "y": 719.5,
+              "width": 36,
+              "height": 40
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Apply Now",
+            "href": "/admissions",
+            "font": "13px",
+            "rect": {
+              "x": 1125,
+              "y": 616,
+              "width": 185,
+              "height": 54
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Scroll to discover",
+            "href": "#welcome",
+            "font": "10px",
+            "rect": {
+              "x": 580.5234375,
+              "y": 691,
+              "width": 204.953125,
+              "height": 15
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Skip to main page",
+            "href": "#welcome",
+            "font": "10px",
+            "rect": {
+              "x": 1196.546875,
+              "y": 140,
+              "width": 134.453125,
+              "height": 35.5
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Open BIT Guide chat",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 1234,
+              "y": 530,
+              "width": 76,
+              "height": 76
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "name": "02-navigation-desktop",
+      "selector": null,
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "text": "Skip to main content\nMandatory Disclosure\nCareer\nInformation Corner\nVirtual tour ↗\n0651 2276052\nregistrar@bitmesra.ac.in\nAbout\nKNOW THE INSTITUTE\nAbout BIT Mesra\n\nA 71+ year legacy of engineering education, research and institution-building from Mesra to a national network of campuses.\n\nExplore section →\nINSTITUTE\nOverview\nVision & Mission\nHistory & Legacy\nInstitutional Development Plan\nLegal & Statutory Information\nACCREDITATION & RECOGNITION\nNAAC\nNBA\nAICTE\nCoA\nPCI\nUGC / DEB\nCONSTITUENT UNITS\nCampuses & off-campus centres\nCenter for Distance Education\nBIT Mesra\nAdmissions\nAcademics\nResearch\nStudent Life\nPlacements\nMore\nERP\n↗\n\n70 years · Platinum Jubilee Celebration\n\nAnnouncement\nStudents Induction Programme MO-2026\n01 / 06\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nBIT\nMesra\nRANCHI, JHARKHAND\nEST. 1955\nApply Now\nBirla Institute of Technology, Mesra\n1955 — 2026\nScroll to discover\nSkip to main page\nAnnouncement\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\nWelcome to\nBIT Mesra.\n\nFounded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.\n\nKnow More\nEquipped for innovators\n\nOur state-of the-art facilities are at the intersection of learning and hands-on-experience, which equip students to deep dive into real-life work situations. From advanced labs with high-end servers to a wide gamut of print and digital learning resources in the library, students have the wherewithal at their disposal to engage in quality learning.\n\nKnow More\n0+\nYears of Legacy\n0+\nAlumni\n0\nAcres of Campus\n0\nPrograms Offered\n₹0 Cr+\nSanctioned Grant ↗\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nAdmissions.\n\nOne of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...\n\nAdmission Enquiry\nDownload Brochure 2026-2027\nCurrent Admission Notice\n06\n01\nStudents Induction Programme MO-2026\n\nUpdated on 15.09.2026\n\n02\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\n\nUpdated on 15.10.2026\n\n03\nAdmission Closure Notice AY MO-2024\n\nUpdated on 14.07.2023\n\n04\nList 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates\n\nUpdated on 30.07.2026\n\n05\nPh.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF\n\nUpdated on 13.08.2026\n\n06\nAdmission Closure Notice AY MO-2022\n\nUpdated on 12.12.2022\n\nMore\nOur Academic\nPrograms.\n01\nUG\nUG Programs\n02\nPG\nPG Programs\n03\nPhD\nPh.D. Programs\n04\nONLINE\nOnline Programs\nResearch at\nBIT Mesra.\n\nResearch at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...\n\nSponsored Research\nResearch Areas\nRecent Grants\n04 projects\n01 / 04\nDr. Ashoke Sharon\n\nChemistry\n\n01\nDevelopment of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogs\nFunding Agency\nANRF-ARG\nProject Amount\n₹42,58,080\nOngoing\nAbhimanyu Dev\n\nPharmaceutical Sciences and Tech\n\n02\nFully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarction\nFunding Agency\nANRF-ARG\nProject Amount\n₹60,00,000\nOngoing\nDr. Anindita Bera\n\nMathematics\n\n03\nEngineering Quantum Network for Scalable Quantum Technology\nFunding Agency\nANRF-ARG\nProject Amount\n₹28,44,480\nOngoing\nDr. G T Mohanraj\n\nChemical Engineering\n\n04\nDevelopment of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arrays\nFunding Agency\nANRF-IRG\nProject Amount\n₹50,00,000\nOngoing\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nOur\nCampuses.\nVirtual Tour\nBIT Mesra\nBIT Patna\nBIT Jaipur\nBIT Deoghar\nBIT Noida\nBIT Kolkata\nUpcoming\nEvents.\nMore\n11\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n11",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "Mandatory Disclosure",
+            "href": "/search?q=Mandatory%20Disclosure",
+            "font": "10px",
+            "rect": {
+              "x": 93,
+              "y": 9.25,
+              "width": 100.921875,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Career",
+            "href": "/placements",
+            "font": "10px",
+            "rect": {
+              "x": 213.921875,
+              "y": 9.25,
+              "width": 31.1875,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Information Corner",
+            "href": "/search?q=Information%20Corner",
+            "font": "10px",
+            "rect": {
+              "x": 265.109375,
+              "y": 9.25,
+              "width": 87.703125,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Virtual tour ↗",
+            "href": "https://bitmesra.ac.in/virtual-tour/",
+            "font": "10px",
+            "rect": {
+              "x": 372.8125,
+              "y": 9.25,
+              "width": 61.890625,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "0651 2276052",
+            "href": "tel:+916512276052",
+            "font": "10px",
+            "rect": {
+              "x": 1073.609375,
+              "y": 9.25,
+              "width": 66.046875,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "registrar@bitmesra.ac.in",
+            "href": "mailto:registrar@bitmesra.ac.in",
+            "font": "10px",
+            "rect": {
+              "x": 1159.65625,
+              "y": 9.25,
+              "width": 113.34375,
+              "height": 15.5
+            }
+          },
+          {
+            "tag": "A",
+            "name": "BIT Mesra home",
+            "href": "/",
+            "font": "16px",
+            "rect": {
+              "x": 32,
+              "y": 46.390625,
+              "width": 245,
+              "height": 49.203125
+            }
+          },
+          {
+            "tag": "A",
+            "name": "About",
+            "href": "/about",
+            "font": "12px",
+            "rect": {
+              "x": 556.59375,
+              "y": 30,
+              "width": 73.25,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore section →",
+            "href": "/about",
+            "font": "12px",
+            "rect": {
+              "x": 990.34375,
+              "y": 403.234375,
+              "width": 105.953125,
+              "height": 25.59375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Overview",
+            "href": "/content/node-57",
+            "font": "12.0208px",
+            "rect": {
+              "x": 40.96875,
+              "y": 185,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Vision & Mission",
+            "href": "/content/node-58",
+            "font": "12.0208px",
+            "rect": {
+              "x": 40.96875,
+              "y": 218.21875,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "History & Legacy",
+            "href": "/content/node-35",
+            "font": "12.0208px",
+            "rect": {
+              "x": 40.96875,
+              "y": 251.4375,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Institutional Development Plan",
+            "href": "/search?q=Institutional%20Development%20Plan",
+            "font": "12.0208px",
+            "rect": {
+              "x": 40.96875,
+              "y": 284.65625,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Legal & Statutory Information",
+            "href": "/search?q=Legal%20%26%20Statutory%20Information",
+            "font": "12.0208px",
+            "rect": {
+              "x": 40.96875,
+              "y": 317.875,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "NAAC",
+            "href": "/search?q=NAAC",
+            "font": "12.0208px",
+            "rect": {
+              "x": 347.046875,
+              "y": 185,
+              "width": 262.09375,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "NBA",
+            "href": "/search?q=NBA",
+            "font": "12.0208px",
+            "rect": {
+              "x": 347.046875,
+              "y": 218.21875,
+              "width": 262.09375,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "AICTE",
+            "href": "/search?q=AICTE",
+            "font": "12.0208px",
+            "rect": {
+              "x": 347.046875,
+              "y": 251.4375,
+              "width": 262.09375,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "CoA",
+            "href": "/search?q=CoA",
+            "font": "12.0208px",
+            "rect": {
+              "x": 347.046875,
+              "y": 284.65625,
+              "width": 262.09375,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "PCI",
+            "href": "/search?q=PCI",
+            "font": "12.0208px",
+            "rect": {
+              "x": 347.046875,
+              "y": 317.875,
+              "width": 262.09375,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "UGC / DEB",
+            "href": "/search?q=UGC%20DEB",
+            "font": "12.0208px",
+            "rect": {
+              "x": 347.046875,
+              "y": 351.09375,
+              "width": 262.09375,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Campuses & off-campus centres",
+            "href": "/search?q=Constituent%20Units%20Campuses",
+            "font": "12.0208px",
+            "rect": {
+              "x": 653.140625,
+              "y": 185,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Center for Distance Education",
+            "href": "/search?q=Center%20for%20Distance%20Education",
+            "font": "12.0208px",
+            "rect": {
+              "x": 653.140625,
+              "y": 218.21875,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "BIT Mesra",
+            "href": "/content/groups-1",
+            "font": "12.0208px",
+            "rect": {
+              "x": 653.140625,
+              "y": 251.4375,
+              "width": 262.078125,
+              "height": 33.21875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Admissions",
+            "href": "/admissions",
+            "font": "12px",
+            "rect": {
+              "x": 629.84375,
+              "y": 30,
+              "width": 102.796875,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academics",
+            "href": "/academics",
+            "font": "12px",
+            "rect": {
+              "x": 732.640625,
+              "y": 30,
+              "width": 101.046875,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Research",
+            "href": "/research",
+            "font": "12px",
+            "rect": {
+              "x": 833.6875,
+              "y": 30,
+              "width": 90.125,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Student Life",
+            "href": "/student-life",
+            "font": "12px",
+            "rect": {
+              "x": 923.8125,
+              "y": 30,
+              "width": 106.453125,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Placements",
+            "href": "/placements",
+            "font": "12px",
+            "rect": {
+              "x": 1030.265625,
+              "y": 30,
+              "width": 104.25,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "More",
+            "href": "/source-map",
+            "font": "12px",
+            "rect": {
+              "x": 1134.515625,
+              "y": 30,
+              "width": 67.3125,
+              "height": 82
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Search",
+            "href": "/search",
+            "font": "16px",
+            "rect": {
+              "x": 1221.828125,
+              "y": 52.5,
+              "width": 37,
+              "height": 37
+            }
+          },
+          {
+            "tag": "A",
+            "name": "ERP ↗",
+            "href": "https://erpportal.bitmesra.ac.in/",
+            "font": "11px",
+            "rect": {
+              "x": 1267.828125,
+              "y": 52,
+              "width": 66.171875,
+              "height": 38
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Previous photograph",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 0,
+              "y": 283.5,
+              "width": 70,
+              "height": 343
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Next photograph",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 1296,
+              "y": 283.5,
+              "width": 70,
+              "height": 343
+            }
+          },
+          {
+            "tag": "A",
+            "name": "15.09.2026: Students Induction Programme MO-2026",
+            "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "font": "14px",
+            "rect": {
+              "x": 185.765625,
+              "y": 722,
+              "width": 337,
+              "height": 35
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Go to notice board",
+            "href": "#notice-board",
+            "font": "16px",
+            "rect": {
+              "x": 1288,
+              "y": 719.5,
+              "width": 36,
+              "height": 40
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Apply Now",
+            "href": "/admissions",
+            "font": "13px",
+            "rect": {
+              "x": 1125,
+              "y": 616,
+              "width": 185,
+              "height": 54
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Scroll to discover",
+            "href": "#welcome",
+            "font": "10px",
+            "rect": {
+              "x": 580.5234375,
+              "y": 691,
+              "width": 204.953125,
+              "height": 15
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Skip to main page",
+            "href": "#welcome",
+            "font": "10px",
+            "rect": {
+              "x": 1196.546875,
+              "y": 140,
+              "width": 134.453125,
+              "height": 35.5
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Open BIT Guide chat",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 1234,
+              "y": 530,
+              "width": 76,
+              "height": 76
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "name": "03-academic-programmes-desktop",
+      "selector": "#programmes",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "text": "Our Academic\nPrograms.\n01\nUG\nUG Programs\n02\nPG\nPG Programs\n03\nPhD\nPh.D. Programs\n04\nONLINE\nOnline Programs",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "All academic programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 1254,
+              "y": 261.890625,
+              "width": 56,
+              "height": 56
+            }
+          },
+          {
+            "tag": "A",
+            "name": "01UGUG Programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 56,
+              "y": 339.890625,
+              "width": 298.5,
+              "height": 287.0625
+            }
+          },
+          {
+            "tag": "A",
+            "name": "02PGPG Programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 374.5,
+              "y": 339.890625,
+              "width": 298.5,
+              "height": 287.0625
+            }
+          },
+          {
+            "tag": "A",
+            "name": "03PhDPh.D. Programs",
+            "href": "/research",
+            "font": "16px",
+            "rect": {
+              "x": 693,
+              "y": 339.890625,
+              "width": 298.5,
+              "height": 287.0625
+            }
+          },
+          {
+            "tag": "A",
+            "name": "04ONLINEOnline Programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 1011.5,
+              "y": 339.890625,
+              "width": 298.5,
+              "height": 287.0625
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "name": "04-admissions-desktop",
+      "selector": "#admissions",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "text": "BIRLA INSTITUTE OF TECHNOLOGY\n\nAdmissions.\n\nOne of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...\n\nAdmission Enquiry\nDownload Brochure 2026-2027\nCurrent Admission Notice\n06\n01\nStudents Induction Programme MO-2026\n\nUpdated on 15.09.2026\n\n02\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\n\nUpdated on 15.10.2026\n\n03\nAdmission Closure Notice AY MO-2024\n\nUpdated on 14.07.2023\n\n04\nList 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates\n\nUpdated on 30.07.2026\n\n05\nPh.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF\n\nUpdated on 13.08.2026\n\n06\nAdmission Closure Notice AY MO-2022\n\nUpdated on 12.12.2022\n\nMore",
+        "controls": [
+          {
+            "tag": "BUTTON",
+            "name": "Admission Enquiry",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 56,
+              "y": 425.171875,
+              "width": 228.234375,
+              "height": 46
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Download Brochure 2026-2027",
+            "href": "/search?q=Brochure%202026-2027",
+            "font": "10px",
+            "rect": {
+              "x": 56,
+              "y": 488.171875,
+              "width": 189.75,
+              "height": 32
+            }
+          },
+          {
+            "tag": "A",
+            "name": "01Students Induction Programme MO-2026Updated on 15.09.2026",
+            "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "font": "16px",
+            "rect": {
+              "x": 741.5,
+              "y": 307.734375,
+              "width": 542.5,
+              "height": 63.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "02Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.2026",
+            "href": "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "font": "16px",
+            "rect": {
+              "x": 741.5,
+              "y": 371.671875,
+              "width": 542.5,
+              "height": 81.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "03Admission Closure Notice AY MO-2024Updated on 14.07.2023",
+            "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "font": "16px",
+            "rect": {
+              "x": 741.5,
+              "y": 453.609375,
+              "width": 542.5,
+              "height": 63.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "04List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.2026",
+            "href": "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "font": "16px",
+            "rect": {
+              "x": 741.5,
+              "y": 517.546875,
+              "width": 542.5,
+              "height": 81.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "05Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.2026",
+            "href": "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "font": "16px",
+            "rect": {
+              "x": 741.5,
+              "y": 599.484375,
+              "width": 542.5,
+              "height": 81.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "06Admission Closure Notice AY MO-2022Updated on 12.12.2022",
+            "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+            "font": "16px",
+            "rect": {
+              "x": 741.5,
+              "y": 681.421875,
+              "width": 542.5,
+              "height": 63.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "More",
+            "href": "/admissions",
+            "font": "12px",
+            "rect": {
+              "x": 741.5,
+              "y": 573.734375,
+              "width": 72.484375,
+              "height": 32
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "name": "05-research-desktop",
+      "selector": "#research",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "text": "Research at\nBIT Mesra.\n\nResearch at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...\n\nSponsored Research\nResearch Areas\nRecent Grants\n04 projects\n01 / 04\nDr. Ashoke Sharon\n\nChemistry\n\n01\nDevelopment of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogs\nFunding Agency\nANRF-ARG\nProject Amount\n₹42,58,080\nOngoing\nAbhimanyu Dev\n\nPharmaceutical Sciences and Tech\n\n02\nFully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarction\nFunding Agency\nANRF-ARG\nProject Amount\n₹60,00,000\nOngoing\nDr. Anindita Bera\n\nMathematics\n\n03\nEngineering Quantum Network for Scalable Quantum Technology\nFunding Agency\nANRF-ARG\nProject Amount\n₹28,44,480\nOngoing\nDr. G T Mohanraj\n\nChemical Engineering\n\n04\nDevelopment of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arrays\nFunding Agency\nANRF-IRG\nProject Amount\n₹50,00,000\nOngoing",
+        "controls": [
+          {
+            "tag": "BUTTON",
+            "name": "Sponsored Research",
+            "href": null,
+            "font": "12px",
+            "rect": {
+              "x": 684,
+              "y": 283.515625,
+              "width": 146.921875,
+              "height": 32.59375
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Research Areas",
+            "href": null,
+            "font": "12px",
+            "rect": {
+              "x": 834.921875,
+              "y": 283.515625,
+              "width": 117.6875,
+              "height": 32.59375
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Previous research projects",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 1236,
+              "y": 344.453125,
+              "width": 32,
+              "height": 32
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Next research projects",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 1276,
+              "y": 344.453125,
+              "width": 32,
+              "height": 32
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Development of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogs",
+            "href": "https://bitmesra.ac.in/",
+            "font": "14px",
+            "rect": {
+              "x": 76.40927124023438,
+              "y": 456.0072937011719,
+              "width": 286.7793884277344,
+              "height": 59.069610595703125
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Fully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarction",
+            "href": "https://bitmesra.ac.in/",
+            "font": "14px",
+            "rect": {
+              "x": 419.7554931640625,
+              "y": 453.7395324707031,
+              "width": 286.912353515625,
+              "height": 58.869110107421875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Engineering Quantum Network for Scalable Quantum Technology",
+            "href": "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+            "font": "14px",
+            "rect": {
+              "x": 763.180419921875,
+              "y": 454.42547607421875,
+              "width": 286.888671875,
+              "height": 58.92877197265625
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Development of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arrays",
+            "href": "https://bitmesra.ac.in/",
+            "font": "14px",
+            "rect": {
+              "x": 1106.68310546875,
+              "y": 456.697998046875,
+              "width": 286.7080078125,
+              "height": 59.1312255859375
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "name": "06-campuses-desktop",
+      "selector": "#campuses",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 1366,
+        "height": 768,
+        "overflow": 0,
+        "text": "BIRLA INSTITUTE OF TECHNOLOGY\n\nOur\nCampuses.\nVirtual Tour\nBIT Mesra\nBIT Patna\nBIT Jaipur\nBIT Deoghar\nBIT Noida\nBIT Kolkata",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "Virtual Tour",
+            "href": "https://bitmesra.ac.in/virtual-tour/",
+            "font": "11px",
+            "rect": {
+              "x": 56,
+              "y": 483.34375,
+              "width": 154.140625,
+              "height": 53
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Mesra",
+            "href": "/content/groups-1",
+            "font": "16px",
+            "rect": {
+              "x": 605.1875,
+              "y": 244.953125,
+              "width": 190,
+              "height": 190
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Patna",
+            "href": "/content/groups-2",
+            "font": "16px",
+            "rect": {
+              "x": 795.1875,
+              "y": 244.953125,
+              "width": 190,
+              "height": 190
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Jaipur",
+            "href": "/content/groups-3",
+            "font": "16px",
+            "rect": {
+              "x": 985.1875,
+              "y": 244.953125,
+              "width": 190,
+              "height": 190
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Deoghar",
+            "href": "/content/groups-4",
+            "font": "16px",
+            "rect": {
+              "x": 605.1875,
+              "y": 434.953125,
+              "width": 190,
+              "height": 190
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Noida",
+            "href": "/content/groups-5",
+            "font": "16px",
+            "rect": {
+              "x": 795.1875,
+              "y": 434.953125,
+              "width": 190,
+              "height": 190
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Kolkata",
+            "href": "/content/groups-14",
+            "font": "16px",
+            "rect": {
+              "x": 985.1875,
+              "y": 434.953125,
+              "width": 190,
+              "height": 190
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 1,
+      "name": "07-first-impression-phone",
+      "selector": null,
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "text": "Skip to main content\n\n70 years · Platinum Jubilee Celebration\n\nAnnouncement\nStudents Induction Programme MO-2026\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nBIT\nMesra\nRANCHI, JHARKHAND\nEST. 1955\nApply Now\nBirla Institute of Technology, Mesra\n1955 — 2026\nScroll to discover\nSkip to main page\nAnnouncement\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\nWelcome to\nBIT Mesra.\nAbout BIT Mesra\nEquipped for innovators\n\nFounded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.\n\nKnow More\n0+\nYears of Legacy\n0+\nAlumni\n0\nAcres of Campus\n0\nPrograms Offered\n₹0 Cr+\nSanctioned Grant ↗\n\nBIRLA INSTITUTE OF TECHNOLOGY\n\nAdmissions.\n\nOne of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...\n\nAdmission Enquiry\nDownload Brochure 2026-2027\nCurrent Admission Notice\n06\n01\nStudents Induction Programme MO-2026\n\nUpdated on 15.09.2026\n\n02\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\n\nUpdated on 15.10.2026\n\n03\nAdmission Closure Notice AY MO-2024\n\nUpdated on 14.07.2023\n\n04\nList 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates\n\nUpdated on 30.07.2026\n\n05\nPh.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF\n\nUpdated on 13.08.2026\n\n06\nAdmission Closure Notice AY MO-2022\n\nUpdated on 12.12.2022\n\nMore\nOur Academic\nPrograms.\n01\nUG\nUG Programs\n02\nPG\nPG Programs\n03\nPhD\nPh.D. Programs\n04\nONLINE\nOnline Programs\nResearch at\nBIT Mesra.\n\nResearch at BIT Mesra is driven by a commitment to innovation, interdisciplinary collaboration, and societal impact. The institute provides a vibrant research ecosystem equipped with advanced laboratories, modern infrastructure, and opportunities for collaboration with industry, government organizat...\n\nSponsored Research\nResearch Areas\nRecent Grants\n01 / 04\nDr. Ashoke Sharon\n\nChemistry\n\n01\nDevelopment of an of an antiviral drug candidate from the identified patented lead compound based on pyridone analogs\nFunding Agency\nANRF-ARG\nProject Amount\n₹42,58,080\nOngoing\nAbhimanyu Dev\n\nPharmaceutical Sciences and Tech\n\n02\nFully printed electrode based micro electrosensor for ultra deection of cardiac troponin for on-site diagnosis myocardial infarction\nFunding Agency\nANRF-ARG\nProject Amount\n₹60,00,000\nOngoing\nDr. Anindita Bera\n\nMathematics\n\n03\nEngineering Quantum Network for Scalable Quantum Technology\nFunding Agency\nANRF-ARG\nProject Amount\n₹28,44,480\nOngoing\nDr. G T Mohanraj\n\nChemical Engineering\n\n04\nDevelopment of portable medical diagnostic device based on multifunctional hybrid material electrochemical H2O2 Sensor arrays\nFunding Agency\nANRF-IRG\nProject Amount\n₹50,00,000\nOngoing\nOur\nCampuses.\nVirtual Tour\nBIT Mesra\nBIT Patna\nBIT Jaipur\nBIT Deoghar\nBIT Noida\nBIT Kolkata\nUpcoming\nEvents.\nMore\n11\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n11-Dec-2026 → 12-Dec-2026\n\nBIT Mesra, Ranchi\n07\nJAN\n22nd IASSH Annual International Conference on the th\n\n07-Jan-2027 → 09-Jan-2027\n\nBIT Mesra, Ranchi\n17\nDEC\nCall For Papers International Conference on Communic\n\n17-Dec-2026 → 18-Dec-2026\n\nBIT Mesra, Ranchi\n17\nDEC\nWorkshop on Computational Oncology (WoCon-2026)\n\n17-Dec-2026 → 18-Dec-2026\n\nBIT Mesra, Ranchi\nWhats Happening at\nBIT Mesra.\nBlog\n24-Sep-2026 · Mesra, Ranchi (India)\n\nSpecial Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.\n\nKnow More\n5-Sep-2026 · Mesra, Ranchi (India)\n\nOne Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).\n\nKnow More\n24-Sep-2026 · Mesra, Ranchi (India)\n\nThe 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.\n\nKnow More\n5-Sep-2026 · Mesra, Ranchi (India)\n\nHands-on workshop on hyperspectral imaging an",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "BIT Mesra home",
+            "href": "/",
+            "font": "16px",
+            "rect": {
+              "x": 16,
+              "y": 13.90625,
+              "width": 220,
+              "height": 44.171875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Search ↗",
+            "href": "/search",
+            "font": "16px",
+            "rect": {
+              "x": 496.921875,
+              "y": 153,
+              "width": 67.015625,
+              "height": 21
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Overview",
+            "href": "/content/node-57",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 256.59375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Vision & Mission",
+            "href": "/content/node-58",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 297.28125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "History & Legacy",
+            "href": "/content/node-35",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 337.96875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Institutional Development Plan",
+            "href": "/search?q=Institutional%20Development%20Plan",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 378.65625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Legal & Statutory Information",
+            "href": "/search?q=Legal%20%26%20Statutory%20Information",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 419.34375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "NAAC",
+            "href": "/search?q=NAAC",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 460.03125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "NBA",
+            "href": "/search?q=NBA",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 500.71875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "AICTE",
+            "href": "/search?q=AICTE",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 541.40625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "CoA",
+            "href": "/search?q=CoA",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 582.09375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "PCI",
+            "href": "/search?q=PCI",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 622.78125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "UGC / DEB",
+            "href": "/search?q=UGC%20DEB",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 663.46875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Campuses & off-campus centres",
+            "href": "/search?q=Constituent%20Units%20Campuses",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 704.15625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "View all →",
+            "href": "/about",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 744.84375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Chancellor",
+            "href": "/search?q=Chancellor",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 318.390625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Vice Chancellor",
+            "href": "/search?q=Vice%20Chancellor",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 359.078125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Key Officers",
+            "href": "/search?q=Key%20Officers",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 399.765625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Deans",
+            "href": "/search?q=Deans",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 440.453125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Registrar",
+            "href": "/search?q=Registrar",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 481.140625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Finance Officer",
+            "href": "/search?q=Finance%20Officer",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 521.828125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Controller of Examinations",
+            "href": "/search?q=Controller%20of%20Examinations",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 562.515625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Director IQAC",
+            "href": "/search?q=Director%20IQAC",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 603.203125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Executive Council",
+            "href": "/search?q=Executive%20Council",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 643.890625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academic Council",
+            "href": "/search?q=Academic%20Council",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 684.578125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Board of Studies",
+            "href": "/search?q=Board%20of%20Studies",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 725.265625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Finance Committee",
+            "href": "/search?q=Finance%20Committee",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 765.953125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "View all →",
+            "href": "/administration",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 806.640625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Prospectus",
+            "href": "/search?q=Prospectus",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 380.1875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Admission Notifications",
+            "href": "/search?q=Admission%20Notifications",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 420.875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Eligibility Criteria",
+            "href": "/search?q=Eligibility%20Criteria",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 461.5625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Admission Process",
+            "href": "/search?q=Admission%20Process",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 502.25,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Application Procedure",
+            "href": "/search?q=Application%20Procedure",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 542.9375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Selection Process",
+            "href": "/search?q=Selection%20Process",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 583.625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Important Dates",
+            "href": "/search?q=Important%20Dates",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 624.3125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Fee Structure",
+            "href": "/search?q=Fee%20Structure",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 665,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Program Wise Fee",
+            "href": "/search?q=Program%20Wise%20Fee",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 705.6875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Payment Guidelines",
+            "href": "/search?q=Payment%20Guidelines",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 746.375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Fee Refund Policy",
+            "href": "/search?q=Fee%20Refund%20Policy",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 787.0625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Scholarships",
+            "href": "/search?q=Scholarships",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 827.75,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Faculty Members",
+            "href": "/faculty",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 441.984375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Departments",
+            "href": "/departments",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 482.671875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Details of Academic Programs",
+            "href": "/search?q=Details%20of%20Academic%20Programs",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 523.359375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academic Calendar",
+            "href": "/search?q=Academic%20Calendar",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 564.046875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Statutes / Ordinance",
+            "href": "/search?q=Statutes%20Ordinance",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 604.734375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "UGC-recognized Online Programs",
+            "href": "/search?q=UGC-recognized%20Online%20Programs",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 645.421875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "IQAC",
+            "href": "/search?q=IQAC",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 686.109375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Library",
+            "href": "/search?q=Library",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 726.796875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academic Collaboration",
+            "href": "/search?q=Academic%20Collaboration",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 767.484375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Staff",
+            "href": "/search?q=Staff",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 808.171875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Examination notices",
+            "href": "/search?q=Examination",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 503.78125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academic Calendar",
+            "href": "/search?q=Academic%20Calendar",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 544.46875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Statutes / Ordinance",
+            "href": "/search?q=Statutes%20Ordinance",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 585.15625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Controller of Examinations",
+            "href": "/search?q=Controller%20of%20Examinations",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 625.84375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Student ERP",
+            "href": "https://erpportal.bitmesra.ac.in/",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 666.53125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Rules & Regulations",
+            "href": "/search?q=Rules%20Regulations",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 707.21875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Directory",
+            "href": "/search?q=Directory",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 747.90625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "View all →",
+            "href": "/examination",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 788.59375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "R&D Cell",
+            "href": "/search?q=R%26D%20Cell",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 565.578125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Research Policies",
+            "href": "/search?q=Research%20Policies",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 606.265625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Sponsored Projects",
+            "href": "/search?q=Sponsored%20Projects",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 646.953125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Industry Collaborations",
+            "href": "/search?q=Industry%20Collaborations",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 687.640625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academic Collaborations",
+            "href": "/search?q=Academic%20Collaborations",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 728.328125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Incubation Centre",
+            "href": "/search?q=Incubation%20Centre",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 769.015625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Startup Programs",
+            "href": "/search?q=Startup%20Programs",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 809.703125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Sports Facilities",
+            "href": "/search?q=Sports%20Facilities",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 627.375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Health Facilities",
+            "href": "/search?q=Health%20Facilities",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 668.0625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Hostel Facilities",
+            "href": "/search?q=Hostel%20Facilities",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 708.75,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Campus Facilities",
+            "href": "/search?q=Campus%20Facilities",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 749.4375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "NCC",
+            "href": "/search?q=NCC",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 790.125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "NSS",
+            "href": "/search?q=NSS",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 830.8125,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Placement Statistics",
+            "href": "/search?q=Placement%20Statistics",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 689.171875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Placement Fliers",
+            "href": "/search?q=Placement%20Fliers",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 729.859375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Academic Programs Offered",
+            "href": "/search?q=Academic%20Programs%20Offered",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 770.546875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Batch Profile",
+            "href": "/search?q=Batch%20Profile",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 811.234375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Alumni Association",
+            "href": "/search?q=Alumni%20Association",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 750.96875,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Alumni Chapters",
+            "href": "/search?q=Alumni%20Chapters",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 791.65625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Alumni Engagement",
+            "href": "/search?q=Alumni%20Engagement",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 832.34375,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Address & Location Map",
+            "href": "/search?q=Address%20Location%20Map",
+            "font": "14px",
+            "rect": {
+              "x": 358,
+              "y": 812.765625,
+              "width": 342,
+              "height": 37.6875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Faculty directory",
+            "href": "/faculty",
+            "font": "16px",
+            "rect": {
+              "x": 358,
+              "y": 833.765625,
+              "width": 342,
+              "height": 24.796875
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Previous photograph",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 0,
+              "y": 226.390625,
+              "width": 42,
+              "height": 48
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Next photograph",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 348,
+              "y": 226.390625,
+              "width": 42,
+              "height": 48
+            }
+          },
+          {
+            "tag": "A",
+            "name": "15.09.2026: Students Induction Programme MO-2026",
+            "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "font": "11px",
+            "rect": {
+              "x": 116.28125,
+              "y": 788,
+              "width": 221.71875,
+              "height": 45
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Go to notice board",
+            "href": "#notice-board",
+            "font": "16px",
+            "rect": {
+              "x": 349,
+              "y": 790.5,
+              "width": 26,
+              "height": 40
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Apply Now",
+            "href": "/admissions",
+            "font": "12px",
+            "rect": {
+              "x": 18,
+              "y": 683,
+              "width": 175,
+              "height": 53
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Scroll to discover",
+            "href": "#welcome",
+            "font": "9px",
+            "rect": {
+              "x": 109.0234375,
+              "y": 757,
+              "width": 171.953125,
+              "height": 15
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Skip to main page",
+            "href": "#welcome",
+            "font": "9px",
+            "rect": {
+              "x": 245.796875,
+              "y": 90,
+              "width": 126.203125,
+              "height": 34
+            }
+          },
+          {
+            "tag": "BUTTON",
+            "name": "Open BIT Guide chat",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 125,
+              "y": 605,
+              "width": 68,
+              "height": 68
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "name": "08-academic-programmes-phone",
+      "selector": "#programmes",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "text": "Our Academic\nPrograms.\n01\nUG\nUG Programs\n02\nPG\nPG Programs\n03\nPhD\nPh.D. Programs\n04\nONLINE\nOnline Programs",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "01UGUG Programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 18,
+              "y": 269.515625,
+              "width": 169,
+              "height": 232.796875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "02PGPG Programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 203,
+              "y": 269.515625,
+              "width": 169,
+              "height": 232.796875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "03PhDPh.D. Programs",
+            "href": "/research",
+            "font": "16px",
+            "rect": {
+              "x": 18,
+              "y": 520.3125,
+              "width": 169,
+              "height": 232.796875
+            }
+          },
+          {
+            "tag": "A",
+            "name": "04ONLINEOnline Programs",
+            "href": "/academics",
+            "font": "16px",
+            "rect": {
+              "x": 203,
+              "y": 520.3125,
+              "width": 169,
+              "height": 232.796875
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "name": "09-admissions-phone",
+      "selector": "#admissions",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "text": "BIRLA INSTITUTE OF TECHNOLOGY\n\nAdmissions.\n\nOne of India's premier institutions known for excellence in Engineering, Management, Pharmacy, Architecture, Humanities, and Applied Sciences, BIT Mesra has been a center of academic distinction since...\n\nAdmission Enquiry\nDownload Brochure 2026-2027\nCurrent Admission Notice\n06\n01\nStudents Induction Programme MO-2026\n\nUpdated on 15.09.2026\n\n02\nSpecial Round Admission Notification / Internal Branch Sliding for M.Tech. Candidates\n\nUpdated on 15.10.2026\n\n03\nAdmission Closure Notice AY MO-2024\n\nUpdated on 14.07.2023\n\n04\nList 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. Candidates\n\nUpdated on 30.07.2026\n\n05\nPh.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRF\n\nUpdated on 13.08.2026\n\n06\nAdmission Closure Notice AY MO-2022\n\nUpdated on 12.12.2022\n\nMore",
+        "controls": [
+          {
+            "tag": "BUTTON",
+            "name": "Admission Enquiry",
+            "href": null,
+            "font": "16px",
+            "rect": {
+              "x": 18,
+              "y": 319,
+              "width": 228.234375,
+              "height": 46
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Download Brochure 2026-2027",
+            "href": "/search?q=Brochure%202026-2027",
+            "font": "10px",
+            "rect": {
+              "x": 18,
+              "y": 381,
+              "width": 189.75,
+              "height": 32
+            }
+          },
+          {
+            "tag": "A",
+            "name": "01Students Induction Programme MO-2026Updated on 15.09.2026",
+            "href": "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "font": "16px",
+            "rect": {
+              "x": 40,
+              "y": 501.34375,
+              "width": 310,
+              "height": 61.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "02Special Round Admission Notification / Internal Branch Sliding for M.Tech. CandidatesUpdated on 15.10.2026",
+            "href": "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "font": "16px",
+            "rect": {
+              "x": 40,
+              "y": 563.28125,
+              "width": 310,
+              "height": 97.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "03Admission Closure Notice AY MO-2024Updated on 14.07.2023",
+            "href": "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "font": "16px",
+            "rect": {
+              "x": 40,
+              "y": 661.21875,
+              "width": 310,
+              "height": 61.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "04List 3: Special Round Admission Notification / Internal Branch Sliding for B.Tech. CandidatesUpdated on 30.07.2026",
+            "href": "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "font": "16px",
+            "rect": {
+              "x": 40,
+              "y": 723.15625,
+              "width": 310,
+              "height": 97.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "05Ph.D. Admission Notification Spring 2026: Results and List of Candidates selected for IRFUpdated on 13.08.2026",
+            "href": "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "font": "16px",
+            "rect": {
+              "x": 40,
+              "y": 821.09375,
+              "width": 310,
+              "height": 97.9375
+            }
+          },
+          {
+            "tag": "A",
+            "name": "More",
+            "href": "/admissions",
+            "font": "12px",
+            "rect": {
+              "x": 40,
+              "y": 754.34375,
+              "width": 72.484375,
+              "height": 32
+            }
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "name": "10-campuses-phone",
+      "selector": "#campuses",
+      "state": {
+        "url": "http://127.0.0.1:3500/",
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "text": "Our\nCampuses.\nVirtual Tour\nBIT Mesra\nBIT Patna\nBIT Jaipur\nBIT Deoghar\nBIT Noida\nBIT Kolkata",
+        "controls": [
+          {
+            "tag": "A",
+            "name": "Virtual Tour",
+            "href": "https://bitmesra.ac.in/virtual-tour/",
+            "font": "10px",
+            "rect": {
+              "x": 256.75,
+              "y": 339.453125,
+              "width": 115.25,
+              "height": 45
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Mesra",
+            "href": "/content/groups-1",
+            "font": "16px",
+            "rect": {
+              "x": 18,
+              "y": 404.453125,
+              "width": 118,
+              "height": 118
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Patna",
+            "href": "/content/groups-2",
+            "font": "16px",
+            "rect": {
+              "x": 136,
+              "y": 404.453125,
+              "width": 118,
+              "height": 118
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Jaipur",
+            "href": "/content/groups-3",
+            "font": "16px",
+            "rect": {
+              "x": 254,
+              "y": 404.453125,
+              "width": 118,
+              "height": 118
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Deoghar",
+            "href": "/content/groups-4",
+            "font": "16px",
+            "rect": {
+              "x": 18,
+              "y": 522.453125,
+              "width": 118,
+              "height": 118
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Noida",
+            "href": "/content/groups-5",
+            "font": "16px",
+            "rect": {
+              "x": 136,
+              "y": 522.453125,
+              "width": 118,
+              "height": 118
+            }
+          },
+          {
+            "tag": "A",
+            "name": "Explore BIT Kolkata",
+            "href": "/content/groups-14",
+            "font": "16px",
+            "rect": {
+              "x": 254,
+              "y": 522.453125,
+              "width": 118,
+              "height": 118
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "pass": true
+}
