@@ -1,0 +1,38 @@
+{
+  "verifiedOn": "2026-10-24",
+  "credentials": [
+    {
+      "label": "NAAC",
+      "value": "Grade A",
+      "detail": "Accredited",
+      "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+    },
+    {
+      "label": "UGC",
+      "value": "Deemed to be University",
+      "detail": "Under Section 3, UGC Act 1956",
+      "href": "https://bitmesra.ac.in/"
+    },
+    {
+      "label": "NBA",
+      "value": "Accredited programmes",
+      "detail": "View programme status",
+      "href": "https://bitmesra.ac.in/content/1/443"
+    },
+    {
+      "label": "NIRF 2025",
+      "value": "#51 in Engineering",
+      "detail": "National ranking",
+      "href": "https://bitmesra.ac.in/content/1/295"
+    }
+  ],
+  "recruiters": [
+    "Microsoft",
+    "Google",
+    "Amazon",
+    "Oracle",
+    "Tata Steel",
+    "Deloitte"
+  ],
+  "recruitersHref": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+}

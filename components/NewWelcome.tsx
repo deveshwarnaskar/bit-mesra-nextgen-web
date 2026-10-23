@@ -7,6 +7,7 @@ import { WelcomeStats } from "./WelcomeStats";
 import source from "@/data/home-reference-v9.json";
 import grants from "@/data/research-grants-v24.json";
 import pillars from "@/data/new-welcome-v42.json";
+import university from "@/data/new-university-v43.json";
 
 const stats = [...source.stats, grants.grantStatistic];
 const icons = [Eye, Flag, ClockCounterClockwise];
@@ -19,11 +20,24 @@ export function NewWelcome() {
         <div className="v42-identity v9-reveal">
           <h2 id="v9-welcome-title"><small>Welcome to</small>BIT Mesra<span>.</span></h2>
           <figure className="v42-portrait">
-            <Image src="/media/welcome-v42/prof-indranil-manna.jpg" alt="Prof. Indranil Manna" width={1274} height={1200} sizes="(max-width: 760px) 120px, 178px" />
+            <Image src="/media/welcome-v42/prof-indranil-manna.jpg" alt="Prof. Indranil Manna" width={1274} height={1200} sizes="(max-width: 760px) 170px, (max-width: 1100px) 250px, 280px" />
             <figcaption><strong>Prof. Indranil Manna</strong><span>Vice Chancellor, BIT Mesra</span></figcaption>
           </figure>
         </div>
-        <WelcomeInfo welcome={source.welcome} />
+        <div className="v43-welcome-content">
+          <WelcomeInfo welcome={source.welcome} />
+          <div className="v43-university-details">
+            <div className="v43-credentials" role="group" aria-label="Accreditation and university recognition">
+              {university.credentials.map(item => <a key={item.label} href={item.href} target="_blank" rel="noreferrer">
+                <small>{item.label}</small><strong>{item.value}</strong><span>{item.detail}</span>
+              </a>)}
+            </div>
+            <div className="v43-recruiters">
+              <a className="v43-recruiters-label" href={university.recruitersHref} target="_blank" rel="noreferrer">From our recruiter network <ArrowUpRight aria-hidden="true" /></a>
+              <ul aria-label="Selected recruiters">{university.recruiters.map(name => <li key={name}>{name}</li>)}</ul>
+            </div>
+          </div>
+        </div>
       </div>
       <WelcomeStats stats={stats} />
       <div className="v42-pillars" aria-label="Our vision, mission and history">

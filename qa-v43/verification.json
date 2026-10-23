@@ -1,0 +1,438 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "viewportHeight": 750,
+      "originalWelcome": 344,
+      "height": 945,
+      "overflow": 0,
+      "photo": {
+        "width": 280,
+        "height": 263.953125,
+        "naturalWidth": 280,
+        "naturalHeight": 263
+      },
+      "photoStyle": {
+        "radius": "0px",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 10%, rgb(0, 0, 0) 90%, rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 7%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0))",
+        "filter": "none"
+      },
+      "credentials": [
+        {
+          "label": "NAAC",
+          "value": "Grade A",
+          "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+        },
+        {
+          "label": "UGC",
+          "value": "Deemed to be University",
+          "href": "https://bitmesra.ac.in/"
+        },
+        {
+          "label": "NBA",
+          "value": "Accredited programmes",
+          "href": "https://bitmesra.ac.in/content/1/443"
+        },
+        {
+          "label": "NIRF 2025",
+          "value": "#51 in Engineering",
+          "href": "https://bitmesra.ac.in/content/1/295"
+        }
+      ],
+      "recruiters": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Oracle",
+        "Tata Steel",
+        "Deloitte"
+      ],
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=384&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 1366,
+      "viewportHeight": 650,
+      "originalWelcome": 384,
+      "height": 962,
+      "overflow": 0,
+      "photo": {
+        "width": 280,
+        "height": 263.953125,
+        "naturalWidth": 280,
+        "naturalHeight": 263
+      },
+      "photoStyle": {
+        "radius": "0px",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 10%, rgb(0, 0, 0) 90%, rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 7%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0))",
+        "filter": "none"
+      },
+      "credentials": [
+        {
+          "label": "NAAC",
+          "value": "Grade A",
+          "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+        },
+        {
+          "label": "UGC",
+          "value": "Deemed to be University",
+          "href": "https://bitmesra.ac.in/"
+        },
+        {
+          "label": "NBA",
+          "value": "Accredited programmes",
+          "href": "https://bitmesra.ac.in/content/1/443"
+        },
+        {
+          "label": "NIRF 2025",
+          "value": "#51 in Engineering",
+          "href": "https://bitmesra.ac.in/content/1/295"
+        }
+      ],
+      "recruiters": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Oracle",
+        "Tata Steel",
+        "Deloitte"
+      ],
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=384&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 1100,
+      "viewportHeight": 768,
+      "originalWelcome": 405,
+      "height": 1004,
+      "overflow": 0,
+      "photo": {
+        "width": 250,
+        "height": 235.671875,
+        "naturalWidth": 250,
+        "naturalHeight": 235
+      },
+      "photoStyle": {
+        "radius": "0px",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 10%, rgb(0, 0, 0) 90%, rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 7%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0))",
+        "filter": "none"
+      },
+      "credentials": [
+        {
+          "label": "NAAC",
+          "value": "Grade A",
+          "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+        },
+        {
+          "label": "UGC",
+          "value": "Deemed to be University",
+          "href": "https://bitmesra.ac.in/"
+        },
+        {
+          "label": "NBA",
+          "value": "Accredited programmes",
+          "href": "https://bitmesra.ac.in/content/1/443"
+        },
+        {
+          "label": "NIRF 2025",
+          "value": "#51 in Engineering",
+          "href": "https://bitmesra.ac.in/content/1/295"
+        }
+      ],
+      "recruiters": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Oracle",
+        "Tata Steel",
+        "Deloitte"
+      ],
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=384&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 1024,
+      "viewportHeight": 768,
+      "originalWelcome": 357,
+      "height": 1077,
+      "overflow": 0,
+      "photo": {
+        "width": 250,
+        "height": 235.671875,
+        "naturalWidth": 250,
+        "naturalHeight": 235
+      },
+      "photoStyle": {
+        "radius": "0px",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 10%, rgb(0, 0, 0) 90%, rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 7%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0))",
+        "filter": "none"
+      },
+      "credentials": [
+        {
+          "label": "NAAC",
+          "value": "Grade A",
+          "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+        },
+        {
+          "label": "UGC",
+          "value": "Deemed to be University",
+          "href": "https://bitmesra.ac.in/"
+        },
+        {
+          "label": "NBA",
+          "value": "Accredited programmes",
+          "href": "https://bitmesra.ac.in/content/1/443"
+        },
+        {
+          "label": "NIRF 2025",
+          "value": "#51 in Engineering",
+          "href": "https://bitmesra.ac.in/content/1/295"
+        }
+      ],
+      "recruiters": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Oracle",
+        "Tata Steel",
+        "Deloitte"
+      ],
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=384&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 390,
+      "viewportHeight": 844,
+      "originalWelcome": 537,
+      "height": 1955,
+      "overflow": 0,
+      "photo": {
+        "width": 170,
+        "height": 160.25,
+        "naturalWidth": 170,
+        "naturalHeight": 160
+      },
+      "photoStyle": {
+        "radius": "0px",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 10%, rgb(0, 0, 0) 90%, rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 7%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0))",
+        "filter": "none"
+      },
+      "credentials": [
+        {
+          "label": "NAAC",
+          "value": "Grade A",
+          "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+        },
+        {
+          "label": "UGC",
+          "value": "Deemed to be University",
+          "href": "https://bitmesra.ac.in/"
+        },
+        {
+          "label": "NBA",
+          "value": "Accredited programmes",
+          "href": "https://bitmesra.ac.in/content/1/443"
+        },
+        {
+          "label": "NIRF 2025",
+          "value": "#51 in Engineering",
+          "href": "https://bitmesra.ac.in/content/1/295"
+        }
+      ],
+      "recruiters": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Oracle",
+        "Tata Steel",
+        "Deloitte"
+      ],
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": false,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=384&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 320,
+      "viewportHeight": 740,
+      "originalWelcome": 595,
+      "height": 2153,
+      "overflow": 0,
+      "photo": {
+        "width": 170,
+        "height": 160.25,
+        "naturalWidth": 170,
+        "naturalHeight": 160
+      },
+      "photoStyle": {
+        "radius": "0px",
+        "mask": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 10%, rgb(0, 0, 0) 90%, rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 7%, rgb(0, 0, 0) 76%, rgba(0, 0, 0, 0))",
+        "filter": "none"
+      },
+      "credentials": [
+        {
+          "label": "NAAC",
+          "value": "Grade A",
+          "href": "https://conference.bitmesra.ac.in/ContentUploaded/iqac/files/NAAC_Certificate_Cycle-II.pdf"
+        },
+        {
+          "label": "UGC",
+          "value": "Deemed to be University",
+          "href": "https://bitmesra.ac.in/"
+        },
+        {
+          "label": "NBA",
+          "value": "Accredited programmes",
+          "href": "https://bitmesra.ac.in/content/1/443"
+        },
+        {
+          "label": "NIRF 2025",
+          "value": "#51 in Engineering",
+          "href": "https://bitmesra.ac.in/content/1/295"
+        }
+      ],
+      "recruiters": [
+        "Microsoft",
+        "Google",
+        "Amazon",
+        "Oracle",
+        "Tata Steel",
+        "Deloitte"
+      ],
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": false,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=384&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    }
+  ],
+  "pass": true
+}
