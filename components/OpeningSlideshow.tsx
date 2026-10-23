@@ -14,7 +14,7 @@ const slides = [
   { src: "concert.jpg", alt: "Performance at BIT Mesra's annual cultural festival", position: "center" },
 ];
 
-export function OpeningSlideshow({notices}: {notices: Array<{title: string; date: string}>}) {
+export function OpeningSlideshow({notices, showCampusFallback = true}: {notices: Array<{title: string; date: string}>; showCampusFallback?: boolean}) {
   const root = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
   const [notice, setNotice] = useState(0);
@@ -52,7 +52,7 @@ export function OpeningSlideshow({notices}: {notices: Array<{title: string; date
       <Image src={`/media/slideshow-v11/${slide.src}`} alt={slide.alt} fill priority={index === 0} loading={index === 0 ? "eager" : "lazy"} sizes="100vw" quality={85} style={{objectPosition:slide.position}} />
       {"caption" in slide ? <p className="v16-slide-caption">{slide.caption}</p> : null}
     </div>)}
-    <Image src="/media/cinematic/campus-blueprint-v23-poster.jpg" alt="BIT Mesra main building and campus lawns" fill sizes="100vw" unoptimized loading="eager" className="v11-reduced-campus" />
+    {showCampusFallback ? <Image src="/media/cinematic/campus-blueprint-v23-poster.jpg" alt="BIT Mesra main building and campus lawns" fill sizes="100vw" unoptimized loading="eager" className="v11-reduced-campus" /> : null}
   </div>
     <>
       <div className="v17-slide-controls" onKeyDown={handleKeys} role="group" aria-label="Slideshow controls">

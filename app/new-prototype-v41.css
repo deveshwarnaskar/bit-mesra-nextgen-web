@@ -1,0 +1,15 @@
+/* New prototype: the existing opening canvas scrolls away normally. */
+.v9-site .v41-slideshow-only{
+  height:var(--slideshow-height,calc(100svh - 112px));
+  position:relative;overflow:clip;--intro:1;--architecture:0;--dock:0
+}
+.v41-slideshow-only .v9-cinema-stage{position:relative;top:0}
+@media(max-width:700px){
+  .v9-site .v41-slideshow-only{height:var(--slideshow-height,calc(100svh - 72px))}
+}
+@media(prefers-reduced-motion:reduce){
+  .v41-slideshow-only .v9-opening-photo,.v41-slideshow-only .v9-opening{display:block;opacity:1}
+  .v41-slideshow-only .v11-opening-slide{display:block}
+  .v41-slideshow-only .v17-slide-controls{display:block}
+  .v41-slideshow-only .v17-hero-notices,.v41-slideshow-only .v9-scroll-hint{display:flex}
+}

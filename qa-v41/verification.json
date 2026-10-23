@@ -1,0 +1,1846 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1366,
+      "height": 650,
+      "original": {
+        "title": "Original prototype",
+        "new": false,
+        "video": 1,
+        "pads": 3,
+        "announcement": 1,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 112,
+          "width": 1366,
+          "height": 888,
+          "right": 1366,
+          "bottom": 1000
+        },
+        "stage": {
+          "x": 0,
+          "y": 112,
+          "width": 1366,
+          "height": 650,
+          "right": 1366,
+          "bottom": 762
+        },
+        "apply": {
+          "x": 1125,
+          "y": 498,
+          "width": 185,
+          "height": 54,
+          "right": 1310,
+          "bottom": 552
+        },
+        "opening": {
+          "x": 56,
+          "y": 239.28125,
+          "width": 1254,
+          "height": 312.71875,
+          "right": 1310,
+          "bottom": 552
+        },
+        "robot": {
+          "x": 1234,
+          "y": 412,
+          "width": 76,
+          "height": 76,
+          "right": 1310,
+          "bottom": 488
+        },
+        "welcome": {
+          "x": 56,
+          "y": 1058,
+          "width": 1254,
+          "height": 384.46875,
+          "right": 1310,
+          "bottom": 1442.46875
+        },
+        "headerBottom": 112,
+        "stagePosition": "sticky",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 384,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 452,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 415,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1134,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": [
+          "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23-poster.jpg",
+          "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4"
+        ]
+      },
+      "new": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 112,
+          "width": 1366,
+          "height": 538,
+          "right": 1366,
+          "bottom": 650
+        },
+        "stage": {
+          "x": 0,
+          "y": 112,
+          "width": 1366,
+          "height": 650,
+          "right": 1366,
+          "bottom": 762
+        },
+        "apply": {
+          "x": 1125,
+          "y": 498,
+          "width": 185,
+          "height": 54,
+          "right": 1310,
+          "bottom": 552
+        },
+        "opening": {
+          "x": 56,
+          "y": 239.28125,
+          "width": 1254,
+          "height": 312.71875,
+          "right": 1310,
+          "bottom": 552
+        },
+        "robot": {
+          "x": 1234,
+          "y": 412,
+          "width": 76,
+          "height": 76,
+          "right": 1310,
+          "bottom": 488
+        },
+        "welcome": {
+          "x": 56,
+          "y": 650,
+          "width": 1254,
+          "height": 384.46875,
+          "right": 1310,
+          "bottom": 1034.46875
+        },
+        "headerBottom": 112,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 384,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 452,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 415,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1134,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      },
+      "oneScroll": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 4,
+          "width": 1366,
+          "height": 538,
+          "right": 1366,
+          "bottom": 542
+        },
+        "stage": {
+          "x": 0,
+          "y": 4,
+          "width": 1366,
+          "height": 650,
+          "right": 1366,
+          "bottom": 654
+        },
+        "apply": {
+          "x": 1125,
+          "y": 390,
+          "width": 185,
+          "height": 54,
+          "right": 1310,
+          "bottom": 444
+        },
+        "opening": {
+          "x": 56,
+          "y": 131.28125,
+          "width": 1254,
+          "height": 312.71875,
+          "right": 1310,
+          "bottom": 444
+        },
+        "robot": {
+          "x": 1234,
+          "y": 304,
+          "width": 76,
+          "height": 76,
+          "right": 1310,
+          "bottom": 380
+        },
+        "welcome": {
+          "x": 56,
+          "y": 542,
+          "width": 1254,
+          "height": 384.46875,
+          "right": 1310,
+          "bottom": 926.46875
+        },
+        "headerBottom": 82,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 384,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 452,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 415,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1134,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      },
+      "welcome": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": -436,
+          "width": 1366,
+          "height": 538,
+          "right": 1366,
+          "bottom": 102
+        },
+        "stage": {
+          "x": 0,
+          "y": -436,
+          "width": 1366,
+          "height": 650,
+          "right": 1366,
+          "bottom": 214
+        },
+        "apply": {
+          "x": 1125,
+          "y": -50,
+          "width": 185,
+          "height": 54,
+          "right": 1310,
+          "bottom": 4
+        },
+        "opening": {
+          "x": 56,
+          "y": -308.71875,
+          "width": 1254,
+          "height": 312.71875,
+          "right": 1310,
+          "bottom": 4
+        },
+        "robot": {
+          "x": 1274,
+          "y": 560,
+          "width": 76,
+          "height": 76,
+          "right": 1350,
+          "bottom": 636
+        },
+        "welcome": {
+          "x": 56,
+          "y": 102,
+          "width": 1254,
+          "height": 384.46875,
+          "right": 1310,
+          "bottom": 486.46875
+        },
+        "headerBottom": 82,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 384,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 452,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 415,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1134,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      }
+    },
+    {
+      "width": 1534,
+      "height": 750,
+      "original": {
+        "title": "Original prototype",
+        "new": false,
+        "video": 1,
+        "pads": 3,
+        "announcement": 1,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 112,
+          "width": 1534,
+          "height": 988,
+          "right": 1534,
+          "bottom": 1100
+        },
+        "stage": {
+          "x": 0,
+          "y": 112,
+          "width": 1534,
+          "height": 668,
+          "right": 1534,
+          "bottom": 780
+        },
+        "apply": {
+          "x": 1293,
+          "y": 598,
+          "width": 185,
+          "height": 54,
+          "right": 1478,
+          "bottom": 652
+        },
+        "opening": {
+          "x": 56,
+          "y": 273.375,
+          "width": 1422,
+          "height": 378.625,
+          "right": 1478,
+          "bottom": 652
+        },
+        "robot": {
+          "x": 1402,
+          "y": 512,
+          "width": 76,
+          "height": 76,
+          "right": 1478,
+          "bottom": 588
+        },
+        "welcome": {
+          "x": 56,
+          "y": 1158,
+          "width": 1422,
+          "height": 343.59375,
+          "right": 1478,
+          "bottom": 1501.59375
+        },
+        "headerBottom": 112,
+        "stagePosition": "sticky",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 344,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 464,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 425,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1144,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": [
+          "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23-poster.jpg",
+          "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4"
+        ]
+      },
+      "new": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 112,
+          "width": 1534,
+          "height": 638,
+          "right": 1534,
+          "bottom": 750
+        },
+        "stage": {
+          "x": 0,
+          "y": 112,
+          "width": 1534,
+          "height": 668,
+          "right": 1534,
+          "bottom": 780
+        },
+        "apply": {
+          "x": 1293,
+          "y": 598,
+          "width": 185,
+          "height": 54,
+          "right": 1478,
+          "bottom": 652
+        },
+        "opening": {
+          "x": 56,
+          "y": 273.375,
+          "width": 1422,
+          "height": 378.625,
+          "right": 1478,
+          "bottom": 652
+        },
+        "robot": {
+          "x": 1402,
+          "y": 512,
+          "width": 76,
+          "height": 76,
+          "right": 1478,
+          "bottom": 588
+        },
+        "welcome": {
+          "x": 56,
+          "y": 750,
+          "width": 1422,
+          "height": 343.59375,
+          "right": 1478,
+          "bottom": 1093.59375
+        },
+        "headerBottom": 112,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 344,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 464,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 425,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1144,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      },
+      "oneScroll": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 4,
+          "width": 1534,
+          "height": 638,
+          "right": 1534,
+          "bottom": 642
+        },
+        "stage": {
+          "x": 0,
+          "y": 4,
+          "width": 1534,
+          "height": 668,
+          "right": 1534,
+          "bottom": 672
+        },
+        "apply": {
+          "x": 1293,
+          "y": 490,
+          "width": 185,
+          "height": 54,
+          "right": 1478,
+          "bottom": 544
+        },
+        "opening": {
+          "x": 56,
+          "y": 165.375,
+          "width": 1422,
+          "height": 378.625,
+          "right": 1478,
+          "bottom": 544
+        },
+        "robot": {
+          "x": 1402,
+          "y": 404,
+          "width": 76,
+          "height": 76,
+          "right": 1478,
+          "bottom": 480
+        },
+        "welcome": {
+          "x": 56,
+          "y": 642,
+          "width": 1422,
+          "height": 343.59375,
+          "right": 1478,
+          "bottom": 985.59375
+        },
+        "headerBottom": 82,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 344,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 464,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 425,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1144,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      },
+      "welcome": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": -536,
+          "width": 1534,
+          "height": 638,
+          "right": 1534,
+          "bottom": 102
+        },
+        "stage": {
+          "x": 0,
+          "y": -536,
+          "width": 1534,
+          "height": 668,
+          "right": 1534,
+          "bottom": 132
+        },
+        "apply": {
+          "x": 1293,
+          "y": -50,
+          "width": 185,
+          "height": 54,
+          "right": 1478,
+          "bottom": 4
+        },
+        "opening": {
+          "x": 56,
+          "y": -374.625,
+          "width": 1422,
+          "height": 378.625,
+          "right": 1478,
+          "bottom": 4
+        },
+        "robot": {
+          "x": 1442,
+          "y": 660,
+          "width": 76,
+          "height": 76,
+          "right": 1518,
+          "bottom": 736
+        },
+        "welcome": {
+          "x": 56,
+          "y": 102,
+          "width": 1422,
+          "height": 343.59375,
+          "right": 1478,
+          "bottom": 445.59375
+        },
+        "headerBottom": 82,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 344,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 446,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 464,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 491,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 440,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 425,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1144,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "original": {
+        "title": "Original prototype",
+        "new": false,
+        "video": 1,
+        "pads": 3,
+        "announcement": 1,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 72,
+          "width": 390,
+          "height": 1092,
+          "right": 390,
+          "bottom": 1164
+        },
+        "stage": {
+          "x": 0,
+          "y": 72,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 844
+        },
+        "apply": {
+          "x": 18,
+          "y": 683,
+          "width": 175,
+          "height": 53,
+          "right": 193,
+          "bottom": 736
+        },
+        "opening": {
+          "x": 18,
+          "y": 380.6875,
+          "width": 354,
+          "height": 355.3125,
+          "right": 372,
+          "bottom": 736
+        },
+        "robot": {
+          "x": 125,
+          "y": 605,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 673
+        },
+        "welcome": {
+          "x": 18,
+          "y": 1239,
+          "width": 354,
+          "height": 537.46875,
+          "right": 372,
+          "bottom": 1776.46875
+        },
+        "headerBottom": 72,
+        "stagePosition": "sticky",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 537,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 736,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 631,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 662,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 405,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 495,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1202,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": [
+          "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23-poster.jpg",
+          "http://127.0.0.1:3500/media/cinematic/campus-blueprint-v23.mp4"
+        ]
+      },
+      "new": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": 72,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 844
+        },
+        "stage": {
+          "x": 0,
+          "y": 72,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 844
+        },
+        "apply": {
+          "x": 18,
+          "y": 683,
+          "width": 175,
+          "height": 53,
+          "right": 193,
+          "bottom": 736
+        },
+        "opening": {
+          "x": 18,
+          "y": 380.6875,
+          "width": 354,
+          "height": 355.3125,
+          "right": 372,
+          "bottom": 736
+        },
+        "robot": {
+          "x": 125,
+          "y": 605,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 673
+        },
+        "welcome": {
+          "x": 18,
+          "y": 844,
+          "width": 354,
+          "height": 537.46875,
+          "right": 372,
+          "bottom": 1381.46875
+        },
+        "headerBottom": 72,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 537,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 736,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 631,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 662,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 405,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 495,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1202,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      },
+      "oneScroll": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": -36,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 736
+        },
+        "stage": {
+          "x": 0,
+          "y": -36,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 736
+        },
+        "apply": {
+          "x": 18,
+          "y": 575,
+          "width": 175,
+          "height": 53,
+          "right": 193,
+          "bottom": 628
+        },
+        "opening": {
+          "x": 18,
+          "y": 272.6875,
+          "width": 354,
+          "height": 355.3125,
+          "right": 372,
+          "bottom": 628
+        },
+        "robot": {
+          "x": 125,
+          "y": 497,
+          "width": 68,
+          "height": 68,
+          "right": 193,
+          "bottom": 565
+        },
+        "welcome": {
+          "x": 18,
+          "y": 736,
+          "width": 354,
+          "height": 537.46875,
+          "right": 372,
+          "bottom": 1273.46875
+        },
+        "headerBottom": 72,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 537,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 736,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 631,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 662,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 405,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 495,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1202,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      },
+      "welcome": {
+        "title": "New prototype",
+        "new": true,
+        "video": 0,
+        "pads": 0,
+        "announcement": 0,
+        "heroNotices": 1,
+        "overflow": 0,
+        "hero": {
+          "x": 0,
+          "y": -684,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 88
+        },
+        "stage": {
+          "x": 0,
+          "y": -684,
+          "width": 390,
+          "height": 772,
+          "right": 390,
+          "bottom": 88
+        },
+        "apply": {
+          "x": 18,
+          "y": -73,
+          "width": 175,
+          "height": 53,
+          "right": 193,
+          "bottom": -20
+        },
+        "opening": {
+          "x": 18,
+          "y": -375.3125,
+          "width": 354,
+          "height": 355.3125,
+          "right": 372,
+          "bottom": -20
+        },
+        "robot": {
+          "x": 306,
+          "y": 762,
+          "width": 68,
+          "height": 68,
+          "right": 374,
+          "bottom": 830
+        },
+        "welcome": {
+          "x": 18,
+          "y": 88,
+          "width": 354,
+          "height": 537.46875,
+          "right": 372,
+          "bottom": 625.46875
+        },
+        "headerBottom": 72,
+        "stagePosition": "relative",
+        "sections": [
+          {
+            "id": "welcome",
+            "height": 537,
+            "links": [
+              "/about",
+              "/student-life",
+              "https://bitmesra.ac.in/"
+            ]
+          },
+          {
+            "id": "admissions",
+            "height": 736,
+            "links": [
+              "/search?q=Brochure%202026-2027",
+              "/search?q=Students%20Induction%20Programme%20MO-2026",
+              "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+              "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+              "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+              "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+              "/admissions"
+            ]
+          },
+          {
+            "id": "programmes",
+            "height": 631,
+            "links": [
+              "/academics",
+              "/academics",
+              "/academics",
+              "/research",
+              "/academics"
+            ]
+          },
+          {
+            "id": "research",
+            "height": 662,
+            "links": [
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/",
+              "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+              "https://bitmesra.ac.in/",
+              "/content/node-44",
+              "/content/node-43",
+              "/content/node-42"
+            ]
+          },
+          {
+            "id": "campuses",
+            "height": 405,
+            "links": [
+              "https://bitmesra.ac.in/virtual-tour/",
+              "/content/groups-1",
+              "/content/groups-2",
+              "/content/groups-3",
+              "/content/groups-4",
+              "/content/groups-5",
+              "/content/groups-14"
+            ]
+          },
+          {
+            "id": "events",
+            "height": 495,
+            "links": [
+              "/search?q=events",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+              "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+              "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+              "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+            ]
+          },
+          {
+            "id": "happenings",
+            "height": 1202,
+            "links": [
+              "/content/node-45",
+              "/content/node-46",
+              "/content/node-47",
+              "/content/node-48",
+              "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+              "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+              "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+              "https://www.youtube.com/watch?v=LQp6tesJfrc",
+              "/content/node-56",
+              "/content/node-55",
+              "/content/node-54",
+              "/content/node-53"
+            ]
+          }
+        ],
+        "filmRequests": []
+      }
+    }
+  ],
+  "reduced": {
+    "photo": "block",
+    "opening": "block",
+    "controls": "block",
+    "fallback": false,
+    "video": false
+  },
+  "pass": true
+}

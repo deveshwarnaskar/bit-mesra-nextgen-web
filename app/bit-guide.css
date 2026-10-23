@@ -44,10 +44,10 @@
 @media print{.bit-guide{display:none}}
 
 /* During the slideshow, align the robot with the Apply Now button. */
-body:has(#campus-film[data-intro="true"]) .bit-guide[data-intro-anchor="true"]{
+body:has(:is(#campus-film[data-intro="true"],#slideshow-hero[data-guide-intro="true"])) .bit-guide[data-intro-anchor="true"]{
   left:auto;top:auto;right:var(--guide-intro-right);bottom:var(--guide-intro-bottom)
 }
-body:has(#campus-film[data-intro="true"]) .bit-guide[data-intro-anchor="true"] .bit-guide-panel{
+body:has(:is(#campus-film[data-intro="true"],#slideshow-hero[data-guide-intro="true"])) .bit-guide[data-intro-anchor="true"] .bit-guide-panel{
   position:fixed;left:auto;top:auto;
   right:clamp(16px,var(--guide-intro-right),calc(100vw - min(352px,calc(100vw - 32px)) - 16px));
   bottom:calc(var(--guide-intro-bottom) + var(--guide-size) + 8px);
@@ -55,7 +55,7 @@ body:has(#campus-film[data-intro="true"]) .bit-guide[data-intro-anchor="true"] .
   height:min(430px,calc(100dvh - var(--guide-intro-bottom) - var(--guide-size) - var(--guide-intro-header) - 20px))
 }
 @media(max-height:520px){
-  body:has(#campus-film[data-intro="true"]) .bit-guide[data-intro-anchor="true"] .bit-guide-panel{
+  body:has(:is(#campus-film[data-intro="true"],#slideshow-hero[data-guide-intro="true"])) .bit-guide[data-intro-anchor="true"] .bit-guide-panel{
     top:calc(var(--guide-intro-header) + 12px);bottom:10px;height:auto
   }
 }
