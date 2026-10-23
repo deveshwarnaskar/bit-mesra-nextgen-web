@@ -8,6 +8,7 @@ import source from "@/data/home-reference-v9.json";
 import grants from "@/data/research-grants-v24.json";
 import pillars from "@/data/new-welcome-v42.json";
 import university from "@/data/new-university-v43.json";
+import { RecruiterOrbit } from "./RecruiterOrbit";
 
 const stats = [...source.stats, grants.grantStatistic];
 const icons = [Eye, Flag, ClockCounterClockwise];
@@ -32,10 +33,7 @@ export function NewWelcome() {
                 <small>{item.label}</small><strong>{item.value}</strong><span>{item.detail}</span>
               </a>)}
             </div>
-            <div className="v43-recruiters">
-              <a className="v43-recruiters-label" href={university.recruitersHref} target="_blank" rel="noreferrer">From our recruiter network <ArrowUpRight aria-hidden="true" /></a>
-              <ul aria-label="Selected recruiters">{university.recruiters.map(name => <li key={name}>{name}</li>)}</ul>
-            </div>
+            <RecruiterOrbit />
           </div>
         </div>
       </div>

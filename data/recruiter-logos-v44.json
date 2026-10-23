@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Microsoft",
+    "id": "microsoft",
+    "src": "/media/recruiters-v44/microsoft.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/microsoft.svg",
+    "color": "737373"
+  },
+  {
+    "name": "Google",
+    "id": "google",
+    "src": "/media/recruiters-v44/google.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/google.svg",
+    "color": "4285F4"
+  },
+  {
+    "name": "Amazon",
+    "id": "amazon",
+    "src": "/media/recruiters-v44/amazon.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/amazon.svg",
+    "color": "FF9900"
+  },
+  {
+    "name": "Oracle",
+    "id": "oracle",
+    "src": "/media/recruiters-v44/oracle.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/oracle.svg",
+    "color": "F80000"
+  },
+  {
+    "name": "SAP",
+    "id": "sap",
+    "src": "/media/recruiters-v44/sap.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/sap.svg",
+    "color": "0FAAFF"
+  },
+  {
+    "name": "Samsung",
+    "id": "samsung",
+    "src": "/media/recruiters-v44/samsung.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/samsung.svg",
+    "color": "1428A0"
+  },
+  {
+    "name": "Flipkart",
+    "id": "flipkart",
+    "src": "/media/recruiters-v44/flipkart.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flipkart.svg",
+    "color": "2874F0"
+  },
+  {
+    "name": "Goldman Sachs",
+    "id": "goldmansachs",
+    "src": "/media/recruiters-v44/goldmansachs.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/goldmansachs.svg",
+    "color": "7399C6"
+  },
+  {
+    "name": "Infosys",
+    "id": "infosys",
+    "src": "/media/recruiters-v44/infosys.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/infosys.svg",
+    "color": "007CC3"
+  },
+  {
+    "name": "Wipro",
+    "id": "wipro",
+    "src": "/media/recruiters-v44/wipro.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/wipro.svg",
+    "color": "7F35B2"
+  },
+  {
+    "name": "Tata",
+    "id": "tata",
+    "src": "/media/recruiters-v44/tata.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tata.svg",
+    "color": "486AAE"
+  },
+  {
+    "name": "Hyundai",
+    "id": "hyundai",
+    "src": "/media/recruiters-v44/hyundai.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/hyundai.svg",
+    "color": "002C5F"
+  },
+  {
+    "name": "Caterpillar",
+    "id": "caterpillar",
+    "src": "/media/recruiters-v44/caterpillar.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/caterpillar.svg",
+    "color": "B38B00"
+  },
+  {
+    "name": "John Deere",
+    "id": "johndeere",
+    "src": "/media/recruiters-v44/johndeere.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/johndeere.svg",
+    "color": "367C2B"
+  },
+  {
+    "name": "Siemens",
+    "id": "siemens",
+    "src": "/media/recruiters-v44/siemens.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/siemens.svg",
+    "color": "009999"
+  },
+  {
+    "name": "Suzuki",
+    "id": "suzuki",
+    "src": "/media/recruiters-v44/suzuki.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/suzuki.svg",
+    "color": "E30613"
+  },
+  {
+    "name": "HCL",
+    "id": "hcl",
+    "src": "/media/recruiters-v44/hcl.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/hcl.svg",
+    "color": "0073BC"
+  },
+  {
+    "name": "Accenture",
+    "id": "accenture",
+    "src": "/media/recruiters-v44/accenture.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/accenture.svg",
+    "color": "A100FF"
+  },
+  {
+    "name": "Salesforce",
+    "id": "salesforce",
+    "src": "/media/recruiters-v44/salesforce.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/salesforce.svg",
+    "color": "00A1E0"
+  },
+  {
+    "name": "Visa",
+    "id": "visa",
+    "src": "/media/recruiters-v44/visa.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/visa.svg",
+    "color": "1A1F71"
+  },
+  {
+    "name": "PayPal",
+    "id": "paypal",
+    "src": "/media/recruiters-v44/paypal.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/paypal.svg",
+    "color": "003087"
+  },
+  {
+    "name": "Adobe",
+    "id": "adobe",
+    "src": "/media/recruiters-v44/adobe.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/adobe.svg",
+    "color": "FF0000"
+  },
+  {
+    "name": "Atlassian",
+    "id": "atlassian",
+    "src": "/media/recruiters-v44/atlassian.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/atlassian.svg",
+    "color": "0052CC"
+  },
+  {
+    "name": "Walmart",
+    "id": "walmart",
+    "src": "/media/recruiters-v44/walmart.svg",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/walmart.svg",
+    "color": "0071CE"
+  }
+]
