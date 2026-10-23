@@ -1,0 +1,445 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "height": 750,
+      "sizes": {
+        "admissions": {
+          "compact": 446,
+          "previous": 516,
+          "current": 482,
+          "reduction": 34
+        },
+        "programmes": {
+          "compact": 464,
+          "previous": 671,
+          "current": 558,
+          "reduction": 113
+        }
+      },
+      "photoHeight": 270,
+      "marquee": {
+        "count": 24,
+        "duplicates": 24,
+        "names": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "Oracle",
+          "SAP",
+          "Samsung",
+          "Flipkart",
+          "Goldman Sachs",
+          "Infosys",
+          "Wipro",
+          "Tata",
+          "Hyundai",
+          "Caterpillar",
+          "John Deere",
+          "Siemens",
+          "Suzuki",
+          "HCL",
+          "Accenture",
+          "Salesforce",
+          "Visa",
+          "PayPal",
+          "Adobe",
+          "Atlassian",
+          "Walmart"
+        ],
+        "loaded": true,
+        "groupWidths": [
+          4416,
+          4416
+        ],
+        "groupTops": [
+          400.21875,
+          400.21875
+        ],
+        "height": 88,
+        "width": 1039.5,
+        "overflow": "hidden",
+        "visible": "true",
+        "state": "running",
+        "animation": "v45-logo-chain",
+        "transform": "matrix(1, 0, 0, 1, -26.5061, 0)",
+        "duplicateHidden": true,
+        "offset": "none"
+      }
+    },
+    {
+      "width": 1366,
+      "height": 650,
+      "sizes": {
+        "admissions": {
+          "compact": 446,
+          "previous": 516,
+          "current": 482,
+          "reduction": 34
+        },
+        "programmes": {
+          "compact": 452,
+          "previous": 622,
+          "current": 518,
+          "reduction": 104
+        }
+      },
+      "photoHeight": 240,
+      "marquee": {
+        "count": 24,
+        "duplicates": 24,
+        "names": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "Oracle",
+          "SAP",
+          "Samsung",
+          "Flipkart",
+          "Goldman Sachs",
+          "Infosys",
+          "Wipro",
+          "Tata",
+          "Hyundai",
+          "Caterpillar",
+          "John Deere",
+          "Siemens",
+          "Suzuki",
+          "HCL",
+          "Accenture",
+          "Salesforce",
+          "Visa",
+          "PayPal",
+          "Adobe",
+          "Atlassian",
+          "Walmart"
+        ],
+        "loaded": true,
+        "groupWidths": [
+          4416,
+          4416
+        ],
+        "groupTops": [
+          350.265625,
+          350.265625
+        ],
+        "height": 88,
+        "width": 913.5,
+        "overflow": "hidden",
+        "visible": "true",
+        "state": "running",
+        "animation": "v45-logo-chain",
+        "transform": "matrix(1, 0, 0, 1, -26.494, 0)",
+        "duplicateHidden": true,
+        "offset": "none"
+      }
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "sizes": {
+        "admissions": {
+          "compact": 446,
+          "previous": 516,
+          "current": 482,
+          "reduction": 34
+        },
+        "programmes": {
+          "compact": 436,
+          "previous": 594,
+          "current": 512,
+          "reduction": 82
+        }
+      },
+      "photoHeight": 220,
+      "marquee": {
+        "count": 24,
+        "duplicates": 24,
+        "names": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "Oracle",
+          "SAP",
+          "Samsung",
+          "Flipkart",
+          "Goldman Sachs",
+          "Infosys",
+          "Wipro",
+          "Tata",
+          "Hyundai",
+          "Caterpillar",
+          "John Deere",
+          "Siemens",
+          "Suzuki",
+          "HCL",
+          "Accenture",
+          "Salesforce",
+          "Visa",
+          "PayPal",
+          "Adobe",
+          "Atlassian",
+          "Walmart"
+        ],
+        "loaded": true,
+        "groupWidths": [
+          4416,
+          4416.00048828125
+        ],
+        "groupTops": [
+          409.0625,
+          409.0625
+        ],
+        "height": 88,
+        "width": 670,
+        "overflow": "hidden",
+        "visible": "true",
+        "state": "running",
+        "animation": "v45-logo-chain",
+        "transform": "matrix(1, 0, 0, 1, -27.0901, 0)",
+        "duplicateHidden": true,
+        "offset": "none"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sizes": {
+        "admissions": {
+          "compact": 736,
+          "previous": 805,
+          "current": 771,
+          "reduction": 34
+        },
+        "programmes": {
+          "compact": 631,
+          "previous": 807,
+          "current": 707,
+          "reduction": 100
+        }
+      },
+      "photoHeight": 170,
+      "marquee": {
+        "count": 24,
+        "duplicates": 24,
+        "names": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "Oracle",
+          "SAP",
+          "Samsung",
+          "Flipkart",
+          "Goldman Sachs",
+          "Infosys",
+          "Wipro",
+          "Tata",
+          "Hyundai",
+          "Caterpillar",
+          "John Deere",
+          "Siemens",
+          "Suzuki",
+          "HCL",
+          "Accenture",
+          "Salesforce",
+          "Visa",
+          "PayPal",
+          "Adobe",
+          "Atlassian",
+          "Walmart"
+        ],
+        "loaded": true,
+        "groupWidths": [
+          3168,
+          3167.999755859375
+        ],
+        "groupTops": [
+          441.140625,
+          441.140625
+        ],
+        "height": 74,
+        "width": 354,
+        "overflow": "hidden",
+        "visible": "true",
+        "state": "running",
+        "animation": "v45-logo-chain",
+        "transform": "matrix(1, 0, 0, 1, -19.0101, 0)",
+        "duplicateHidden": true,
+        "offset": "none"
+      }
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "sizes": {
+        "admissions": {
+          "compact": 751,
+          "previous": 820,
+          "current": 786,
+          "reduction": 34
+        },
+        "programmes": {
+          "compact": 625,
+          "previous": 802,
+          "current": 701,
+          "reduction": 101
+        }
+      },
+      "photoHeight": 170,
+      "marquee": {
+        "count": 24,
+        "duplicates": 24,
+        "names": [
+          "Microsoft",
+          "Google",
+          "Amazon",
+          "Oracle",
+          "SAP",
+          "Samsung",
+          "Flipkart",
+          "Goldman Sachs",
+          "Infosys",
+          "Wipro",
+          "Tata",
+          "Hyundai",
+          "Caterpillar",
+          "John Deere",
+          "Siemens",
+          "Suzuki",
+          "HCL",
+          "Accenture",
+          "Salesforce",
+          "Visa",
+          "PayPal",
+          "Adobe",
+          "Atlassian",
+          "Walmart"
+        ],
+        "loaded": true,
+        "groupWidths": [
+          3168,
+          3168
+        ],
+        "groupTops": [
+          388.96875,
+          388.96875
+        ],
+        "height": 74,
+        "width": 284,
+        "overflow": "hidden",
+        "visible": "true",
+        "state": "running",
+        "animation": "v45-logo-chain",
+        "transform": "matrix(1, 0, 0, 1, -19.0082, 0)",
+        "duplicateHidden": true,
+        "offset": "none"
+      }
+    }
+  ],
+  "seam": {
+    "before": [
+      {
+        "id": "microsoft.svg",
+        "x": 0.03515625,
+        "right": 112.03515625
+      },
+      {
+        "id": "google.svg",
+        "x": 184.03515625,
+        "right": 296.03515625
+      },
+      {
+        "id": "amazon.svg",
+        "x": 368.03515625,
+        "right": 480.03515625
+      },
+      {
+        "id": "oracle.svg",
+        "x": 552.03515625,
+        "right": 664.03515625
+      },
+      {
+        "id": "sap.svg",
+        "x": 736.03515625,
+        "right": 848.03515625
+      }
+    ],
+    "after": [
+      {
+        "id": "microsoft.svg",
+        "x": 0,
+        "right": 112
+      },
+      {
+        "id": "google.svg",
+        "x": 184,
+        "right": 296
+      },
+      {
+        "id": "amazon.svg",
+        "x": 368,
+        "right": 480
+      },
+      {
+        "id": "oracle.svg",
+        "x": 552,
+        "right": 664
+      },
+      {
+        "id": "sap.svg",
+        "x": 736,
+        "right": 848
+      }
+    ]
+  },
+  "reduced": {
+    "count": 24,
+    "duplicates": 24,
+    "names": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "Oracle",
+      "SAP",
+      "Samsung",
+      "Flipkart",
+      "Goldman Sachs",
+      "Infosys",
+      "Wipro",
+      "Tata",
+      "Hyundai",
+      "Caterpillar",
+      "John Deere",
+      "Siemens",
+      "Suzuki",
+      "HCL",
+      "Accenture",
+      "Salesforce",
+      "Visa",
+      "PayPal",
+      "Adobe",
+      "Atlassian",
+      "Walmart"
+    ],
+    "loaded": true,
+    "groupWidths": [
+      4416,
+      0
+    ],
+    "groupTops": [
+      350.265625,
+      0
+    ],
+    "height": 88,
+    "width": 913.5,
+    "overflow": "auto",
+    "visible": "true",
+    "state": "running",
+    "animation": "none",
+    "transform": "none",
+    "duplicateHidden": true,
+    "offset": "none"
+  },
+  "pass": true
+}
