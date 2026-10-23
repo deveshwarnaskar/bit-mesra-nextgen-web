@@ -1,0 +1,191 @@
+{
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1534,
+      "height": 848,
+      "originalWelcome": 344,
+      "newWelcome": 848,
+      "overflow": 0,
+      "photo": {
+        "width": 178,
+        "height": 167.5625,
+        "naturalWidth": 178,
+        "naturalHeight": 167
+      },
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=256&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 861,
+      "originalWelcome": 384,
+      "newWelcome": 861,
+      "overflow": 0,
+      "photo": {
+        "width": 178,
+        "height": 167.5625,
+        "naturalWidth": 178,
+        "naturalHeight": 167
+      },
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=256&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 891,
+      "originalWelcome": 357,
+      "newWelcome": 891,
+      "overflow": 0,
+      "photo": {
+        "width": 178,
+        "height": 167.5625,
+        "naturalWidth": 178,
+        "naturalHeight": 167
+      },
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": true,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=256&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 1619,
+      "originalWelcome": 537,
+      "newWelcome": 1619,
+      "overflow": 0,
+      "photo": {
+        "width": 120,
+        "height": 112.96875,
+        "naturalWidth": 119,
+        "naturalHeight": 112
+      },
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": false,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=256&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1766,
+      "originalWelcome": 595,
+      "newWelcome": 1766,
+      "overflow": 0,
+      "photo": {
+        "width": 120,
+        "height": 112.96875,
+        "naturalWidth": 119,
+        "naturalHeight": 112
+      },
+      "name": "Prof. Indranil MannaVice Chancellor, BIT Mesra",
+      "headings": [
+        "Our Vision",
+        "Our Mission",
+        "Our History"
+      ],
+      "missionPoints": 2,
+      "pillarButtons": 0,
+      "video": 0,
+      "announcements": 0,
+      "copyVisible": false,
+      "portraitStatus": [
+        {
+          "url": "http://127.0.0.1:3501/_next/image?url=%2Fmedia%2Fwelcome-v42%2Fprof-indranil-manna.jpg&w=256&q=75",
+          "status": 200
+        }
+      ],
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ]
+    }
+  ],
+  "pass": true
+}

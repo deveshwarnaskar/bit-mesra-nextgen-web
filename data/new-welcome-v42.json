@@ -1,0 +1,33 @@
+[
+  {
+    "key": "vision",
+    "title": "Our Vision",
+    "subtitle": "",
+    "copy": [
+      "To become a globally recognized academic institution in consonance with the social, economic and ecological environment, striving continuously for excellence in education, research and technological service to the national needs."
+    ],
+    "href": "/content/node-14"
+  },
+  {
+    "key": "mission",
+    "title": "Our Mission",
+    "subtitle": "",
+    "copy": [
+      "To educate students at Undergraduate, Post Graduate, Doctoral and Post Doctoral levels to perform challenging engineering and managerial jobs in industry",
+      "To provide excellent research and development facilities to take up Ph.D programmes and research projects",
+      "To develop effective teaching and learning skills and state-of-the-art research potential of the faculty",
+      "To build national capabilities in technology, education and research in emerging areas",
+      "To provide excellent technological services to satisfy the requirements of the industry and overall academic needs of society"
+    ],
+    "href": "/content/node-36"
+  },
+  {
+    "key": "history",
+    "title": "Our History",
+    "subtitle": "A legacy of leadership",
+    "copy": [
+      "Established in 1955 by the visionary industrialist Mr. BM Birla, BIT Mesra was founded with a clear vision to offer its young minds a space, where their imagination could take wings and their ideas fruition. For over 6 decades now, the institute has nurtured minds with a rich heritage of academic excellence, developing learning frameworks that have been well ahead of times."
+    ],
+    "href": "/content/node-35"
+  }
+]

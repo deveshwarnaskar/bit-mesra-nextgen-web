@@ -9,18 +9,14 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { SlideshowHero } from "./SlideshowHero";
-import { WelcomeStats } from "./WelcomeStats";
-import { WelcomeInfo } from "./WelcomeInfo";
+import { NewWelcome } from "./NewWelcome";
 import { SponsoredResearch } from "./SponsoredResearch";
-import grants from "@/data/research-grants-v24.json";
 import { AuroraBackground } from "@/components/ui/aurora-background";
 import { CampusShowcase } from "./CampusShowcase";
 import { MotionGallery } from "@/components/ui/motion-gallery";
 import source from "@/data/home-reference-v9.json";
 
 gsap.registerPlugin(ScrollTrigger);
-
-const welcomeStats = [...source.stats, grants.grantStatistic];
 
 const programmes=[
  {short:"UG",label:"UG Programs",image:"ug-prog.png",href:"/academics"},
@@ -63,7 +59,7 @@ export function HomeNew(){
  return <div className="v9-site v41-site-new" data-prototype="new" ref={root}>
   <SlideshowHero/>
 
-  <section className="v9-welcome v9-shell v12-flow-section" id="welcome" aria-labelledby="v9-welcome-title"><AuroraBackground variant="silk" /><div className="v9-welcome-top"><h2 id="v9-welcome-title" className="v9-reveal"><small>Welcome to</small>BIT Mesra<span>.</span></h2><WelcomeInfo welcome={source.welcome}/></div><WelcomeStats stats={welcomeStats}/></section>
+  <NewWelcome/>
 
   <section className="v9-admissions" id="admissions" aria-labelledby="v9-admissions-title"><div className="v9-shell v9-admissions-grid"><div className="v9-admissions-lead v9-reveal"><p className="v9-eyebrow">BIRLA INSTITUTE OF TECHNOLOGY</p><h2 id="v9-admissions-title">Admissions<span>.</span></h2><p>{source.admissionIntro}</p><div className="v9-admission-actions"><EnquiryDialog/><Link href="/search?q=Brochure%202026-2027" className="v9-link">Download Brochure 2026-2027 <DownloadSimple/></Link></div><div className="v9-admission-image"><Image src="/media/prototype/ug-prog.png" alt="A student studying" fill sizes="35vw"/></div></div><div id="notice-board" tabIndex={-1} role="region" aria-labelledby="notice-board-title" className="v9-notice-panel v9-reveal v13-flow-card"><AuroraBackground variant="contour" contained quiet /><div className="v9-notice-title"><h3 id="notice-board-title">Current Admission Notice</h3><span>{source.notices.length.toString().padStart(2,"0")}</span></div><div className="v9-notice-list">{source.notices.map((n,i)=><Link href={"/search?q="+encodeURIComponent(n.title)} key={n.title}><small>0{i+1}</small><div><h4>{n.title}</h4><p>Updated on {n.date}</p></div><ArrowUpRight/></Link>)}</div><Link className="v9-link" href="/admissions">More <ArrowRight/></Link></div></div></section>
 
