@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { ArrowUpRight, Pause, Play } from "@phosphor-icons/react";
+import { Pause, Play } from "@phosphor-icons/react";
 import logos from "@/data/recruiter-logos-v44.json";
 import university from "@/data/new-university-v43.json";
 
@@ -22,7 +22,7 @@ export function RecruiterMarquee() {
 
   return <section className="v45-recruiters" aria-label="Selected companies from BIT Mesra's recruiter network">
     <div className="v45-logo-toolbar">
-      <a href={university.recruitersHref} target="_blank" rel="noreferrer">From our recruiter network <ArrowUpRight size={13} aria-hidden="true" /></a>
+      <a href={university.recruitersHref} target="_blank" rel="noreferrer">From our recruiter network</a>
       <button type="button" aria-label={paused ? "Resume logo motion" : "Pause logo motion"} aria-pressed={paused} onClick={() => setPaused(value => !value)}>
         {paused ? <Play size={13} aria-hidden="true" /> : <Pause size={13} aria-hidden="true" />}
         {paused ? "Resume" : "Pause"}

@@ -1,7 +1,7 @@
 /* New-only recruiter chain: identical groups create a seamless horizontal loop. */
 .v41-site-new .v45-recruiters{margin-top:20px;min-width:0}
 .v41-site-new .v45-logo-toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.v41-site-new .v45-logo-toolbar>a{display:inline-flex;align-items:center;gap:8px;font-size:10px;color:#617783}
+.v41-site-new .v45-logo-toolbar>a{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:600;color:#617783}
 .v41-site-new .v45-logo-toolbar button{display:inline-flex;align-items:center;gap:6px;min-height:32px;border:0;padding:6px 8px;background:transparent;color:#617783;font:inherit;font-size:10px;cursor:pointer}
 .v41-site-new .v45-logo-window{overflow:hidden;min-width:0;padding-block:18px 14px;mask-image:linear-gradient(to right,transparent,#000 3%,#000 97%,transparent)}
 .v41-site-new .v45-logo-track{display:flex;width:max-content;animation:v45-logo-chain 125s linear infinite;animation-play-state:paused}
@@ -24,6 +24,10 @@
 .v41-site-new .v9-admission-actions{margin-top:23px}
 .v41-site-new .v9-notice-panel{padding:26px 28px 24px}
 .v41-site-new .v9-notice-list{max-height:266px}
+/* Gentle extra room around the existing editorial cards and open category rows. */
+.v41-site-new .v9-events,.v41-site-new .v9-happenings{padding-block:40px}
+.v41-site-new .v9-events .v9-section-top,.v41-site-new .v9-happenings .v9-section-top{margin-bottom:22px}
+.v41-site-new #happenings .v36-happening-rows{gap:24px}
 @media(max-width:760px){
  .v41-site-new .v45-logo-toolbar button{min-height:44px;padding:10px 8px}
  .v41-site-new .v45-logo-window{padding-block:12px}
@@ -38,6 +42,7 @@
  .v41-site-new .v9-admissions-grid{gap:29px}
  .v41-site-new .v9-notice-panel{padding:25px 22px 22px}
  .v41-site-new .v9-notice-list{max-height:254px}
+ .v41-site-new .v9-events,.v41-site-new .v9-happenings{padding-block:32px}
 }
 @media(prefers-reduced-motion:reduce){
  .v41-site-new .v45-logo-track{animation:none}

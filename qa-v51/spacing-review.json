@@ -1,0 +1,588 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1366,
+      "before": {
+        "sections": [
+          {
+            "id": "events",
+            "height": 421,
+            "padding": "17px",
+            "gap": "10px"
+          },
+          {
+            "id": "happenings",
+            "height": 1140,
+            "padding": "17px",
+            "gap": "10px"
+          }
+        ],
+        "cards": [
+          {
+            "width": 315,
+            "height": 252,
+            "text": "11DECWorkshop on Computational Oncology (WoCon-2026)11-Dec-2026 → 12-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 315,
+            "height": 252,
+            "text": "07JAN22nd IASSH Annual International Conference on the th07-Jan-2027 → 09-Jan-2027BIT Mesra, Ranchi",
+            "href": "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th"
+          },
+          {
+            "width": 315,
+            "height": 252,
+            "text": "17DECCall For Papers International Conference on Communic17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic"
+          },
+          {
+            "width": 315,
+            "height": 252,
+            "text": "17DECWorkshop on Computational Oncology (WoCon-2026)17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.Know More ",
+            "href": "/content/node-45"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).Know More ",
+            "href": "/content/node-46"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.Know More ",
+            "href": "/content/node-47"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.Know More ",
+            "href": "/content/node-48"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Platinum Jubilee Celebration Year | Highlights of Major Events at BIT Mesra | 2024–25",
+            "href": "https://www.youtube.com/watch?v=QB0wMxEfRBw"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Life at BIT Mesra: Breath-taking moments at BIT Mesra",
+            "href": "https://www.youtube.com/watch?v=zGZXWshmHoQ"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Cutting-Edge Research at BIT Mesra.",
+            "href": "https://www.youtube.com/watch?v=lx_T3eCQ9Lw"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Watch Live! XXXIV Convocation of BIT Mesra  | November 16, 2024",
+            "href": "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "World Earth Day 2026",
+            "href": "/content/node-56"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "RACEE 2026",
+            "href": "/content/node-55"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "XXXIV Convocation",
+            "href": "/content/node-54"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Platinum Jubilee Celebration",
+            "href": "/content/node-53"
+          }
+        ],
+        "programmeFrames": [
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "recruiter": {
+          "weight": "400",
+          "colour": "rgb(73, 101, 115)",
+          "arrows": 1,
+          "text": "From our recruiter network",
+          "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+        },
+        "overflow": 0
+      },
+      "after": {
+        "sections": [
+          {
+            "id": "events",
+            "height": 479,
+            "padding": "40px",
+            "gap": "22px"
+          },
+          {
+            "id": "happenings",
+            "height": 1214,
+            "padding": "40px",
+            "gap": "22px"
+          }
+        ],
+        "cards": [
+          {
+            "width": 315,
+            "height": 252,
+            "text": "11DECWorkshop on Computational Oncology (WoCon-2026)11-Dec-2026 → 12-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 315,
+            "height": 252,
+            "text": "07JAN22nd IASSH Annual International Conference on the th07-Jan-2027 → 09-Jan-2027BIT Mesra, Ranchi",
+            "href": "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th"
+          },
+          {
+            "width": 315,
+            "height": 252,
+            "text": "17DECCall For Papers International Conference on Communic17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic"
+          },
+          {
+            "width": 315,
+            "height": 252,
+            "text": "17DECWorkshop on Computational Oncology (WoCon-2026)17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.Know More ",
+            "href": "/content/node-45"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).Know More ",
+            "href": "/content/node-46"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.Know More ",
+            "href": "/content/node-47"
+          },
+          {
+            "width": 315,
+            "height": 276,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.Know More ",
+            "href": "/content/node-48"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Platinum Jubilee Celebration Year | Highlights of Major Events at BIT Mesra | 2024–25",
+            "href": "https://www.youtube.com/watch?v=QB0wMxEfRBw"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Life at BIT Mesra: Breath-taking moments at BIT Mesra",
+            "href": "https://www.youtube.com/watch?v=zGZXWshmHoQ"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Cutting-Edge Research at BIT Mesra.",
+            "href": "https://www.youtube.com/watch?v=lx_T3eCQ9Lw"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Watch Live! XXXIV Convocation of BIT Mesra  | November 16, 2024",
+            "href": "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "World Earth Day 2026",
+            "href": "/content/node-56"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "RACEE 2026",
+            "href": "/content/node-55"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "XXXIV Convocation",
+            "href": "/content/node-54"
+          },
+          {
+            "width": 315,
+            "height": 230,
+            "text": "Platinum Jubilee Celebration",
+            "href": "/content/node-53"
+          }
+        ],
+        "programmeFrames": [
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "recruiter": {
+          "weight": "600",
+          "colour": "rgb(73, 101, 115)",
+          "arrows": 0,
+          "text": "From our recruiter network",
+          "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "width": 390,
+      "before": {
+        "sections": [
+          {
+            "id": "events",
+            "height": 495,
+            "padding": "18px",
+            "gap": "10px"
+          },
+          {
+            "id": "happenings",
+            "height": 1202,
+            "padding": "18px",
+            "gap": "10px"
+          }
+        ],
+        "cards": [
+          {
+            "width": 299,
+            "height": 272,
+            "text": "11DECWorkshop on Computational Oncology (WoCon-2026)11-Dec-2026 → 12-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 299,
+            "height": 272,
+            "text": "07JAN22nd IASSH Annual International Conference on the th07-Jan-2027 → 09-Jan-2027BIT Mesra, Ranchi",
+            "href": "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th"
+          },
+          {
+            "width": 299,
+            "height": 272,
+            "text": "17DECCall For Papers International Conference on Communic17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic"
+          },
+          {
+            "width": 299,
+            "height": 272,
+            "text": "17DECWorkshop on Computational Oncology (WoCon-2026)17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.Know More ",
+            "href": "/content/node-45"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).Know More ",
+            "href": "/content/node-46"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.Know More ",
+            "href": "/content/node-47"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.Know More ",
+            "href": "/content/node-48"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Platinum Jubilee Celebration Year | Highlights of Major Events at BIT Mesra | 2024–25",
+            "href": "https://www.youtube.com/watch?v=QB0wMxEfRBw"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Life at BIT Mesra: Breath-taking moments at BIT Mesra",
+            "href": "https://www.youtube.com/watch?v=zGZXWshmHoQ"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Cutting-Edge Research at BIT Mesra.",
+            "href": "https://www.youtube.com/watch?v=lx_T3eCQ9Lw"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Watch Live! XXXIV Convocation of BIT Mesra  | November 16, 2024",
+            "href": "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "World Earth Day 2026",
+            "href": "/content/node-56"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "RACEE 2026",
+            "href": "/content/node-55"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "XXXIV Convocation",
+            "href": "/content/node-54"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Platinum Jubilee Celebration",
+            "href": "/content/node-53"
+          }
+        ],
+        "programmeFrames": [
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "recruiter": {
+          "weight": "400",
+          "colour": "rgb(73, 101, 115)",
+          "arrows": 1,
+          "text": "From our recruiter network",
+          "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+        },
+        "overflow": 0
+      },
+      "after": {
+        "sections": [
+          {
+            "id": "events",
+            "height": 535,
+            "padding": "32px",
+            "gap": "22px"
+          },
+          {
+            "id": "happenings",
+            "height": 1258,
+            "padding": "32px",
+            "gap": "22px"
+          }
+        ],
+        "cards": [
+          {
+            "width": 299,
+            "height": 272,
+            "text": "11DECWorkshop on Computational Oncology (WoCon-2026)11-Dec-2026 → 12-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 299,
+            "height": 272,
+            "text": "07JAN22nd IASSH Annual International Conference on the th07-Jan-2027 → 09-Jan-2027BIT Mesra, Ranchi",
+            "href": "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th"
+          },
+          {
+            "width": 299,
+            "height": 272,
+            "text": "17DECCall For Papers International Conference on Communic17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic"
+          },
+          {
+            "width": 299,
+            "height": 272,
+            "text": "17DECWorkshop on Computational Oncology (WoCon-2026)17-Dec-2026 → 18-Dec-2026BIT Mesra, Ranchi",
+            "href": "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)Special Lecture by Prof. Kumar Vijay Mishra, Senior Fellow, United States DEVCOM Army Research Laboratory, on emerging technologies and advanced research.Know More ",
+            "href": "/content/node-45"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)One Week Faculty Development Program on Artificial Intelligence for Hyperspectral Data Analytics (AI-HYDA 2026).Know More ",
+            "href": "/content/node-46"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "24-Sep-2026 · Mesra, Ranchi (India)The 3rd International Conference on Computational Intelligence brought together researchers, academicians, and industry experts.Know More ",
+            "href": "/content/node-47"
+          },
+          {
+            "width": 299,
+            "height": 300,
+            "text": "5-Sep-2026 · Mesra, Ranchi (India)Hands-on workshop on hyperspectral imaging and LiDAR data analysis using modern analytical tools.Know More ",
+            "href": "/content/node-48"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Platinum Jubilee Celebration Year | Highlights of Major Events at BIT Mesra | 2024–25",
+            "href": "https://www.youtube.com/watch?v=QB0wMxEfRBw"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Life at BIT Mesra: Breath-taking moments at BIT Mesra",
+            "href": "https://www.youtube.com/watch?v=zGZXWshmHoQ"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Cutting-Edge Research at BIT Mesra.",
+            "href": "https://www.youtube.com/watch?v=lx_T3eCQ9Lw"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Watch Live! XXXIV Convocation of BIT Mesra  | November 16, 2024",
+            "href": "https://www.youtube.com/watch?v=LQp6tesJfrc"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "World Earth Day 2026",
+            "href": "/content/node-56"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "RACEE 2026",
+            "href": "/content/node-55"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "XXXIV Convocation",
+            "href": "/content/node-54"
+          },
+          {
+            "width": 299,
+            "height": 250,
+            "text": "Platinum Jubilee Celebration",
+            "href": "/content/node-53"
+          }
+        ],
+        "programmeFrames": [
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "recruiter": {
+          "weight": "600",
+          "colour": "rgb(73, 101, 115)",
+          "arrows": 0,
+          "text": "From our recruiter network",
+          "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+        },
+        "overflow": 0
+      }
+    }
+  ],
+  "pass": true
+}
