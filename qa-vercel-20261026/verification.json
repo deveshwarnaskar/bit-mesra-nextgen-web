@@ -1,0 +1,133 @@
+{
+  "sourceCommit": "78013756fc53986d76b9e1028de3c31d7f4c4910",
+  "errors": [],
+  "checks": [
+    {
+      "variant": "original",
+      "width": 1366,
+      "url": "https://bit-mesra-original.vercel.app/",
+      "title": "Original prototype",
+      "new": false,
+      "video": 1,
+      "pads": 3,
+      "announcements": 1,
+      "overflow": 0,
+      "heroImageLoaded": true,
+      "brand": "bit-mesra-original.vercel.app"
+    },
+    {
+      "variant": "new",
+      "width": 1366,
+      "url": "https://bit-mesra-new.vercel.app/",
+      "title": "New prototype",
+      "new": true,
+      "video": 0,
+      "pads": 0,
+      "announcements": 0,
+      "overflow": 0,
+      "heroImageLoaded": true,
+      "brand": "bit-mesra-new.vercel.app"
+    },
+    {
+      "variant": "new",
+      "width": 1366,
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ],
+      "frames": [
+        {
+          "width": 298.5,
+          "height": 149.25
+        },
+        {
+          "width": 298.5,
+          "height": 149.25
+        },
+        {
+          "width": 298.5,
+          "height": 149.25
+        },
+        {
+          "width": 298.5,
+          "height": 149.25
+        }
+      ]
+    },
+    {
+      "variant": "new",
+      "width": 390,
+      "url": "https://bit-mesra-new.vercel.app/",
+      "title": "New prototype",
+      "new": true,
+      "video": 0,
+      "pads": 0,
+      "announcements": 0,
+      "overflow": 0,
+      "heroImageLoaded": true,
+      "brand": "bit-mesra-new.vercel.app"
+    },
+    {
+      "variant": "new",
+      "width": 390,
+      "numbers": [
+        "71+",
+        "50000+",
+        "780",
+        "79",
+        "₹30 Cr+"
+      ],
+      "frames": [
+        {
+          "width": 169,
+          "height": 84.5
+        },
+        {
+          "width": 169,
+          "height": 84.5
+        },
+        {
+          "width": 169,
+          "height": 84.5
+        },
+        {
+          "width": 169,
+          "height": 84.5
+        }
+      ]
+    }
+  ],
+  "urls": {
+    "original": "https://bit-mesra-original.vercel.app/",
+    "new": "https://bit-mesra-new.vercel.app/"
+  },
+  "networkErrors": [
+    {
+      "url": "https://bit-mesra-original.vercel.app/favicon.ico",
+      "status": 404
+    },
+    {
+      "url": "https://bit-mesra-new.vercel.app/favicon.ico",
+      "status": 404
+    }
+  ],
+  "video": {
+    "src": "https://bit-mesra-original.vercel.app/media/cinematic/campus-blueprint-v23.mp4",
+    "time": 9.995,
+    "ready": 4
+  },
+  "warnings": [
+    {
+      "url": "https://bit-mesra-original.vercel.app/favicon.ico",
+      "status": 404
+    },
+    {
+      "url": "https://bit-mesra-new.vercel.app/favicon.ico",
+      "status": 404
+    }
+  ],
+  "pass": true
+}
