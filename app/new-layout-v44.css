@@ -14,9 +14,9 @@
 .v41-site-new .v45-logo-toolbar>a:focus-visible,.v41-site-new .v45-logo-toolbar button:focus-visible{outline:2px solid var(--v9-red);outline-offset:4px}
 @keyframes v45-logo-chain{to{transform:translateX(-50%)}}
 
-/* A smaller increase from the compact original, with shorter program photographs. */
-.v41-site-new .v9-programmes{padding-block:50px}
-.v41-site-new .v9-programmes .v9-section-top{margin-bottom:26px}
+/* New Programs: generous surrounding space; preserve all four photo frames. */
+.v41-site-new .v9-programmes{padding-block:105px}
+.v41-site-new .v9-programmes .v9-section-top{margin-bottom:44px}
 .v41-site-new .v9-programmes h2{font-size:clamp(46px,3.8vw,58px)}
 .v41-site-new .v9-programme-photo{height:auto;aspect-ratio:2/1}
 .v41-site-new .v9-programme-label{margin-top:17px;padding-bottom:17px}
@@ -30,8 +30,8 @@
  .v41-site-new .v45-logo-group{gap:40px;padding-right:40px}
  .v41-site-new .v45-logo-group>li{flex-basis:92px;width:92px;height:50px}
  .v41-site-new .v45-logo-group img{width:88px;height:42px}
- .v41-site-new .v9-programmes{padding-block:36px}
- .v41-site-new .v9-programmes .v9-section-top{margin-bottom:23px}
+ .v41-site-new .v9-programmes{padding-block:64px}
+ .v41-site-new .v9-programmes .v9-section-top{margin-bottom:32px}
  .v41-site-new .v9-programmes h2{font-size:clamp(40px,11.6vw,48px)}
  .v41-site-new .v9-programme-label{margin-top:15px;padding-bottom:15px}
  .v41-site-new .v9-admissions{padding-block:32px}

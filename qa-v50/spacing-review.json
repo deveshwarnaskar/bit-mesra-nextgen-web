@@ -1,0 +1,543 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1920,
+      "before": {
+        "height": 460,
+        "padding": "50px",
+        "headingGap": "26px",
+        "frames": [
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fug-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fpg-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fphd-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fonline-prog.png&w=3840&q=75"
+          }
+        ],
+        "cards": [
+          {
+            "width": 345,
+            "height": 246,
+            "text": "01UGUG Programs"
+          },
+          {
+            "width": 345,
+            "height": 246,
+            "text": "02PGPG Programs"
+          },
+          {
+            "width": 345,
+            "height": 246,
+            "text": "03PhDPh.D. Programs"
+          },
+          {
+            "width": 345,
+            "height": 246,
+            "text": "04ONLINEOnline Programs"
+          }
+        ],
+        "other": [
+          {
+            "id": "slideshow-hero",
+            "height": 888
+          },
+          {
+            "id": "welcome",
+            "height": 1209
+          },
+          {
+            "id": "admissions",
+            "height": 482
+          },
+          {
+            "id": "research",
+            "height": 491
+          },
+          {
+            "id": "campuses",
+            "height": 440
+          },
+          {
+            "id": "events",
+            "height": 435
+          },
+          {
+            "id": "happenings",
+            "height": 1154
+          }
+        ],
+        "overflow": 0
+      },
+      "after": {
+        "height": 588,
+        "padding": "105px",
+        "headingGap": "44px",
+        "frames": [
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fug-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fpg-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fphd-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 345,
+            "height": 172.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fonline-prog.png&w=3840&q=75"
+          }
+        ],
+        "cards": [
+          {
+            "width": 345,
+            "height": 246,
+            "text": "01UGUG Programs"
+          },
+          {
+            "width": 345,
+            "height": 246,
+            "text": "02PGPG Programs"
+          },
+          {
+            "width": 345,
+            "height": 246,
+            "text": "03PhDPh.D. Programs"
+          },
+          {
+            "width": 345,
+            "height": 246,
+            "text": "04ONLINEOnline Programs"
+          }
+        ],
+        "other": [
+          {
+            "id": "slideshow-hero",
+            "height": 888
+          },
+          {
+            "id": "welcome",
+            "height": 1209
+          },
+          {
+            "id": "admissions",
+            "height": 482
+          },
+          {
+            "id": "research",
+            "height": 491
+          },
+          {
+            "id": "campuses",
+            "height": 440
+          },
+          {
+            "id": "events",
+            "height": 435
+          },
+          {
+            "id": "happenings",
+            "height": 1154
+          }
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "width": 1366,
+      "before": {
+        "height": 427,
+        "padding": "50px",
+        "headingGap": "26px",
+        "frames": [
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fug-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fpg-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fphd-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fonline-prog.png&w=3840&q=75"
+          }
+        ],
+        "cards": [
+          {
+            "width": 299,
+            "height": 220,
+            "text": "01UGUG Programs"
+          },
+          {
+            "width": 299,
+            "height": 220,
+            "text": "02PGPG Programs"
+          },
+          {
+            "width": 299,
+            "height": 220,
+            "text": "03PhDPh.D. Programs"
+          },
+          {
+            "width": 299,
+            "height": 220,
+            "text": "04ONLINEOnline Programs"
+          }
+        ],
+        "other": [
+          {
+            "id": "slideshow-hero",
+            "height": 738
+          },
+          {
+            "id": "welcome",
+            "height": 1290
+          },
+          {
+            "id": "admissions",
+            "height": 482
+          },
+          {
+            "id": "research",
+            "height": 491
+          },
+          {
+            "id": "campuses",
+            "height": 440
+          },
+          {
+            "id": "events",
+            "height": 421
+          },
+          {
+            "id": "happenings",
+            "height": 1140
+          }
+        ],
+        "overflow": 0
+      },
+      "after": {
+        "height": 555,
+        "padding": "105px",
+        "headingGap": "44px",
+        "frames": [
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fug-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fpg-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fphd-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 298.5,
+            "height": 149.25,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fonline-prog.png&w=3840&q=75"
+          }
+        ],
+        "cards": [
+          {
+            "width": 299,
+            "height": 220,
+            "text": "01UGUG Programs"
+          },
+          {
+            "width": 299,
+            "height": 220,
+            "text": "02PGPG Programs"
+          },
+          {
+            "width": 299,
+            "height": 220,
+            "text": "03PhDPh.D. Programs"
+          },
+          {
+            "width": 299,
+            "height": 220,
+            "text": "04ONLINEOnline Programs"
+          }
+        ],
+        "other": [
+          {
+            "id": "slideshow-hero",
+            "height": 738
+          },
+          {
+            "id": "welcome",
+            "height": 1290
+          },
+          {
+            "id": "admissions",
+            "height": 482
+          },
+          {
+            "id": "research",
+            "height": 491
+          },
+          {
+            "id": "campuses",
+            "height": 440
+          },
+          {
+            "id": "events",
+            "height": 421
+          },
+          {
+            "id": "happenings",
+            "height": 1140
+          }
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "width": 390,
+      "before": {
+        "height": 536,
+        "padding": "36px",
+        "headingGap": "23px",
+        "frames": [
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fug-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fpg-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fphd-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fonline-prog.png&w=3840&q=75"
+          }
+        ],
+        "cards": [
+          {
+            "width": 169,
+            "height": 175,
+            "text": "01UGUG Programs"
+          },
+          {
+            "width": 169,
+            "height": 175,
+            "text": "02PGPG Programs"
+          },
+          {
+            "width": 169,
+            "height": 175,
+            "text": "03PhDPh.D. Programs"
+          },
+          {
+            "width": 169,
+            "height": 175,
+            "text": "04ONLINEOnline Programs"
+          }
+        ],
+        "other": [
+          {
+            "id": "slideshow-hero",
+            "height": 772
+          },
+          {
+            "id": "welcome",
+            "height": 2718
+          },
+          {
+            "id": "admissions",
+            "height": 771
+          },
+          {
+            "id": "research",
+            "height": 662
+          },
+          {
+            "id": "campuses",
+            "height": 405
+          },
+          {
+            "id": "events",
+            "height": 495
+          },
+          {
+            "id": "happenings",
+            "height": 1202
+          }
+        ],
+        "overflow": 0
+      },
+      "after": {
+        "height": 601,
+        "padding": "64px",
+        "headingGap": "32px",
+        "frames": [
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fug-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fpg-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fphd-prog.png&w=3840&q=75"
+          },
+          {
+            "width": 169,
+            "height": 84.5,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)",
+            "radius": "0px",
+            "src": "/_next/image?url=%2Fmedia%2Fprototype%2Fonline-prog.png&w=3840&q=75"
+          }
+        ],
+        "cards": [
+          {
+            "width": 169,
+            "height": 175,
+            "text": "01UGUG Programs"
+          },
+          {
+            "width": 169,
+            "height": 175,
+            "text": "02PGPG Programs"
+          },
+          {
+            "width": 169,
+            "height": 175,
+            "text": "03PhDPh.D. Programs"
+          },
+          {
+            "width": 169,
+            "height": 175,
+            "text": "04ONLINEOnline Programs"
+          }
+        ],
+        "other": [
+          {
+            "id": "slideshow-hero",
+            "height": 772
+          },
+          {
+            "id": "welcome",
+            "height": 2718
+          },
+          {
+            "id": "admissions",
+            "height": 771
+          },
+          {
+            "id": "research",
+            "height": 662
+          },
+          {
+            "id": "campuses",
+            "height": 405
+          },
+          {
+            "id": "events",
+            "height": 495
+          },
+          {
+            "id": "happenings",
+            "height": 1202
+          }
+        ],
+        "overflow": 0
+      }
+    }
+  ],
+  "pass": true
+}
