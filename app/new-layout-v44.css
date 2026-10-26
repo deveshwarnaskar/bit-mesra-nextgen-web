@@ -20,6 +20,8 @@
 .v41-site-new .v9-programmes h2{font-size:clamp(46px,3.8vw,58px)}
 .v41-site-new .v9-programme-photo{height:auto;aspect-ratio:2/1}
 .v41-site-new .v9-programme-label{margin-top:17px;padding-bottom:17px}
+/* Show the complete illustration at its native ratio instead of cropping a fixed strip. */
+.v41-site-new .v9-academic-trace{bottom:0;height:auto;aspect-ratio:1920/448;object-fit:contain;object-position:center bottom}
 .v41-site-new .v9-admissions{padding-block:38px}
 .v41-site-new .v9-admission-actions{margin-top:23px}
 .v41-site-new .v9-notice-panel{padding:26px 28px 24px}

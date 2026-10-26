@@ -1,0 +1,219 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1920,
+      "before": {
+        "sectionHeight": 588,
+        "frames": [
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "trace": {
+          "width": 1920,
+          "height": 150,
+          "fit": "cover",
+          "bottom": "-25px",
+          "opacity": "0.16",
+          "src": "/media/prototype/our-academic-bottom-bg.svg"
+        },
+        "overflow": 0
+      },
+      "after": {
+        "sectionHeight": 588,
+        "frames": [
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 345,
+            "height": 173,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "trace": {
+          "width": 1920,
+          "height": 448,
+          "fit": "contain",
+          "bottom": "0px",
+          "opacity": "0.16",
+          "src": "/media/prototype/our-academic-bottom-bg.svg"
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "width": 1366,
+      "before": {
+        "sectionHeight": 555,
+        "frames": [
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "trace": {
+          "width": 1366,
+          "height": 150,
+          "fit": "cover",
+          "bottom": "-25px",
+          "opacity": "0.16",
+          "src": "/media/prototype/our-academic-bottom-bg.svg"
+        },
+        "overflow": 0
+      },
+      "after": {
+        "sectionHeight": 555,
+        "frames": [
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 299,
+            "height": 149,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "trace": {
+          "width": 1366,
+          "height": 318.71875,
+          "fit": "contain",
+          "bottom": "0px",
+          "opacity": "0.16",
+          "src": "/media/prototype/our-academic-bottom-bg.svg"
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "width": 390,
+      "before": {
+        "sectionHeight": 601,
+        "frames": [
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "trace": {
+          "width": 390,
+          "height": 150,
+          "fit": "cover",
+          "bottom": "-25px",
+          "opacity": "0.16",
+          "src": "/media/prototype/our-academic-bottom-bg.svg"
+        },
+        "overflow": 0
+      },
+      "after": {
+        "sectionHeight": 601,
+        "frames": [
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          },
+          {
+            "width": 169,
+            "height": 85,
+            "clip": "polygon(0px 0px, 100% 0px, 100% 86%, 90% 100%, 0px 100%)"
+          }
+        ],
+        "trace": {
+          "width": 390,
+          "height": 91,
+          "fit": "contain",
+          "bottom": "0px",
+          "opacity": "0.16",
+          "src": "/media/prototype/our-academic-bottom-bg.svg"
+        },
+        "overflow": 0
+      }
+    }
+  ],
+  "pass": true
+}
