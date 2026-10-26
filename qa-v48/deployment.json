@@ -1,0 +1,41 @@
+{
+  "result": {
+    "deployment": {
+      "id": "dpl_FvcVFahV4frfhTFxgbFXTJwzky7d",
+      "name": "bit-mesra-new",
+      "url": "bit-mesra-76p65tbxn-deveshwarnaskar3-4349.vercel.app",
+      "type": "LAMBDAS",
+      "state": "READY",
+      "createdAt": 1793007886852,
+      "creator": {
+        "uid": "x0VDswrpPLYXDQfynJnfY6dB",
+        "username": "deveshwarnaskar3-4349"
+      },
+      "project": {
+        "id": "prj_1KXna5bhnZW3sCpIL6gSPrM5z1PM",
+        "name": "bit-mesra-new",
+        "framework": "nextjs"
+      },
+      "meta": {
+        "githubCommitRef": "design/welcome-buttons-v48",
+        "githubCommitSha": "9d93f1a55d5e9d82aad4dfe7f376fa9a143fc3aa",
+        "githubCommitMessage": "Give New Welcome actions light rounded button outlines",
+        "githubRepo": "bit-mesra-nextgen-web",
+        "githubOrg": "deveshwarnaskar"
+      },
+      "alias": [
+        "bit-mesra-new.vercel.app",
+        "bit-mesra-new-deveshwarnaskar3-4349.vercel.app",
+        "bit-mesra-new-git-design-welcome-b-39b92d-deveshwarnaskar3-4349.vercel.app"
+      ],
+      "target": "production",
+      "regions": [
+        "iad1"
+      ],
+      "buildingAt": 1793007888110,
+      "ready": 1793007922314,
+      "readyState": "READY",
+      "aliasError": null
+    }
+  }
+}

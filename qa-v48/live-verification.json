@@ -1,0 +1,91 @@
+{
+  "url": "https://bit-mesra-new.vercel.app/#welcome",
+  "deploymentId": "dpl_FvcVFahV4frfhTFxgbFXTJwzky7d",
+  "sourceCommit": "9d93f1a55d5e9d82aad4dfe7f376fa9a143fc3aa",
+  "errors": [],
+  "checks": [
+    {
+      "width": 1366,
+      "actions": [
+        {
+          "text": "Know More ",
+          "href": "/about",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Know More ",
+          "href": "/student-life",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-14",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-36",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-35",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        }
+      ],
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "actions": [
+        {
+          "text": "Know More ",
+          "href": "/about",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Know More ",
+          "href": "/student-life",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-14",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-36",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-35",
+          "radius": "12px",
+          "height": 44,
+          "border": "1px"
+        }
+      ],
+      "overflow": 0
+    }
+  ],
+  "pass": true
+}
