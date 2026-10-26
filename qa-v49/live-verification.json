@@ -1,0 +1,42 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1366,
+      "pause": "hidden",
+      "numbers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "icons": 3,
+      "overflow": 0,
+      "actions": [
+        "12px",
+        "12px",
+        "12px",
+        "12px",
+        "12px"
+      ]
+    },
+    {
+      "width": 390,
+      "pause": "hidden",
+      "numbers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "icons": 3,
+      "overflow": 0,
+      "actions": [
+        "12px",
+        "12px",
+        "12px",
+        "12px",
+        "12px"
+      ]
+    }
+  ],
+  "pass": true
+}
