@@ -1,0 +1,35 @@
+{
+  "url": "https://bit-mesra-new.vercel.app/#welcome",
+  "deploymentId": "dpl_AgUnsogyUJM9YAbaZuvnwJnyNkjA",
+  "sourceCommit": "34eade00e44b3774e1c4d6092a29959a22ddacd0",
+  "errors": [],
+  "checks": [
+    {
+      "width": 1366,
+      "title": "New prototype",
+      "url": "https://bit-mesra-new.vercel.app/",
+      "body": "17px",
+      "equipped": "16px",
+      "pillars": "15.5px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "emphasis": 3,
+      "heading": "Mesra",
+      "overflow": 0,
+      "mask": "none"
+    },
+    {
+      "width": 390,
+      "title": "New prototype",
+      "url": "https://bit-mesra-new.vercel.app/",
+      "body": "16px",
+      "equipped": "16px",
+      "pillars": "16px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "emphasis": 3,
+      "heading": "Mesra",
+      "overflow": 0,
+      "mask": "none"
+    }
+  ],
+  "pass": true
+}
