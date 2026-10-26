@@ -1,0 +1,119 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "origin": "http://127.0.0.1:3501/",
+      "width": 1366,
+      "sections": [
+        {
+          "id": "events",
+          "height": 479,
+          "padding": "40px",
+          "gap": "22px"
+        },
+        {
+          "id": "happenings",
+          "height": 1214,
+          "padding": "40px",
+          "gap": "22px"
+        }
+      ],
+      "recruiter": {
+        "weight": "600",
+        "colour": "rgb(73, 101, 115)",
+        "arrows": 0,
+        "text": "From our recruiter network",
+        "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+      },
+      "cardsUnchanged": true,
+      "programmesUnchanged": true,
+      "overflow": 0
+    },
+    {
+      "origin": "http://127.0.0.1:3501/",
+      "width": 390,
+      "sections": [
+        {
+          "id": "events",
+          "height": 535,
+          "padding": "32px",
+          "gap": "22px"
+        },
+        {
+          "id": "happenings",
+          "height": 1258,
+          "padding": "32px",
+          "gap": "22px"
+        }
+      ],
+      "recruiter": {
+        "weight": "600",
+        "colour": "rgb(73, 101, 115)",
+        "arrows": 0,
+        "text": "From our recruiter network",
+        "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+      },
+      "cardsUnchanged": true,
+      "programmesUnchanged": true,
+      "overflow": 0
+    },
+    {
+      "origin": "https://bit-mesra-new.vercel.app/",
+      "width": 1366,
+      "sections": [
+        {
+          "id": "events",
+          "height": 479,
+          "padding": "40px",
+          "gap": "22px"
+        },
+        {
+          "id": "happenings",
+          "height": 1214,
+          "padding": "40px",
+          "gap": "22px"
+        }
+      ],
+      "recruiter": {
+        "weight": "600",
+        "colour": "rgb(73, 101, 115)",
+        "arrows": 0,
+        "text": "From our recruiter network",
+        "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+      },
+      "cardsUnchanged": true,
+      "programmesUnchanged": true,
+      "overflow": 0
+    },
+    {
+      "origin": "https://bit-mesra-new.vercel.app/",
+      "width": 390,
+      "sections": [
+        {
+          "id": "events",
+          "height": 535,
+          "padding": "32px",
+          "gap": "22px"
+        },
+        {
+          "id": "happenings",
+          "height": 1258,
+          "padding": "32px",
+          "gap": "22px"
+        }
+      ],
+      "recruiter": {
+        "weight": "600",
+        "colour": "rgb(73, 101, 115)",
+        "arrows": 0,
+        "text": "From our recruiter network",
+        "href": "https://bitmesra.ac.in/Other-Department-Pages/content/1/183/11"
+      },
+      "cardsUnchanged": true,
+      "programmesUnchanged": true,
+      "overflow": 0
+    }
+  ],
+  "deploymentId": "dpl_Fed9h4msU43FNbdtdka5w19EAESD",
+  "pass": true
+}
