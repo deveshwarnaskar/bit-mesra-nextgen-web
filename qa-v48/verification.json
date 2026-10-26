@@ -1,0 +1,243 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1366,
+      "actions": [
+        {
+          "text": "Know More ",
+          "href": "/about",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Know More ",
+          "href": "/student-life",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-14",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-36",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-35",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        }
+      ],
+      "overflow": 0,
+      "copyUnchanged": true,
+      "imagesUnchanged": true,
+      "otherSectionDimensionsUnchanged": true
+    },
+    {
+      "width": 1024,
+      "actions": [
+        {
+          "text": "Know More ",
+          "href": "/about",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Know More ",
+          "href": "/student-life",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-14",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-36",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-35",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        }
+      ],
+      "overflow": 0,
+      "copyUnchanged": true,
+      "imagesUnchanged": true,
+      "otherSectionDimensionsUnchanged": true
+    },
+    {
+      "width": 390,
+      "actions": [
+        {
+          "text": "Know More ",
+          "href": "/about",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Know More ",
+          "href": "/student-life",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-14",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-36",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-35",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        }
+      ],
+      "overflow": 0,
+      "copyUnchanged": true,
+      "imagesUnchanged": true,
+      "otherSectionDimensionsUnchanged": true
+    },
+    {
+      "width": 320,
+      "actions": [
+        {
+          "text": "Know More ",
+          "href": "/about",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Know More ",
+          "href": "/student-life",
+          "width": 142.609375,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-14",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-36",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        },
+        {
+          "text": "Read More ",
+          "href": "/content/node-35",
+          "width": 139.421875,
+          "height": 44,
+          "radius": "12px",
+          "border": "1px",
+          "background": "linear-gradient(120deg, rgba(255, 255, 255, 0.86), rgba(255, 241, 241, 0.79))",
+          "colour": "rgb(0, 48, 73)"
+        }
+      ],
+      "overflow": 0,
+      "copyUnchanged": true,
+      "imagesUnchanged": true,
+      "otherSectionDimensionsUnchanged": true
+    }
+  ],
+  "originalUnchanged": true,
+  "pass": true
+}

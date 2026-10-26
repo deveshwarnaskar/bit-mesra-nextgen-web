@@ -1,0 +1,29 @@
+/* New Welcome: light, clearly bounded actions with the existing palette. */
+.v41-site-new .v42-welcome .v9-link{
+  justify-content:space-between;
+  gap:18px;
+  min-height:44px;
+  padding:10px 15px;
+  border:1px solid #c1121f40;
+  border-radius:12px;
+  background:linear-gradient(120deg,#ffffffdb,#fff1f1c9);
+  color:var(--v9-blue);
+  box-shadow:0 2px 8px #c1121f05;
+  text-decoration:none;
+  transition:background .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.v41-site-new .v42-welcome .v9-link svg{width:18px;height:18px;flex-shrink:0;color:var(--v9-red)}
+.v41-site-new .v42-welcome .v9-link:hover{
+  background:#fff0f1;
+  border-color:#c1121f80;
+  box-shadow:0 3px 12px #c1121f0a;
+}
+.v41-site-new .v42-welcome .v9-link:focus-visible{
+  outline:2px solid var(--v9-red);
+  outline-offset:4px;
+}
+.v41-site-new .v42-welcome .v9-link:active{background:#ffe7e9}
+@media(prefers-reduced-motion:reduce){
+  .v41-site-new .v42-welcome .v9-link,.v41-site-new .v42-welcome .v9-link svg{transition:none}
+  .v41-site-new .v42-welcome .v9-link:hover svg{transform:none}
+}
