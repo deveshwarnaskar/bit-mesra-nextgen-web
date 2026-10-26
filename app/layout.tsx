@@ -22,6 +22,7 @@ import "./section-balance-v40.css";
 import "./new-prototype-v41.css";
 import "./new-welcome-v42.css";
 import "./new-layout-v44.css";
+import "./welcome-type-v47.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BitGuide } from "@/components/BitGuide";

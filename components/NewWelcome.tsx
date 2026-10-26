@@ -12,6 +12,7 @@ import { RecruiterMarquee } from "./RecruiterMarquee";
 
 const stats = [...source.stats, grants.grantStatistic];
 const icons = [Eye, Flag, ClockCounterClockwise];
+const welcomeCopy = source.welcome.split(/(Founded in 1955|780-acre Residential Campus|Space Engineering and Rocketry)/g).map((text, index) => index % 2 ? <strong key={index}>{text}</strong> : text);
 
 export function NewWelcome() {
   return (
@@ -19,14 +20,14 @@ export function NewWelcome() {
       <AuroraBackground variant="silk" />
       <div className="v9-welcome-top v42-welcome-top">
         <div className="v42-identity v9-reveal">
-          <h2 id="v9-welcome-title"><small>Welcome to</small>BIT Mesra<span>.</span></h2>
+          <h2 id="v9-welcome-title"><small>Welcome to</small>BIT <em>Mesra</em></h2>
           <figure className="v42-portrait">
             <Image src="/media/welcome-v42/prof-indranil-manna.jpg" alt="Prof. Indranil Manna" width={1274} height={1200} sizes="(max-width: 760px) 170px, (max-width: 1100px) 250px, 280px" />
             <figcaption><strong>Prof. Indranil Manna</strong><span>Vice Chancellor, BIT Mesra</span></figcaption>
           </figure>
         </div>
         <div className="v43-welcome-content">
-          <WelcomeInfo welcome={source.welcome} />
+          <WelcomeInfo welcome={welcomeCopy} />
           <div className="v43-university-details">
             <div className="v43-credentials" role="group" aria-label="Accreditation and university recognition">
               {university.credentials.map(item => <a key={item.label} href={item.href} target="_blank" rel="noreferrer">

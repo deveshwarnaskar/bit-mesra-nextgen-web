@@ -1,0 +1,536 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "width": 1534,
+      "beforeBody": "13px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "body": "17px",
+      "equipped": "16px",
+      "heading": "Manrope, Arial, sans-serif",
+      "portrait": "none",
+      "pillars": [
+        "15.5px",
+        "15.5px",
+        "15.5px",
+        "17px",
+        "15.5px"
+      ],
+      "credentials": [
+        "15px",
+        "15px",
+        "15px",
+        "15px"
+      ],
+      "overflow": 0,
+      "welcomeHeight": 1226,
+      "otherSections": [
+        {
+          "id": "admissions",
+          "height": 482,
+          "links": [
+            "/search?q=Brochure%202026-2027",
+            "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+            "/admissions"
+          ]
+        },
+        {
+          "id": "programmes",
+          "height": 458,
+          "links": [
+            "/academics",
+            "/academics",
+            "/academics",
+            "/research",
+            "/academics"
+          ]
+        },
+        {
+          "id": "research",
+          "height": 491,
+          "links": [
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+            "https://bitmesra.ac.in/",
+            "/content/node-44",
+            "/content/node-43",
+            "/content/node-42"
+          ]
+        },
+        {
+          "id": "campuses",
+          "height": 440,
+          "links": [
+            "https://bitmesra.ac.in/virtual-tour/",
+            "/content/groups-1",
+            "/content/groups-2",
+            "/content/groups-3",
+            "/content/groups-4",
+            "/content/groups-5",
+            "/content/groups-14"
+          ]
+        },
+        {
+          "id": "events",
+          "height": 425,
+          "links": [
+            "/search?q=events",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+            "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+            "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          ]
+        },
+        {
+          "id": "happenings",
+          "height": 1144,
+          "links": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48",
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc",
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "beforeBody": "13px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "body": "17px",
+      "equipped": "16px",
+      "heading": "Manrope, Arial, sans-serif",
+      "portrait": "none",
+      "pillars": [
+        "15.5px",
+        "15.5px",
+        "15.5px",
+        "17px",
+        "15.5px"
+      ],
+      "credentials": [
+        "15px",
+        "15px",
+        "15px",
+        "15px"
+      ],
+      "overflow": 0,
+      "welcomeHeight": 1281,
+      "otherSections": [
+        {
+          "id": "admissions",
+          "height": 482,
+          "links": [
+            "/search?q=Brochure%202026-2027",
+            "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+            "/admissions"
+          ]
+        },
+        {
+          "id": "programmes",
+          "height": 427,
+          "links": [
+            "/academics",
+            "/academics",
+            "/academics",
+            "/research",
+            "/academics"
+          ]
+        },
+        {
+          "id": "research",
+          "height": 491,
+          "links": [
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+            "https://bitmesra.ac.in/",
+            "/content/node-44",
+            "/content/node-43",
+            "/content/node-42"
+          ]
+        },
+        {
+          "id": "campuses",
+          "height": 440,
+          "links": [
+            "https://bitmesra.ac.in/virtual-tour/",
+            "/content/groups-1",
+            "/content/groups-2",
+            "/content/groups-3",
+            "/content/groups-4",
+            "/content/groups-5",
+            "/content/groups-14"
+          ]
+        },
+        {
+          "id": "events",
+          "height": 417,
+          "links": [
+            "/search?q=events",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+            "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+            "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          ]
+        },
+        {
+          "id": "happenings",
+          "height": 1136,
+          "links": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48",
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc",
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "beforeBody": "13px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "body": "17px",
+      "equipped": "16px",
+      "heading": "Manrope, Arial, sans-serif",
+      "portrait": "none",
+      "pillars": [
+        "15.5px",
+        "15.5px",
+        "15.5px",
+        "17px",
+        "15.5px"
+      ],
+      "credentials": [
+        "15px",
+        "15px",
+        "15px",
+        "15px"
+      ],
+      "overflow": 0,
+      "welcomeHeight": 1376,
+      "otherSections": [
+        {
+          "id": "admissions",
+          "height": 482,
+          "links": [
+            "/search?q=Brochure%202026-2027",
+            "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+            "/admissions"
+          ]
+        },
+        {
+          "id": "programmes",
+          "height": 404,
+          "links": [
+            "/academics",
+            "/academics",
+            "/academics",
+            "/research",
+            "/academics"
+          ]
+        },
+        {
+          "id": "research",
+          "height": 497,
+          "links": [
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+            "https://bitmesra.ac.in/",
+            "/content/node-44",
+            "/content/node-43",
+            "/content/node-42"
+          ]
+        },
+        {
+          "id": "campuses",
+          "height": 380,
+          "links": [
+            "https://bitmesra.ac.in/virtual-tour/",
+            "/content/groups-1",
+            "/content/groups-2",
+            "/content/groups-3",
+            "/content/groups-4",
+            "/content/groups-5",
+            "/content/groups-14"
+          ]
+        },
+        {
+          "id": "events",
+          "height": 411,
+          "links": [
+            "/search?q=events",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+            "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+            "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          ]
+        },
+        {
+          "id": "happenings",
+          "height": 1270,
+          "links": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48",
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc",
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "beforeBody": "12px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "body": "16px",
+      "equipped": "16px",
+      "heading": "Manrope, Arial, sans-serif",
+      "portrait": "none",
+      "pillars": [
+        "16px",
+        "16px",
+        "16px",
+        "17px",
+        "16px"
+      ],
+      "credentials": [
+        "15px",
+        "15px",
+        "15px",
+        "15px"
+      ],
+      "overflow": 0,
+      "welcomeHeight": 2709,
+      "otherSections": [
+        {
+          "id": "admissions",
+          "height": 771,
+          "links": [
+            "/search?q=Brochure%202026-2027",
+            "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+            "/admissions"
+          ]
+        },
+        {
+          "id": "programmes",
+          "height": 536,
+          "links": [
+            "/academics",
+            "/academics",
+            "/academics",
+            "/research",
+            "/academics"
+          ]
+        },
+        {
+          "id": "research",
+          "height": 662,
+          "links": [
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+            "https://bitmesra.ac.in/",
+            "/content/node-44",
+            "/content/node-43",
+            "/content/node-42"
+          ]
+        },
+        {
+          "id": "campuses",
+          "height": 405,
+          "links": [
+            "https://bitmesra.ac.in/virtual-tour/",
+            "/content/groups-1",
+            "/content/groups-2",
+            "/content/groups-3",
+            "/content/groups-4",
+            "/content/groups-5",
+            "/content/groups-14"
+          ]
+        },
+        {
+          "id": "events",
+          "height": 495,
+          "links": [
+            "/search?q=events",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+            "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+            "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          ]
+        },
+        {
+          "id": "happenings",
+          "height": 1202,
+          "links": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48",
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc",
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "beforeBody": "12px",
+      "copy": "Founded in 1955 by Industrialist and Philanthropist Mr. B. M. Birla, the Birla Institute of Technology, Mesra, is one of India's Premier Engineering Institutions. A Deemed to be University u/s 3 of the UGC Act, 1956, BIT Mesra spans a lush 780-acre Residential Campus in Ranchi, Jharkhand, offering Undergraduate, Postgraduate, and Doctoral Programs across Engineering, Sciences, Architecture, Pharmacy, and Management. Home to India's First Department of Space Engineering and Rocketry setup in 1964, BIT Mesra continues to inspire and shape the Next Generation of Innovators.",
+      "body": "16px",
+      "equipped": "16px",
+      "heading": "Manrope, Arial, sans-serif",
+      "portrait": "none",
+      "pillars": [
+        "16px",
+        "16px",
+        "16px",
+        "17px",
+        "16px"
+      ],
+      "credentials": [
+        "15px",
+        "15px",
+        "15px",
+        "15px"
+      ],
+      "overflow": 0,
+      "welcomeHeight": 2880,
+      "otherSections": [
+        {
+          "id": "admissions",
+          "height": 786,
+          "links": [
+            "/search?q=Brochure%202026-2027",
+            "/search?q=Students%20Induction%20Programme%20MO-2026",
+            "/search?q=Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20M.Tech.%20Candidates",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2024",
+            "/search?q=List%203%3A%20Special%20Round%20Admission%20Notification%20%2F%20Internal%20Branch%20Sliding%20for%20B.Tech.%20Candidates",
+            "/search?q=Ph.D.%20Admission%20Notification%20Spring%202026%3A%20Results%20and%20List%20of%20Candidates%20selected%20for%20IRF",
+            "/search?q=Admission%20Closure%20Notice%20AY%20MO-2022",
+            "/admissions"
+          ]
+        },
+        {
+          "id": "programmes",
+          "height": 495,
+          "links": [
+            "/academics",
+            "/academics",
+            "/academics",
+            "/research",
+            "/academics"
+          ]
+        },
+        {
+          "id": "research",
+          "height": 676,
+          "links": [
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/",
+            "https://bitmesra.ac.in/UploadedDocuments/adminrie/files/Anindita%20Bera%20Summary%20Repro.pdf",
+            "https://bitmesra.ac.in/",
+            "/content/node-44",
+            "/content/node-43",
+            "/content/node-42"
+          ]
+        },
+        {
+          "id": "campuses",
+          "height": 337,
+          "links": [
+            "https://bitmesra.ac.in/virtual-tour/",
+            "/content/groups-1",
+            "/content/groups-2",
+            "/content/groups-3",
+            "/content/groups-4",
+            "/content/groups-5",
+            "/content/groups-14"
+          ]
+        },
+        {
+          "id": "events",
+          "height": 500,
+          "links": [
+            "/search?q=events",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)",
+            "/search?q=22nd%20IASSH%20Annual%20International%20Conference%20on%20the%20th",
+            "/search?q=Call%20For%20Papers%20International%20Conference%20on%20Communic",
+            "/search?q=Workshop%20on%20Computational%20Oncology%20(WoCon-2026)"
+          ]
+        },
+        {
+          "id": "happenings",
+          "height": 1243,
+          "links": [
+            "/content/node-45",
+            "/content/node-46",
+            "/content/node-47",
+            "/content/node-48",
+            "https://www.youtube.com/watch?v=QB0wMxEfRBw",
+            "https://www.youtube.com/watch?v=zGZXWshmHoQ",
+            "https://www.youtube.com/watch?v=lx_T3eCQ9Lw",
+            "https://www.youtube.com/watch?v=LQp6tesJfrc",
+            "/content/node-56",
+            "/content/node-55",
+            "/content/node-54",
+            "/content/node-53"
+          ]
+        }
+      ]
+    }
+  ],
+  "pass": true
+}

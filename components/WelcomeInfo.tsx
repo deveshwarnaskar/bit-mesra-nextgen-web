@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import type { ReactNode } from "react";
 import { ArrowUpRight, Sparkle } from "@phosphor-icons/react";
 import grants from "@/data/research-grants-v24.json";
 
-export function WelcomeInfo({ welcome }: { welcome: string }) {
+export function WelcomeInfo({ welcome }: { welcome: ReactNode }) {
   const [panel, setPanel] = useState<"about" | "equipped">("about");
   return <div className="v24-welcome-info">
     <div className="v24-welcome-switch" role="group" aria-label="Welcome information">
