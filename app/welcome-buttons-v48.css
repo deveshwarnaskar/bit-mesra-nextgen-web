@@ -27,3 +27,7 @@
   .v41-site-new .v42-welcome .v9-link,.v41-site-new .v42-welcome .v9-link svg{transition:none}
   .v41-site-new .v42-welcome .v9-link:hover svg{transform:none}
 }
+
+/* Hide only the requested labels; keep the recruiter toolbar's height. */
+.v41-site-new .v45-logo-toolbar button{visibility:hidden}
+.v41-site-new .v42-pillar-mark>span{display:none}
